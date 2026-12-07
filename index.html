@@ -1,0 +1,1610 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f1">
+  <meta name="description" content="Pequeños Gigantes: recursos, estrategias y actividades para una educación inicial inclusiva de 0 a 5 años.">
+  <title>Pequeños Gigantes | Todos aprendemos de manera diferente</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #29323b;
+  --muted: #707984;
+  --paper: #fffdfa;
+  --cream: #fff4e3;
+  --pink: #ffd1de;
+  --pink-strong: #c94e70;
+  --blue: #d4efff;
+  --blue-strong: #287fa9;
+  --yellow: #ffeb9e;
+  --yellow-strong: #a77c12;
+  --green: #cfefd5;
+  --green-strong: #3e8353;
+  --lilac: #e2d4fb;
+  --lilac-strong: #7856ad;
+  --orange: #ffddc3;
+  --line: #eee8e2;
+  --shadow: 0 16px 44px rgba(58, 49, 42, .08);
+  --font-display: "Nunito", "Trebuchet MS", sans-serif;
+  --font-body: "DM Sans", "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--font-body); font-size: 15px; line-height: 1.65; }
+body.dark-mode {
+  color-scheme: dark; --ink: #eff0f0; --muted: #bac0c7; --paper: #202630; --cream: #272e38;
+  --line: #39414c; --shadow: 0 16px 44px rgba(0,0,0,.2);
+}
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+button { color: inherit; }
+::selection { color: #3d3035; background: #f7d8df; }
+.skip-link { position: absolute; z-index: 20; top: -50px; left: 12px; padding: 10px 15px; border-radius: 10px; background: var(--ink); color: var(--paper); }
+.skip-link:focus { top: 10px; }
+.site-header { height: 78px; padding: 0 max(5.5vw, calc((100vw - 1200px)/2)); position: sticky; z-index: 15; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 30px; background: color-mix(in srgb, var(--paper) 92%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--line) 75%, transparent); backdrop-filter: blur(16px); }
+.brand { display: inline-flex; gap: 10px; align-items: center; line-height: 1.1; flex-shrink: 0; }
+.brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 13px; color: #b95e78; background: var(--pink); font-size: 24px; }
+.brand strong { display: block; font: 900 14px var(--font-display); letter-spacing: .055em; }
+.brand small { display: block; margin-top: 4px; color: var(--muted); font: 500 10px var(--font-body); letter-spacing: .02em; }
+.main-nav { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 31px); }
+.main-nav a { color: var(--muted); font-size: 12px; font-weight: 600; transition: color .2s; }
+.main-nav a:hover, .footer-links a:hover { color: var(--pink-strong); }
+.header-actions { display: flex; align-items: center; gap: 11px; }
+.icon-button, .menu-toggle { width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); cursor: pointer; font-size: 17px; }
+.header-cta { padding: 10px 17px; border-radius: 30px; color: white; background: #38424d; font-size: 12px; font-weight: 700; }
+.header-cta span { margin-left: 7px; }
+.menu-toggle { display: none; }
+.section-wrap, .section { width: min(1120px, 89%); margin: 0 auto; }
+.hero { position: relative; display: grid; min-height: 650px; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 34px; padding-top: 43px; padding-bottom: 57px; }
+.hero-copy { z-index: 1; padding-bottom: 20px; }
+.eyebrow, .section-kicker { color: #b94a68; font-size: 10px; font-weight: 800; letter-spacing: .15em; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px; border-radius: 30px; background: #fff0f2; letter-spacing: .08em; }
+.eyebrow-dot, .live-dot { width: 7px; height: 7px; display: inline-block; border-radius: 50%; background: #df8d9f; }
+h1, h2, h3, h4, p { margin-top: 0; }
+h1, h2, h3, h4 { font-family: var(--font-display); }
+.hero h1 { margin: 23px 0 19px; font-size: clamp(46px, 6vw, 76px); line-height: .99; letter-spacing: -.055em; font-weight: 900; }
+h1 em, h2 em { color: #c94e70; font-style: normal; }
+.title-highlight { position: relative; z-index: 0; }
+.title-highlight::after { position: absolute; z-index: -1; content: ""; height: 17px; left: 1px; right: 3px; bottom: 4px; border-radius: 14px; background: #f7e9ae; transform: rotate(-1.3deg); }
+.hero-lead { max-width: 470px; color: var(--muted); font-size: 15px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 28px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 13px 18px; border: 0; border-radius: 12px; font-size: 12px; font-weight: 700; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.button:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(54,48,44,.12); }
+.button-primary { color: #fff; background: #c94e70; }
+.button-soft { color: #59434a; background: #ffe1e8; }
+.button-dark { color: #fff; background: #37414c; }
+.text-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; color: var(--ink); font-size: 12px; font-weight: 700; }
+.text-link span, .note-banner a span { transition: transform .2s; }
+.text-link:hover span, .note-banner a:hover span { transform: translateX(4px); }
+.hero-proof { display: flex; align-items: center; gap: 12px; margin-top: 37px; }
+.avatar-stack { display: flex; }
+.avatar-stack span { width: 31px; height: 31px; display: grid; place-items: center; margin-left: -6px; border: 2px solid var(--paper); border-radius: 50%; background: var(--blue); font-size: 16px; }
+.avatar-stack span:first-child { margin-left: 0; }
+.hero-proof p { margin: 0; font-size: 10px; line-height: 1.5; }
+.hero-proof small { color: var(--muted); font-size: 9px; }
+.hero-art { position: relative; min-height: 480px; overflow: hidden; border-radius: 47% 53% 44% 56% / 44% 42% 58% 56%; background: #fcebf0; isolation: isolate; }
+.hero-art::before { position: absolute; content: ""; width: 390px; height: 390px; top: 56px; left: 50%; border-radius: 50%; background: #f9dce3; transform: translateX(-50%); }
+.hero-sun { position: absolute; top: 60px; right: 79px; width: 67px; height: 67px; border-radius: 50%; background: #f7df8a; box-shadow: 0 0 0 12px rgba(247,223,138,.19); }
+.hero-cloud { position: absolute; width: 68px; height: 24px; border-radius: 30px; background: #fff9f3; }
+.hero-cloud::before, .hero-cloud::after { position: absolute; content: ""; bottom: 3px; width: 30px; height: 30px; border-radius: 50%; background: inherit; }
+.hero-cloud::before { left: 11px; }.hero-cloud::after { right: 11px; }
+.cloud-one { top: 100px; left: 52px; }.cloud-two { top: 165px; right: 40px; transform: scale(.7); }
+.hero-floor { position: absolute; left: -5%; bottom: -34px; width: 110%; height: 170px; border-radius: 50% 50% 0 0; background: #e9d8bd; }
+.hero-rainbow { position: absolute; top: 120px; left: 50%; width: 245px; height: 147px; border: 19px solid #efa9b6; border-bottom: 0; border-radius: 140px 140px 0 0; opacity: .76; transform: translateX(-50%); }
+.hero-rainbow::before, .hero-rainbow::after { position: absolute; content: ""; border: 16px solid #f3cf86; border-bottom: 0; border-radius: 120px 120px 0 0; }
+.hero-rainbow::before { inset: 3px 4px auto; height: 103px; }.hero-rainbow::after { inset: 21px 23px auto; height: 84px; border-color: #9dc9b3; }
+.hero-kid { position: absolute; z-index: 2; bottom: 73px; width: 108px; height: 198px; }
+.kid-one { left: 17%; transform: rotate(-4deg); }.kid-two { left: 44%; bottom: 61px; transform: scale(1.09); }.kid-three { right: 12%; bottom: 70px; transform: rotate(4deg); }
+.kid-face { position: absolute; z-index: 2; top: 0; left: 25px; width: 58px; height: 65px; display: grid; place-items: center; border-radius: 45% 45% 49% 49%; color: #613f37; background: #bb805b; font-size: 31px; }
+.kid-two .kid-face { background: #f1c49b; }.kid-three .kid-face { background: #e6a878; }
+.kid-hair { position: absolute; z-index: 3; top: -13px; left: 23px; width: 61px; height: 31px; border-radius: 50% 48% 20% 20%; color: #3b2c2a; background: #3b2c2a; font-size: 0; }
+.kid-two .kid-hair { background: #59382e; }.kid-three .kid-hair { background: #392b29; }
+.kid-shirt { position: absolute; top: 57px; left: 5px; width: 98px; height: 93px; display: grid; place-items: center; clip-path: polygon(20% 0,80% 0,100% 100%,0 100%); color: white; background: #8db9aa; font-size: 23px; }
+.kid-two .kid-shirt { background: #9f8ac3; }.kid-three .kid-shirt { background: #e3aa57; }
+.kid-shirt::after { position: absolute; content: ""; width: 25px; height: 77px; top: 85px; background: #4b4546; }
+.hero-plant { position: absolute; z-index: 2; bottom: 101px; font-size: 57px; }.plant-left { left: 2%; }.plant-right { right: 2%; bottom: 102px; font-size: 48px; }
+.toy-block { position: absolute; z-index: 3; bottom: 36px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 9px; color: white; box-shadow: 0 6px 0 rgba(68,59,48,.1); font: 900 19px var(--font-display); }
+.block-a { left: 27%; background: #79b5a1; transform: rotate(-8deg); }.block-b { right: 27%; bottom: 38px; background: #e0a45f; transform: rotate(7deg); }
+.toy-ball { position: absolute; z-index: 3; right: 11%; bottom: 35px; width: 43px; height: 43px; display: grid; place-items: center; border-radius: 50%; color: #da8298; background: #f8f2d3; font-size: 35px; }
+.art-caption { position: absolute; z-index: 4; left: 4%; top: 40%; display: flex; gap: 9px; align-items: center; padding: 11px 15px; border: 1px solid rgba(255,255,255,.7); border-radius: 14px; background: rgba(255,255,255,.84); box-shadow: var(--shadow); transform: rotate(-3deg); }
+.caption-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; color: #ad7cbc; background: #eee5f4; }
+.art-caption b, .art-caption small { display: block; font-size: 9px; }.art-caption small { color: var(--muted); }
+.floating-spark { position: absolute; z-index: 3; color: #d18ca0; font-size: 27px; animation: float 4s ease-in-out infinite; }.spark-a { right: 13%; top: 29%; }.spark-b { left: 29%; top: 10%; color: #b59c58; animation-delay: .7s; }.spark-c { right: 26%; bottom: 24%; color: #8eb6a1; animation-delay: 1.3s; }
+.hero-bottom-note { position: absolute; left: 50%; bottom: 16px; color: var(--muted); font-size: 10px; transform: translateX(-50%); }.hero-bottom-note span { margin-right: 7px; }
+.impact-strip { display: flex; justify-content: center; gap: clamp(22px, 6vw, 85px); padding: 17px 5%; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--cream); color: #5c6268; font-size: 11px; font-weight: 700; }
+.impact-strip span { margin-right: 7px; color: #ce8296; font-size: 16px; }
+.section { padding-top: 98px; padding-bottom: 98px; }
+.section-tinted { width: 100%; padding-right: max(5.5vw, calc((100vw - 1120px)/2)); padding-left: max(5.5vw, calc((100vw - 1120px)/2)); background: #fbf8f5; }
+.section-peach { width: 100%; padding-right: max(5.5vw, calc((100vw - 1120px)/2)); padding-left: max(5.5vw, calc((100vw - 1120px)/2)); background: #fff7f1; }
+.section-mint { width: 100%; padding-right: max(5.5vw, calc((100vw - 1120px)/2)); padding-left: max(5.5vw, calc((100vw - 1120px)/2)); background: #f3f9f4; }
+.section-lilac { width: 100%; padding-right: max(5.5vw, calc((100vw - 1120px)/2)); padding-left: max(5.5vw, calc((100vw - 1120px)/2)); background: #f7f3fb; }
+.section-heading { margin-bottom: 39px; }
+.section-heading.centered { max-width: 690px; margin-right: auto; margin-left: auto; text-align: center; }
+.section-heading h2, .family-section-copy h2, .game-copy h2, .evaluation-copy h2 { margin: 10px 0 13px; font-size: clamp(34px, 4vw, 49px); line-height: 1.12; letter-spacing: -.04em; font-weight: 900; }
+.section-heading > p, .section-heading-row > p { max-width: 610px; margin-bottom: 0; color: var(--muted); font-size: 13px; }
+.section-heading.centered > p { margin-right: auto; margin-left: auto; }
+.section-heading-row { display: flex; justify-content: space-between; align-items: end; gap: 55px; }
+.section-heading-row > p { max-width: 385px; padding-bottom: 8px; }
+.principle-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.principle-card { position: relative; min-height: 205px; padding: 23px 21px; overflow: hidden; border-radius: 18px; transition: transform .25s, box-shadow .25s; }
+.principle-card:hover, .resource-card:hover, .activity-card:hover, .disability-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.principle-card.pink { background: #fbe7eb; }.principle-card.blue { background: #e5f1f8; }.principle-card.yellow { background: #fcf2d4; }.principle-card.green { background: #e5f2e7; }
+.principle-icon { width: 43px; height: 43px; display: grid; place-items: center; margin-bottom: 17px; border-radius: 14px; color: #a55c73; background: rgba(255,255,255,.58); font-size: 21px; }
+.principle-card h3 { margin-bottom: 7px; font-size: 17px; font-weight: 900; }.principle-card p { max-width: 205px; margin: 0; color: #687079; font-size: 11px; line-height: 1.6; }.card-number { position: absolute; right: 17px; bottom: 9px; color: rgba(57,65,73,.14); font: 900 26px var(--font-display); }
+.note-banner { display: flex; align-items: center; gap: 17px; margin-top: 25px; padding: 17px 22px; border: 1px solid #f3e7d4; border-radius: 15px; background: #fffaf0; }
+.note-illustration { font-size: 32px; }.note-banner p { flex: 1; margin: 0; color: #636970; font-size: 11px; }.note-banner p strong { color: var(--ink); }.note-banner a { display: flex; flex-shrink: 0; gap: 7px; align-items: center; font-size: 10px; font-weight: 800; }
+.disability-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+.disability-card { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); transition: transform .25s, box-shadow .25s; }
+.disability-card summary { display: block; padding: 20px 20px 13px; list-style: none; cursor: pointer; }.disability-card summary::-webkit-details-marker { display:none; }
+.disability-card summary .disability-top { display: flex; justify-content: space-between; align-items: center; }.disability-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; font-size: 25px; }.disability-card h3 { margin: 14px 0 6px; font-size: 17px; }.disability-card summary p { min-height: 48px; margin: 0; color: var(--muted); font-size: 11px; }.details-indicator { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: var(--cream); font-size: 15px; transition: transform .2s; }.disability-card[open] .details-indicator { transform: rotate(45deg); }
+.disability-details { padding: 0 20px 19px; animation: reveal .25s ease; }.disability-details h4 { margin: 14px 0 4px; font-size: 11px; }.disability-details p, .disability-details li { color: var(--muted); font-size: 10px; }.disability-details p { margin-bottom: 7px; }.disability-details ul { margin: 5px 0; padding-left: 18px; }.professional-note { margin: 20px 0 0; padding: 12px 15px; border-radius: 10px; color: #716853; background: #f8f0da; font-size: 10px; }.professional-note span { margin-right: 7px; }
+.strategy-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 45px; align-items: stretch; }
+.strategy-feature { display: flex; flex-direction: column; justify-content: space-between; padding: 25px; border-radius: 20px; background: #f8eff2; }.strategy-art { position: relative; min-height: 185px; display: grid; place-items: center; overflow: hidden; border-radius: 15px; background: #f7dfe5; }.strategy-art::before { content:""; position:absolute; width:155px;height:155px;border-radius:50%;background:#f5edbd;left:15%;bottom:-45px; }.strategy-sun { position:absolute; top:18px; right:22px; color:#d5a74a; font-size:35px; }.strategy-figure { position:relative; z-index:1; font-size:90px; filter: drop-shadow(0 8px 2px #b99); }.strategy-toy { position:absolute; z-index:2; bottom:14px; left:22%; font-size:35px; }.strategy-star { position:absolute; top:30px; left:25%; color:#fff; font-size:26px; }.strategy-feature > div:last-child { padding-top: 22px; }.strategy-feature h3 { margin: 7px 0; font-size: 21px; }.strategy-feature p { margin: 0; color: var(--muted); font-size: 11px; }.strategy-feature .text-link { margin-top: 12px; }
+.strategy-list { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; }.strategy-item { display:flex; gap:12px; align-items:flex-start; padding:15px 13px; border:1px solid var(--line); border-radius:14px; background:var(--paper); }.strategy-item span { flex-shrink:0; width:33px;height:33px;display:grid;place-items:center;border-radius:11px;background:var(--blue);font-size:16px; }.strategy-item h3 { margin:1px 0 4px; font-size:12px; }.strategy-item p { margin:0;color:var(--muted);font-size:10px;line-height:1.55; }
+.activity-toolbar { display:flex; align-items:center; gap:15px; margin-bottom:20px; }.filter-label { font-size:11px;font-weight:800; }.filter-buttons { display:flex; gap:5px;padding:4px;border-radius:30px;background:#f3e9e4; }.filter-button { padding:7px 12px;border:0;border-radius:22px;background:transparent;color:#77716e;font-size:10px;cursor:pointer; }.filter-button.active { color:white;background:#d47f92; }.activity-count { margin-left:auto;color:var(--muted);font-size:10px; }
+.activity-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:14px; }.activity-card { border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden;transition:transform .25s,box-shadow .25s; }.activity-card[hidden] { display:none; }.activity-card summary { display:flex;gap:12px;align-items:center;padding:17px;list-style:none;cursor:pointer; }.activity-card summary::-webkit-details-marker {display:none}.activity-emoji { width:44px;height:44px;display:grid;place-items:center;flex-shrink:0;border-radius:14px;background:var(--activity-bg,#f9e5e9);font-size:23px; }.activity-title {flex:1}.activity-title h3 {margin:0 0 4px;font-size:14px}.activity-title small {color:var(--muted);font-size:9px}.activity-arrow {color:#b47b89;font-size:18px;transition:transform .2s}.activity-card[open] .activity-arrow {transform:rotate(45deg)}.activity-body {padding:0 17px 17px;border-top:1px solid var(--line);animation:reveal .2s ease}.activity-body p,.activity-body li {color:var(--muted);font-size:10px}.activity-body h4 {margin:11px 0 4px;font-size:10px}.activity-body ul,.activity-body ol {margin:4px 0;padding-left:17px}.activity-tags {display:flex;gap:7px;margin:0 17px 16px}.activity-tags span {padding:4px 8px;border-radius:20px;background:var(--cream);color:#72777c;font-size:9px}
+.checklist-grid { display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px; }.check-item {display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}.check-item>span {width:27px;height:27px;display:grid;place-items:center;flex-shrink:0;border-radius:9px;color:#659775;background:#e6f2e8;font-size:14px}.check-item h3 {margin:0 0 3px;font-size:12px}.check-item p {margin:0;color:var(--muted);font-size:10px}
+.family-callout {display:flex;align-items:center;gap:19px;margin-top:35px;padding:22px 24px;border-radius:18px;background:#f8eddb}.family-emoji {width:52px;height:52px;display:grid;place-items:center;flex-shrink:0;border-radius:17px;background:#fff9e9;font-size:27px}.family-callout>div:nth-child(2) {flex:1}.family-callout h3 {margin:3px 0 5px;font-size:18px}.family-callout p {max-width:730px;margin:0;color:#6d6c68;font-size:10px}.family-callout .button {flex-shrink:0}
+.section-lilac {display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:65px}.family-section-art {position:relative;min-height:320px;display:grid;place-items:center;overflow:hidden;border-radius:42% 58% 48% 52% / 54% 46% 54% 46%;background:#e8ddf1}.family-blob {width:210px;height:210px;display:grid;place-items:center;border-radius:50%;color:#db8293;background:#f8e6e9;font-size:66px}.family-person {position:absolute;font-size:65px;filter:drop-shadow(0 6px 2px rgba(94,71,81,.12))}.family-person.p1 {left:4%;bottom:28px}.family-person.p2 {left:40%;bottom:21px;font-size:75px}.family-person.p3 {right:2%;bottom:28px}.family-flower {position:absolute;top:24px;right:17%;color:#cd839d;font-size:37px}.family-section-copy>p {max-width:580px;color:var(--muted);font-size:12px}.family-steps {display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-top:20px}.family-step {display:flex;gap:10px;align-items:flex-start}.family-step>span {font-size:18px}.family-step b {display:block;font:800 11px var(--font-display)}.family-step small {color:var(--muted);font-size:9px}
+.classroom-layout {display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.classroom-illustration {position:relative;min-height:365px;overflow:hidden;border-radius:20px;background:linear-gradient(180deg,#f9e9db 0 65%,#ddb992 65%);box-shadow:inset 0 -18px 0 rgba(137,90,54,.08)}.classroom-illustration::before {position:absolute;content:"";inset:30px 28px 95px;border:7px solid #f2d1bd;border-radius:8px;background:#f8ebdf}.window-scene {position:absolute;top:56px;left:50%;width:115px;height:102px;display:flex;align-items:flex-start;justify-content:center;border:8px solid #fff9ee;background:linear-gradient(#b8dff0,#e7f6d2);transform:translateX(-50%)}.window-scene span {color:#f3c957;font-size:25px}.window-scene i {position:absolute;top:13px;left:10px;color:#fff;font-size:22px}.window-scene b {position:absolute;right:4px;bottom:0;font-size:30px}.wall-poster {position:absolute;top:54px;left:12%;padding:10px 14px;border:5px solid #e8c996;border-radius:5px;background:#f3ffdf;color:#697d6b;text-align:center;font:800 13px var(--font-display);line-height:1.8;transform:rotate(-3deg)}.bookshelf {position:absolute;z-index:2;top:183px;right:10%;width:85px;height:100px;display:flex;flex-direction:column;justify-content:space-evenly;padding:8px;border:7px solid #c99460;border-bottom:11px solid #b17e4f;background:#f1d6ae}.bookshelf i {height:9px;border-radius:3px;background:#91b6a4}.bookshelf i:nth-child(2){width:74%;background:#db8e93}.bookshelf i:nth-child(3){width:80%;background:#e5bc66}.bookshelf i:nth-child(4){width:65%;background:#9e8bc5}.mini-table {position:absolute;z-index:3;left:31%;bottom:73px;width:144px;height:25px;border-radius:50%;background:#cf9461;box-shadow:0 44px 0 -8px #ae805b}.mini-table span {position:absolute;left:54px;top:-35px;font-size:30px}.mini-chair {position:absolute;z-index:2;left:25%;bottom:33px;width:55px;height:48px;border:7px solid #8e9ba8;border-bottom:10px solid #80909b;border-radius:9px 9px 4px 4px}.floor-mat {position:absolute;left:55%;bottom:21px;width:132px;height:60px;display:grid;place-items:center;border-radius:50%;color:#ab7b9b;background:#e8d8e9;font-size:17px}.accessible-sign {position:absolute;right:27%;bottom:36px;color:#628caa;font-size:28px}.room-plant {position:absolute;z-index:3;left:5%;bottom:17px;font-size:39px}.classroom-tips {display:grid;grid-template-columns:1fr 1fr;gap:13px}.classroom-tip {padding:14px;border:1px solid var(--line);border-radius:13px;background:var(--paper)}.classroom-tip span {font-size:19px}.classroom-tip h3 {margin:6px 0 3px;font-size:11px}.classroom-tip p {margin:0;color:var(--muted);font-size:9px;line-height:1.5}
+.resource-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.resource-card {padding:18px 16px;border:1px solid rgba(110,143,118,.13);border-radius:15px;background:var(--paper);transition:transform .2s,box-shadow .2s}.resource-card>span {width:43px;height:43px;display:grid;place-items:center;margin-bottom:12px;border-radius:13px;background:#eaf3e9;font-size:23px}.resource-card h3 {margin:0 0 5px;font-size:12px}.resource-card p {margin:0;color:var(--muted);font-size:9px}.download-panel {display:flex;align-items:center;gap:15px;margin-top:23px;padding:18px 20px;border-radius:15px;background:#e9f2e8}.download-icon {width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:#d4e5d4;color:#598564;font-size:21px}.download-panel>div:nth-child(2){flex:1}.download-panel strong {font:800 12px var(--font-display)}.download-panel p {margin:3px 0 0;color:var(--muted);font-size:10px}
+.game-section {display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px}.game-copy>p {max-width:500px;color:var(--muted);font-size:12px}.development-pills {display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 22px}.development-pills span {padding:7px 10px;border:1px solid var(--line);border-radius:25px;background:var(--paper);font-size:9px}.game-art {position:relative;min-height:320px;display:grid;place-items:center;overflow:hidden;border-radius:25px;background:#e7f1ed}.game-art::before {position:absolute;content:"";width:240px;height:240px;border-radius:50%;background:#f9edc9;right:-20px;top:-40px}.game-cloud {position:absolute;top:24px;left:20%;color:#fff;font-size:56px}.game-rainbow {position:absolute;top:52px;right:20%;font-size:67px}.game-children {position:relative;z-index:1;margin-top:45px;padding:27px 25px;border-radius:48% 52% 30% 30%;background:#d6e5c4;font-size:55px;white-space:nowrap}.game-blocks {position:absolute;z-index:2;left:13%;bottom:25px;padding:10px;border-radius:12px;background:#fff9;font-size:23px;line-height:1.2}.game-heart {position:absolute;right:15%;bottom:19%;color:#d2788d;font-size:43px}
+.rights-layout {display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:stretch}.rights-list {display:grid;grid-template-columns:1fr 1fr;gap:10px}.right-item {display:flex;gap:10px;padding:14px;border-radius:13px;background:var(--paper);border:1px solid var(--line)}.right-item>span {font-size:19px}.right-item h3 {margin:1px 0 4px;font-size:12px}.right-item p {margin:0;color:var(--muted);font-size:9px}.law-card {padding:23px;border-radius:18px;background:#ece6f5}.law-symbol {width:42px;height:42px;display:grid;place-items:center;margin-bottom:14px;border-radius:13px;color:#806bac;background:#fff9;font-size:24px}.law-card h3 {margin:6px 0 10px;font-size:18px}.law-card p {color:#686273;font-size:10px}.law-card a {display:inline-block;margin-top:5px;color:#806bac;font-size:10px;font-weight:800}
+.myth-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.myth-card {min-height:174px;padding:19px;border:0;border-radius:16px;text-align:left;background:#f7edf0;cursor:pointer;transition:transform .2s;}.myth-card:nth-child(3n+2){background:#eaf3f7}.myth-card:nth-child(3n){background:#f8f1db}.myth-card:hover{transform:translateY(-4px)}.myth-card .myth-label {display:flex;justify-content:space-between;color:#a86a7a;font-size:9px;font-weight:900;letter-spacing:.1em}.myth-card h3 {margin:13px 0 9px;font-size:14px;line-height:1.4}.myth-card p {display:none;margin:0;color:var(--muted);font-size:10px}.myth-card.revealed p {display:block;animation:reveal .2s ease}.myth-card.revealed h3 {text-decoration:line-through;text-decoration-color:#dc8292}
+.glossary-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.glossary-item {padding:14px 16px;border-radius:13px;background:var(--paper);border:1px solid var(--line)}.glossary-item h3 {margin:0 0 4px;color:#b56e82;font-size:12px}.glossary-item p {margin:0;color:var(--muted);font-size:9px}
+.evaluation-section {display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:center}.evaluation-art {position:relative;min-height:360px;display:grid;place-items:center;border-radius:45% 55% 52% 48%;background:#edf4e9}.eval-clipboard {width:165px;height:220px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-evenly;padding:25px 27px;border:7px solid #e8d9bd;border-radius:18px;background:#fffdf6;box-shadow:0 17px 30px #69785a21;transform:rotate(-5deg)}.clip-top {position:absolute;top:-13px;left:57px;width:45px;height:19px;border-radius:7px;background:#bd9d73}.eval-clipboard span {width:23px;height:23px;display:grid;place-items:center;border-radius:7px;color:#fff;background:#8db69a;font-weight:800}.eval-clipboard i {position:absolute;left:63px;color:#d4cbc0;font-size:12px;font-style:normal}.eval-clipboard i:nth-of-type(1){top:67px}.eval-clipboard i:nth-of-type(2){top:123px}.eval-clipboard i:nth-of-type(3){top:178px}.eval-star {position:absolute;top:35px;right:12%;color:#d6b958;font-size:32px}.eval-plant {position:absolute;right:8%;bottom:34px;font-size:47px}.evaluation-copy>p {max-width:650px;color:var(--muted);font-size:11px}.evaluation-copy ol {display:grid;grid-template-columns:1fr 1fr;gap:15px 22px;list-style:none;counter-reset:eval;padding:0}.evaluation-copy li {position:relative;counter-increment:eval;padding-left:34px}.evaluation-copy li::before {position:absolute;left:0;top:0;content:counter(eval,decimal-leading-zero);color:#d08194;font:900 13px var(--font-display)}.evaluation-copy li b {display:block;font:800 12px var(--font-display)}.evaluation-copy li span {display:block;color:var(--muted);font-size:9px}
+.gallery-grid {display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:155px 155px;gap:12px}.gallery-card {position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding:18px;border-radius:17px;background:#f6e5e9;transition:transform .2s}.gallery-card:hover {transform:scale(1.015)}.gallery-card>span {position:absolute;top:17px;right:21px;font-size:52px;filter:drop-shadow(0 7px 5px #6662)}.gallery-card b {font:900 14px var(--font-display)}.gallery-card small {color:#696e70;font-size:9px}.gallery-one {grid-row:span 2;background:linear-gradient(145deg,#d9ebdf,#f5edcb)}.gallery-one>span {top:65px;right:40px;font-size:93px}.gallery-two {background:#f8e7dc}.gallery-three {background:#e7e1f1}.gallery-four {background:#e2eef5}.gallery-five {background:#f8f0d7}
+.quiz-section {display:grid;grid-template-columns:.72fr 1.28fr;gap:60px;align-items:start}.quiz-heading {position:relative;padding-top:30px}.quiz-heading h2 {margin:10px 0;font:900 clamp(34px,4vw,47px)/1.12 var(--font-display);letter-spacing:-.04em}.quiz-heading>p {max-width:320px;color:var(--muted);font-size:11px}.quiz-doodle {margin-top:20px;color:#d690a0;font-size:29px;letter-spacing:9px}.quiz-card {min-height:330px;padding:25px;border:1px solid var(--line);border-radius:19px;background:var(--paper);box-shadow:var(--shadow)}.quiz-top {display:flex;justify-content:space-between;color:var(--muted);font-size:10px;font-weight:700}.progress-track {height:6px;margin:12px 0 21px;overflow:hidden;border-radius:6px;background:#f0e9e5}.progress-bar {height:100%;width:10%;border-radius:inherit;background:#d58396;transition:width .3s}.quiz-question {margin-bottom:18px;font:800 17px/1.35 var(--font-display)}.quiz-options {display:grid;gap:8px}.quiz-option {padding:11px 13px;border:1px solid var(--line);border-radius:11px;text-align:left;background:var(--paper);font-size:10px;cursor:pointer;transition:background .15s,border .15s}.quiz-option:hover:not(:disabled) {border-color:#d58b9b;background:#fff7f8}.quiz-option.correct {border-color:#8fbd99;background:#edf7ef}.quiz-option.incorrect {border-color:#dfa1a1;background:#fff0ef}.quiz-feedback {min-height:20px;margin-top:11px;color:#648f6c;font-size:10px;font-weight:700}.quiz-next {margin-top:10px;padding:10px 14px;border:0;border-radius:10px;color:white;background:#3e4851;font-size:10px;font-weight:700;cursor:pointer}.quiz-result {padding:24px 4px;text-align:center}.quiz-result .result-emoji {font-size:42px}.quiz-result h3 {font-size:21px}.quiz-result p {color:var(--muted);font-size:11px}
+.aula3d-section {padding-bottom:105px}.three-stage {display:grid;grid-template-columns:1fr 280px;min-height:510px;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:var(--shadow)}.three-canvas-wrap {position:relative;min-height:510px;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#fdfbf4 0,#eaf1ee 80%)}.three-canvas-wrap canvas {display:block;width:100%;height:100%;outline:none;touch-action:none}.three-badge {position:absolute;top:18px;left:18px;display:flex;align-items:center;gap:8px;padding:8px 11px;border:1px solid #fff;border-radius:30px;background:#ffffffd9;color:#58635f;font-size:9px;font-weight:900;letter-spacing:.08em}.three-badge .live-dot {background:#83b895;box-shadow:0 0 0 4px #83b89530}.three-controls {position:absolute;right:16px;top:16px;display:grid;gap:7px}.three-controls button {width:37px;height:37px;border:1px solid #ffffff;border-radius:12px;background:#ffffffdb;box-shadow:0 4px 12px #3344  ;font-size:19px;cursor:pointer;transition:transform .2s}.three-controls button:hover {transform:scale(1.07)}.three-controls button:last-child {font-size:16px}.three-hint {position:absolute;bottom:14px;left:50%;padding:7px 12px;border-radius:30px;background:#ffffffd9;color:#626c6a;text-align:center;font-size:9px;transform:translateX(-50%);white-space:nowrap}.three-sidebar {padding:23px 20px}.three-sidebar h3 {margin:6px 0;font-size:21px}.three-sidebar>p {margin-bottom:15px;color:var(--muted);font-size:10px}.zone-buttons {display:grid;grid-template-columns:1fr 1fr;gap:7px}.zone-button {padding:9px 7px;border:1px solid var(--line);border-radius:10px;text-align:left;background:var(--paper);font-size:9px;font-weight:700;cursor:pointer;transition:all .2s}.zone-button:hover,.zone-button.active {border-color:#d792a1;background:#fff1f3}.zone-button span {display:block;margin-bottom:3px;font-size:16px}.object-info {min-height:154px;margin-top:15px;padding:13px;border-radius:13px;background:#f7f0f3}.object-info .info-symbol {float:right;color:#c77a8b;font-size:19px}.object-info h4 {margin:6px 0;font-size:13px}.object-info p {margin:0;color:var(--muted);font-size:9px}.three-access-note {display:flex;gap:9px;margin-top:14px;color:#5a8b6a;font-size:19px}.three-access-note span {color:var(--muted);font-size:9px}.three-loading {position:absolute;z-index:3;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:#f3f4ed;color:#647269;font-size:12px;transition:opacity .4s}.three-loading small {color:#89918e;font-size:9px}.three-loading.loaded {opacity:0;pointer-events:none}.loading-spinner {width:30px;height:30px;border:3px solid #dfe9df;border-top-color:#80aa8a;border-radius:50%;animation:spin .8s linear infinite}.three-fallback {margin-top:12px;padding:12px;border-radius:10px;color:#8e5e56;background:#fff0e8;font-size:11px}
+.closing-banner {position:relative;display:flex;align-items:center;gap:27px;width:min(1120px,89%);margin:0 auto 75px;padding:31px 35px;border-radius:22px;background:#fae8ec}.closing-banner>div:nth-child(2) {flex:1}.closing-flower {width:55px;height:55px;display:grid;place-items:center;flex-shrink:0;border-radius:17px;color:#b66e83;background:#fff7f0;font-size:30px}.closing-banner h2 {margin:7px 0;font:900 clamp(23px,3vw,34px)/1.18 var(--font-display);letter-spacing:-.03em}.closing-banner p {margin:0;color:#6c6d6d;font-size:10px}.closing-spark {position:absolute;top:15px;right:21%;color:#cc8498;font-size:21px}
+.site-footer {display:grid;grid-template-columns:1.2fr 1.3fr 1fr;align-items:center;gap:20px;padding:26px max(5.5vw,calc((100vw - 1200px)/2));border-top:1px solid var(--line)}.footer-brand .brand-mark {width:34px;height:34px;font-size:20px}.footer-brand strong {font-size:11px}.footer-brand small {font-size:9px}.site-footer>p {margin:0;color:var(--muted);font-size:9px}.footer-links {display:flex;justify-content:flex-end;gap:17px;color:var(--muted);font-size:9px}.copyright {grid-column:1/-1;color:var(--muted);font-size:9px}
+.back-to-top {position:fixed;z-index:12;right:22px;bottom:22px;width:42px;height:42px;border:0;border-radius:14px;color:#fff;background:#39434e;box-shadow:0 7px 20px #3343;opacity:0;pointer-events:none;transform:translateY(12px);transition:all .2s;cursor:pointer}.back-to-top.visible {opacity:1;pointer-events:auto;transform:none}.search-launcher {position:fixed;z-index:16;right:22px;top:91px}.search-launcher>button {width:41px;height:41px;border:1px solid var(--line);border-radius:50%;background:var(--paper);box-shadow:0 5px 18px #3342;font-size:25px;cursor:pointer}.search-popover {position:absolute;right:0;top:49px;width:min(320px,calc(100vw - 35px));padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--paper);box-shadow:var(--shadow)}.search-popover[hidden] {display:none}.search-popover label {display:block;margin-bottom:8px;font:800 12px var(--font-display)}.search-popover input {width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font-size:11px;outline:none}.search-popover input:focus {border-color:#d58b9b}.search-results {max-height:210px;overflow:auto}.search-result {display:block;padding:9px 2px;border-bottom:1px solid var(--line);font-size:10px}.search-result:hover {color:#bc7185}.search-empty {padding:12px 0;color:var(--muted);font-size:10px}
+body.dark-mode .site-header {background:color-mix(in srgb,var(--paper) 90%,transparent)}body.dark-mode .eyebrow {background:#382e37}body.dark-mode .principle-card p,body.dark-mode .law-card p,body.dark-mode .family-callout p {color:#555}body.dark-mode .section-tinted,body.dark-mode .section-peach,body.dark-mode .section-mint,body.dark-mode .section-lilac {background:#272e38}body.dark-mode .note-banner,body.dark-mode .family-callout,body.dark-mode .law-card,body.dark-mode .game-art {background:#303845}body.dark-mode .myth-card:nth-child(3n+2),body.dark-mode .myth-card:nth-child(3n),body.dark-mode .myth-card {background:#303845}body.dark-mode .hero-art {background:#342e39}body.dark-mode .hero-art::before {background:#493947}body.dark-mode .art-caption,body.dark-mode .three-badge,body.dark-mode .three-controls button,body.dark-mode .three-hint {background:#252b34e8;color:#e8e9e9;border-color:#48515c}body.dark-mode .three-canvas-wrap {background:#2c3540}body.dark-mode .object-info {background:#303845}body.dark-mode .three-loading {background:#2c3540;color:#e8e9e9}
+@keyframes float {0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes reveal {from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}@keyframes spin {to{transform:rotate(360deg)}}
+@media (max-width: 950px) {
+  .site-header {padding:0 4%}.main-nav {gap:13px}.main-nav a {font-size:10px}.hero {min-height:570px;grid-template-columns:.92fr 1.08fr}.hero-art {min-height:405px}.hero-kid {transform:scale(.85)}.kid-one {left:12%}.kid-two{left:40%}.kid-three{right:7%}.section {padding-top:75px;padding-bottom:75px}.section-tinted,.section-peach,.section-mint,.section-lilac{padding-right:5.5%;padding-left:5.5%}.three-stage {grid-template-columns:1fr 245px}.three-canvas-wrap,.three-stage {min-height:460px}.three-canvas-wrap {min-height:460px}
+}
+@media (max-width: 720px) {
+  .site-header {height:68px;gap:10px}.brand strong{font-size:11px}.brand small{font-size:8px}.brand-mark{width:34px;height:34px}.menu-toggle{display:block;margin-left:auto}.header-actions{gap:7px}.header-cta{padding:9px 12px;font-size:10px}.main-nav{position:absolute;top:67px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:8px 5% 13px;border-bottom:1px solid var(--line);background:var(--paper);box-shadow:0 12px 18px #3331}.main-nav.open{display:flex}.main-nav a{padding:11px 4px;border-bottom:1px solid var(--line);font-size:12px}.hero{grid-template-columns:1fr;gap:10px;padding-top:47px;padding-bottom:48px}.hero-copy{padding-bottom:0}.hero h1{font-size:clamp(47px,12vw,67px)}.hero-lead{max-width:540px;font-size:13px}.hero-art{width:min(100%,520px);min-height:400px;margin:10px auto 0}.hero-bottom-note{display:none}.impact-strip{flex-wrap:wrap;gap:10px 21px;justify-content:flex-start;padding:15px 6%;font-size:9px}.section-wrap,.section{width:89%}.section{padding-top:65px;padding-bottom:65px}.section-tinted,.section-peach,.section-mint,.section-lilac{width:100%;padding-right:5.5%;padding-left:5.5%}.section-heading-row{display:block}.section-heading-row>p{margin-top:14px}.section-heading h2,.family-section-copy h2,.game-copy h2,.evaluation-copy h2{font-size:36px}.principle-grid{grid-template-columns:repeat(2,1fr)}.principle-card{min-height:185px;padding:17px}.disability-grid{grid-template-columns:repeat(2,1fr)}.strategy-layout,.classroom-layout,.game-section,.rights-layout,.evaluation-section,.quiz-section{grid-template-columns:1fr;gap:25px}.strategy-feature{display:grid;grid-template-columns:.8fr 1.2fr;gap:17px;align-items:center}.strategy-art{min-height:190px}.strategy-feature>div:last-child{padding-top:0}.strategy-feature h3{font-size:17px}.activity-grid{grid-template-columns:repeat(2,1fr)}.checklist-grid{gap:5px 17px}.section-lilac{grid-template-columns:.85fr 1.15fr;gap:25px}.family-section-art{min-height:250px}.family-person{font-size:49px}.family-person.p2{font-size:58px}.classroom-illustration{min-height:340px}.resource-grid{grid-template-columns:repeat(2,1fr)}.game-art{min-height:280px}.myth-grid{grid-template-columns:repeat(2,1fr)}.glossary-grid{grid-template-columns:repeat(2,1fr)}.evaluation-art{min-height:285px}.evaluation-copy ol{gap:14px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:150px 140px 140px}.gallery-one{grid-row:span 2}.gallery-one>span{font-size:70px}.quiz-section{gap:10px}.quiz-heading{padding-top:0}.quiz-heading>p{max-width:500px}.quiz-card{min-height:0}.three-stage{grid-template-columns:1fr}.three-canvas-wrap{min-height:400px}.three-sidebar{padding:20px}.zone-buttons{grid-template-columns:repeat(4,1fr)}.zone-button{font-size:8px}.zone-button span{font-size:15px}.object-info{min-height:0}.closing-banner{width:89%;flex-wrap:wrap;gap:14px;padding:22px}.closing-banner>div:nth-child(2){flex-basis:calc(100% - 70px)}.closing-banner .button{margin-left:69px}.site-footer{grid-template-columns:1fr 1fr;padding:24px 5.5%}.site-footer>p{grid-column:1/-1;grid-row:2}.footer-links{gap:11px}.copyright{grid-row:3}.search-launcher{top:78px;right:14px}
+}
+@media (max-width: 480px) {
+  .brand{gap:7px}.brand strong{font-size:9px}.brand small{font-size:7px}.brand-mark{width:31px;height:31px}.icon-button,.menu-toggle{width:33px;height:33px}.header-cta{display:none}.hero-actions .button{font-size:10px;padding:12px}.hero-art{min-height:320px}.hero-art::before{width:300px;height:300px;top:28px}.hero-rainbow{top:88px;transform:translateX(-50%) scale(.8)}.hero-kid{transform:scale(.73);transform-origin:bottom center;bottom:44px}.kid-one{left:7%}.kid-two{left:37%;bottom:39px}.kid-three{right:3%;bottom:42px}.hero-floor{height:130px}.hero-sun{top:35px;right:48px;width:48px;height:48px}.art-caption{top:37%;left:2%;transform:scale(.85) rotate(-3deg);transform-origin:left center}.hero-plant{font-size:39px;bottom:82px}.plant-right{bottom:83px}.toy-block{bottom:23px;width:35px;height:35px}.block-a{left:26%}.block-b{right:25%;bottom:23px}.toy-ball{width:34px;height:34px;right:9%;bottom:21px;font-size:27px}.section-heading h2,.family-section-copy h2,.game-copy h2,.evaluation-copy h2{font-size:32px}.section-heading{margin-bottom:27px}.principle-grid,.disability-grid,.activity-grid,.myth-grid,.glossary-grid{grid-template-columns:1fr}.principle-card{min-height:160px}.disability-card summary p{min-height:0}.strategy-feature{grid-template-columns:1fr}.strategy-art{min-height:175px}.strategy-list{grid-template-columns:1fr}.activity-toolbar{flex-wrap:wrap;gap:8px}.activity-count{margin-left:0}.activity-card summary{padding:14px}.checklist-grid{grid-template-columns:1fr}.family-callout{align-items:flex-start;flex-wrap:wrap;padding:18px}.family-callout>div:nth-child(2){flex-basis:calc(100% - 75px)}.family-callout .button{margin-left:70px}.section-lilac{grid-template-columns:1fr}.family-section-art{min-height:260px;order:2}.family-steps{gap:13px}.classroom-tips{grid-template-columns:1fr 1fr;gap:8px}.classroom-tip{padding:10px}.resource-grid{grid-template-columns:1fr 1fr;gap:9px}.resource-card{padding:13px}.download-panel{flex-wrap:wrap}.download-panel>div:nth-child(2){flex:1 1 70%}.download-panel .button{margin-left:58px}.game-children{font-size:39px}.rights-list{grid-template-columns:1fr}.evaluation-copy ol{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:125px 125px 125px}.gallery-card{padding:12px}.gallery-card b{font-size:11px}.gallery-card>span{font-size:37px}.gallery-one>span{font-size:60px}.quiz-card{padding:18px}.quiz-question{font-size:15px}.zone-buttons{grid-template-columns:repeat(2,1fr)}.three-canvas-wrap{min-height:340px}.three-hint{width:87%;font-size:8px}.three-badge{top:12px;left:12px;font-size:8px}.three-controls{right:11px;top:11px}.three-controls button{width:33px;height:33px}.closing-banner{display:grid;grid-template-columns:52px 1fr;gap:12px}.closing-flower{width:48px;height:48px}.closing-banner>div:nth-child(2){grid-column:2}.closing-banner .button{grid-column:2;margin:0;justify-self:start}.site-footer{grid-template-columns:1fr}.site-footer>p,.footer-links,.copyright{grid-column:1}.footer-links{justify-content:flex-start}.copyright{grid-row:auto}
+}
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior:auto !important;animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important; } }
+.three-stage { height:510px; }
+.three-canvas-wrap { height:510px; }
+@media (max-width: 950px) and (min-width: 721px) {
+  .three-stage { height:460px; min-height:460px; }
+  .three-canvas-wrap { height:460px; min-height:460px; }
+}
+@media (max-width: 720px) {
+  .three-stage { height:auto; min-height:0; }
+  .three-canvas-wrap { height:400px; min-height:400px; }
+}
+@media (max-width: 480px) {
+  .three-canvas-wrap { height:340px; min-height:340px; }
+}
+.hero-art { background: linear-gradient(145deg,#ffe5ed 4%,#f8e9ff 48%,#ddf0e2 100%); }
+.hero-art::before { background: radial-gradient(circle at 30% 25%,#fff5c9 0 15%,#f9dbe5 76%); }
+.hero-people-image { position:absolute;z-index:2;left:-4%;bottom:23px;width:108%;height:auto;max-height:91%;object-fit:contain;filter:drop-shadow(0 11px 8px #614c5824); }
+.hero-kid { display:none; }
+.hero-art .hero-floor { background:linear-gradient(90deg,#ebd1a7,#f3dfb7,#e2c59d); }
+.principle-card.pink { background:linear-gradient(145deg,#ffe6ec,#f7d8e2); }
+.principle-card.blue { background:linear-gradient(145deg,#e1f4ff,#d3eaf5); }
+.principle-card.yellow { background:linear-gradient(145deg,#fff5c9,#f7e6a8); }
+.principle-card.green { background:linear-gradient(145deg,#e4f5dc,#d3ebd7); }
+.disability-card:nth-child(6n+1) { border-top:4px solid #8bb9d2; }
+.disability-card:nth-child(6n+2) { border-top:4px solid #e6c45e; }
+.disability-card:nth-child(6n+3) { border-top:4px solid #d88da2; }
+.disability-card:nth-child(6n+4) { border-top:4px solid #9c88c2; }
+.disability-card:nth-child(6n+5) { border-top:4px solid #83b395; }
+.disability-card:nth-child(6n+6) { border-top:4px solid #e9a46e; }
+.disability-card summary { padding-top:17px; }
+.disability-icon { position:relative;width:76px;height:58px;overflow:hidden;border:2px solid #fff;border-radius:16px;box-shadow:0 4px 11px #4c465319; }
+.disability-icon img { width:100%;height:100%;object-fit:cover; }
+.disability-icon>span { position:absolute;right:-3px;bottom:-4px;display:grid;place-items:center;width:25px;height:25px;border:2px solid var(--paper);border-radius:50%;background:#fffaf0;font-size:13px; }
+.gallery-card { isolation:isolate; }
+.gallery-card::after { position:absolute;z-index:-1;inset:30% 0 0;content:"";background:linear-gradient(180deg,transparent 0%,rgba(31,43,43,.62) 100%); }
+.gallery-card img { position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s,filter .35s;filter:saturate(1.12); }
+.gallery-card:hover img { transform:scale(1.055);filter:saturate(1.3); }
+.gallery-card b,.gallery-card small { position:relative;z-index:1;color:#fff;text-shadow:0 2px 6px #26322d80; }
+.gallery-card b { font-size:15px; }
+.gallery-card small { color:#fff9f3; }
+.gallery-one img { object-position:center 42%; }
+.gallery-two img,.gallery-three img,.gallery-four img,.gallery-five img { object-position:center 36%; }
+.gallery-one::after { inset:48% 0 0; }
+.gallery-card { border:1px solid #ffffff80;box-shadow:0 8px 24px #4b3b3320; }
+.gallery-two { background:#e88991; }.gallery-three { background:#9484b8; }.gallery-four { background:#75a7c0; }.gallery-five { background:#8caf91; }
+.strategy-feature { background:linear-gradient(145deg,#fff0f2,#f4e7f7); }
+.strategy-art { background:linear-gradient(135deg,#ffdce6,#e9e1f9 55%,#dff0e2); }
+.family-section-art { background:radial-gradient(circle at 50% 40%,#fff0c8 0 14%,#f1dff4 63%,#d9e7f1); }
+.game-art { background:linear-gradient(135deg,#d9f0e7,#f8e4ed 60%,#fbeec6); }
+.gallery-grid { gap:15px; }
+.activity-card:nth-child(4n+1) { border-left:4px solid #df8da0; }
+.activity-card:nth-child(4n+2) { border-left:4px solid #85b4cb; }
+.activity-card:nth-child(4n+3) { border-left:4px solid #dfbd55; }
+.activity-card:nth-child(4n) { border-left:4px solid #80b08c; }
+@media (max-width:720px) {
+  .hero-people-image { left:-2%;width:104%;bottom:18px;max-height:90%; }
+}
+@media (max-width:480px) {
+  .hero-people-image { left:-7%;width:114%;bottom:14px;max-height:88%; }
+  .gallery-card b { font-size:12px; }
+}
+.hero-garden-canvas { position:absolute;z-index:2;inset:0;display:block;width:100%;height:100%;opacity:0;touch-action:pan-y;transition:opacity .7s ease; }
+.hero-art.garden-3d-ready .hero-garden-canvas { opacity:1; }
+.hero-art.garden-3d-ready .garden-fallback-image { opacity:0; }
+.hero-art.garden-3d-ready .hero-sun,
+.hero-art.garden-3d-ready .hero-cloud,
+.hero-art.garden-3d-ready .hero-plant,
+.hero-art.garden-3d-ready .hero-rainbow,
+.hero-art.garden-3d-ready .hero-floor,
+.hero-art.garden-3d-ready .toy-block,
+.hero-art.garden-3d-ready .toy-ball { opacity:0; }
+.garden-label { position:absolute;z-index:4;top:17px;left:50%;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #fff;border-radius:20px;background:#ffffffdf;color:#58745d;font-size:9px;font-weight:800;box-shadow:0 6px 18px #3d59401c;transform:translateX(-50%);white-space:nowrap; }
+.garden-label span { color:#74a77d;font-size:15px; }
+.hero-art.garden-3d-ready .garden-label { background:#ffffffec; }
+.hero-art.garden-3d-ready .art-caption { opacity:0; }
+@media (max-width:480px) {
+  .garden-label { top:11px;padding:7px 10px;font-size:8px; }
+}
+.hero-art { background:linear-gradient(145deg,#ffd8e5 4%,#ebd9ff 49%,#c9f0d7 100%); }
+.hero-art::before { background:radial-gradient(circle at 30% 25%,#fff0a8 0 15%,#ffc4d8 77%); }
+.hero-garden-canvas,.three-canvas-wrap canvas { filter:saturate(1.2) contrast(1.035); }
+.garden-label { color:#326a45; }
+.impact-strip { background:linear-gradient(90deg,#fff0e3,#fff0f5 48%,#e8f7e9); }
+.section-tinted { background:linear-gradient(135deg,#fff5ef,#f9f0ff 55%,#eef8ff); }
+.section-peach { background:linear-gradient(135deg,#fff0e5,#fff0f4 58%,#fff7db); }
+.section-mint { background:linear-gradient(135deg,#eaf8e8,#e6f7f6 55%,#f6f4ff); }
+.section-lilac { background:linear-gradient(135deg,#f5edff,#fff0f5 58%,#e9f4ff); }
+.principle-card.pink { background:linear-gradient(145deg,#ffdce5,#ffc5d4); }
+.principle-card.blue { background:linear-gradient(145deg,#d9f2ff,#bce7fa); }
+.principle-card.yellow { background:linear-gradient(145deg,#fff2b7,#ffdf79); }
+.principle-card.green { background:linear-gradient(145deg,#daf3d8,#bde7c7); }
+.note-banner { background:linear-gradient(100deg,#fff2c9,#ffebdc);border-color:#f1dd9e; }
+.strategy-feature { background:linear-gradient(145deg,#ffe1e8,#f0e2ff); }
+.strategy-art { background:linear-gradient(135deg,#ffcbd9,#e3d4ff 53%,#c9f0d7); }
+.family-section-art { background:radial-gradient(circle at 50% 40%,#ffe793 0 14%,#edcbff 64%,#cde9ff); }
+.game-art { background:linear-gradient(135deg,#c9f0d9,#ffdce9 60%,#ffedab); }
+.gallery-card img { filter:saturate(1.24) contrast(1.025); }
+.gallery-card:hover img { filter:saturate(1.42) contrast(1.04); }
+.resource-card>span { background:linear-gradient(145deg,#d9f2d9,#c8eaff); }
+.download-panel { background:linear-gradient(100deg,#def4df,#d8f2f3); }
+.progress-track { background:#e9dfed; }
+.progress-bar { background:linear-gradient(90deg,#e35d83,#995ec7,#3da7bd); }
+.filter-button.active { background:#c94e70; }
+.three-badge .live-dot { background:#41ad6d;box-shadow:0 0 0 4px #41ad6d30; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-garden-canvas,.three-canvas-wrap canvas { filter:saturate(1.13); }
+}
+
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module">
+const canvasHost = document.getElementById("threeCanvasWrap");
+const loading = document.getElementById("threeLoading");
+const fallback = document.getElementById("threeFallback");
+
+try {
+  const THREE = await import("three");
+  const { OrbitControls } = await import("three/addons/controls/OrbitControls.js");
+  buildClassroom(THREE, OrbitControls);
+} catch (error) {
+  console.error("No se pudo iniciar el aula 3D:", error);
+  loading.hidden = true;
+  fallback.hidden = false;
+}
+
+function buildClassroom(THREE, OrbitControls) {
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color("#eaf1ee");
+  scene.fog = new THREE.Fog("#eaf1ee", 20, 42);
+  const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 70);
+  camera.position.set(12.5, 10.5, 15.5);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: "low-power" });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.65));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.18;
+  renderer.domElement.setAttribute("aria-label", "Aula infantil inclusiva 3D. Arrastra para girar y toca objetos para explorar.");
+  renderer.domElement.tabIndex = 0;
+  canvasHost.insertBefore(renderer.domElement, loading);
+
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.target.set(0, 1.1, -0.5);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.07;
+  controls.minDistance = 9;
+  controls.maxDistance = 25;
+  controls.maxPolarAngle = Math.PI * 0.48;
+  controls.minPolarAngle = Math.PI * 0.16;
+  controls.enablePan = true;
+  controls.panSpeed = 0.58;
+  controls.rotateSpeed = 0.62;
+  controls.zoomSpeed = 0.75;
+
+  scene.add(new THREE.HemisphereLight("#ffffff", "#b8a98d", 2.15));
+  const sunlight = new THREE.DirectionalLight("#fff5db", 3);
+  sunlight.position.set(-5, 12, 8);
+  sunlight.castShadow = true;
+  sunlight.shadow.mapSize.set(1024, 1024);
+  sunlight.shadow.camera.left = -12;
+  sunlight.shadow.camera.right = 12;
+  sunlight.shadow.camera.top = 12;
+  sunlight.shadow.camera.bottom = -12;
+  sunlight.shadow.bias = -0.0004;
+  scene.add(sunlight);
+  const fill = new THREE.DirectionalLight("#d8eaff", 1.1);
+  fill.position.set(8, 7, -6);
+  scene.add(fill);
+
+  const mats = {};
+  const mat = (name, color, roughness = 0.82) => {
+    if (!mats[name]) mats[name] = new THREE.MeshStandardMaterial({ color, roughness });
+    return mats[name];
+  };
+  const clickable = [];
+  const clickableGroups = new Map();
+  const box = (parent, name, size, pos, color, options = {}) => {
+    const geometry = new THREE.BoxGeometry(...size);
+    const material = typeof color === "string" ? mat(`${name}-${color}`, color, options.roughness) : color;
+    const mesh = new THREE.Mesh(geometry, material);
+    mesh.name = name;
+    mesh.position.set(...pos);
+    mesh.castShadow = options.castShadow !== false;
+    mesh.receiveShadow = options.receiveShadow !== false;
+    if (options.rotation) mesh.rotation.set(...options.rotation);
+    parent.add(mesh);
+    if (options.clickable) {
+      mesh.userData.info = options.info;
+      mesh.userData.zone = options.zone;
+      clickable.push(mesh);
+      if (!clickableGroups.has(options.zone)) clickableGroups.set(options.zone, []);
+      clickableGroups.get(options.zone).push(mesh);
+    }
+    return mesh;
+  };
+  const cylinder = (parent, name, radiusTop, radiusBottom, height, pos, color, radial = 12) => {
+    const mesh = new THREE.Mesh(
+      new THREE.CylinderGeometry(radiusTop, radiusBottom, height, radial),
+      mat(`${name}-${color}`, color)
+    );
+    mesh.name = name;
+    mesh.position.set(...pos);
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    parent.add(mesh);
+    return mesh;
+  };
+  const sphere = (parent, name, radius, pos, color, segments = 14) => {
+    const mesh = new THREE.Mesh(new THREE.SphereGeometry(radius, segments, 10), mat(`${name}-${color}`, color));
+    mesh.name = name;
+    mesh.position.set(...pos);
+    mesh.castShadow = true;
+    parent.add(mesh);
+    return mesh;
+  };
+  const group = (parent, name, pos = [0, 0, 0]) => {
+    const result = new THREE.Group();
+    result.name = name;
+    result.position.set(...pos);
+    parent.add(result);
+    return result;
+  };
+  const clickableBox = (parent, name, size, pos, color, zone, info, options = {}) =>
+    box(parent, name, size, pos, color, { ...options, clickable: true, zone, info });
+
+  const wood = ["#d9b98f", "#e3c9a5", "#d4b28a", "#e7d0ac", "#cfae84"];
+  box(scene, "Piso de madera", [12.4, 0.22, 8.5], [0, -0.16, -0.1], "#cdb18a");
+  for (let row = 0; row < 11; row++) {
+    const z = -4.06 + row * 0.77;
+    box(scene, `Tabla de piso ${row + 1}`, [12.25, 0.035, 0.74], [0, -0.025, z], wood[row % wood.length], { castShadow: false });
+    for (let seam = -5; seam <= 5; seam++) {
+      const x = seam * 1.12 + ((row % 2) * 0.55);
+      if (x > -6 && x < 6) box(scene, `Junta de madera ${row}-${seam}`, [0.018, 0.009, 0.72], [x, -0.003, z], "#b79168", { castShadow: false });
+    }
+  }
+  box(scene, "Pared trasera", [12.2, 4.3, 0.25], [0, 2.1, -4.18], "#f2d9c9");
+  box(scene, "Pared lateral izquierda", [0.25, 4.3, 8.4], [-6.02, 2.1, -0.05], "#e7e5f2");
+  box(scene, "Pared lateral derecha", [0.25, 4.3, 5.3], [6.02, 2.1, -1.65], "#dbece3");
+  box(scene, "Zócalo trasero", [12.1, 0.18, 0.08], [0, 0.17, -4.01], "#e9c7ae");
+  box(scene, "Zócalo izquierdo", [0.08, 0.18, 8.2], [-5.85, 0.17, -0.05], "#cbc7df");
+  box(scene, "Viga de pared", [12.1, 0.08, 0.08], [0, 3.16, -4.01], "#faeee4");
+  // La abertura frontal se mantiene libre para que se aprecie la distribución interior.
+
+  const windowFrame = group(scene, "Ventana grande", [-2.9, 2.35, -4.005]);
+  const glass = new THREE.MeshStandardMaterial({ color: "#b9ddec", roughness: 0.25, metalness: 0.04, transparent: true, opacity: 0.8 });
+  box(windowFrame, "Cristal de ventana", [3.15, 1.72, 0.07], [0, 0, 0], glass, { castShadow: false });
+  box(windowFrame, "Marco ventana arriba", [3.32, 0.12, 0.13], [0, 0.91, -0.04], "#fff8eb");
+  box(windowFrame, "Marco ventana abajo", [3.32, 0.12, 0.13], [0, -0.91, -0.04], "#fff8eb");
+  box(windowFrame, "Marco ventana izquierda", [0.12, 1.82, 0.13], [-1.6, 0, -0.04], "#fff8eb");
+  box(windowFrame, "Marco ventana derecha", [0.12, 1.82, 0.13], [1.6, 0, -0.04], "#fff8eb");
+  box(windowFrame, "División ventana", [0.09, 1.75, 0.14], [0, 0, -0.05], "#fff8eb");
+  box(windowFrame, "Alféizar", [3.55, 0.12, 0.32], [0, -0.98, 0.02], "#d8b48e");
+  sphere(scene, "Sol decorativo", 0.38, [-4.7, 3.38, -3.98], "#f5cf73", 18);
+
+  // Pizarrón de altura infantil y apoyos de comunicación visual.
+  const boardInfo = "Pizarra accesible: una superficie a una altura cómoda permite que el grupo comparta dibujos, elecciones e ideas. Añade imágenes, palabras y señas según las formas de comunicación del aula.";
+  clickableBox(scene, "Pizarra infantil", [2.4, 1.2, 0.09], [2.65, 1.78, -3.96], "#86a995", "pizarra", boardInfo);
+  box(scene, "Marco pizarrón superior", [2.52, 0.09, 0.13], [2.65, 2.4, -3.87], "#d9b579");
+  box(scene, "Marco pizarrón inferior", [2.52, 0.09, 0.13], [2.65, 1.16, -3.87], "#d9b579");
+  box(scene, "Tiza de colores", [0.35, 0.08, 0.07], [2.1, 1.62, -3.85], "#fff4d5");
+  for (let i = 0; i < 4; i++) {
+    box(scene, `Pictograma ${i + 1}`, [0.43, 0.42, 0.08], [-4.45 + i * 0.8, 0.92, -4.005], ["#f4df9e", "#d9e8d9", "#e7dff0", "#f2dbe0"][i], { castShadow: false });
+    sphere(scene, `Símbolo pictograma ${i + 1}`, 0.1, [-4.45 + i * 0.8, 0.95, -3.94], ["#db9a74", "#80a997", "#9782b4", "#d18394"][i], 10);
+  }
+  const pictogram = scene.children.find(obj => obj.name === "Pictograma 1");
+  if (pictogram) {
+    pictogram.userData.zone = "pictogramas";
+    pictogram.userData.info = "Pictogramas: imágenes consistentes pueden anticipar rutinas, apoyar elecciones y hacer más accesible la comunicación. Se acuerdan con el niño, la familia y sus profesionales.";
+    clickable.push(pictogram);
+    clickableGroups.set("pictogramas", [pictogram]);
+  }
+
+  // Alfombra central con espacios despejados alrededor.
+  const rug = new THREE.Mesh(new THREE.CylinderGeometry(2.35, 2.35, 0.08, 48), mat("Alfombra", "#e9d8e8"));
+  rug.name = "Alfombra de juegos";
+  rug.position.set(0.35, 0.015, 0.1);
+  rug.receiveShadow = true;
+  scene.add(rug);
+  for (let i = 0; i < 8; i++) {
+    const angle = (i / 8) * Math.PI * 2;
+    sphere(scene, `Motivo de alfombra ${i}`, 0.13, [0.35 + Math.cos(angle) * 1.85, 0.075, 0.1 + Math.sin(angle) * 1.85], ["#dc94a5", "#9ab9a5", "#e4c15e", "#8daec6"][i % 4], 10);
+  }
+
+  // Mesa adaptada central con patas apartadas para facilitar el acercamiento.
+  const tableZone = group(scene, "Mesa de exploración", [-1.0, 0, 0.2]);
+  clickableBox(tableZone, "Mesa adaptada", [2.05, 0.17, 1.12], [0, 0.94, 0], "#d7a979", "mesa", "Mesa adaptada: su altura, estabilidad y espacio libre inferior facilitan el acercamiento desde distintas posturas. Los materiales se colocan al alcance para favorecer elección y autonomía.");
+  for (const [x, z] of [[-0.8,-0.39],[-0.8,0.39],[0.8,-0.39],[0.8,0.39]]) {
+    box(tableZone, "Pata de mesa", [0.1, 0.84, 0.1], [x, 0.46, z], "#b77e55");
+  }
+  clickableBox(tableZone, "Bandeja táctil", [0.49, 0.08, 0.42], [-0.38, 1.07, 0], "#94b69d", "materiales", "Bandeja sensorial: ofrece pocas opciones a la vez con texturas y formas seguras. Permite explorar con la vista, el tacto o una herramienta; respeta el rechazo y las pausas.");
+  sphere(tableZone, "Pelota sensorial", 0.21, [0.35, 1.23, -0.08], "#e5bf62");
+  const adaptedInfo = "Una silla de tamaño infantil y una alternativa con brazos estables permiten elegir postura. Mantén un espacio libre para aproximarse con silla de ruedas y revisa que los apoyos sean seguros.";
+  for (const [x,z,color] of [[-1.6,0.5,"#84a9c2"],[1.5,-0.8,"#d98c99"]]) {
+    const seat = group(scene, "Silla infantil accesible", [x, 0, z]);
+    clickableBox(seat, "Asiento infantil", [0.65, 0.13, 0.62], [0, 0.47, 0], color, "mesa", adaptedInfo);
+    box(seat, "Respaldo infantil", [0.65, 0.65, 0.12], [0, 0.82, -0.25], color);
+    for (const [lx,lz] of [[-0.22,-0.2],[0.22,-0.2],[-0.22,0.2],[0.22,0.2]]) box(seat, "Pata de silla", [0.08,0.42,0.08], [lx,0.22,lz], "#9c795e");
+  }
+
+  // Estantería de baja altura y libros con colores contrastados.
+  const shelfX = 4.6;
+  box(scene, "Estantería baja", [0.4, 1.32, 2.6], [shelfX, 0.72, -2.35], "#c99662");
+  for (const y of [0.31,0.83,1.35]) box(scene, "Repisa de madera", [0.53,0.07,2.7], [shelfX, y, -2.35], "#b78151");
+  for (let i = 0; i < 9; i++) {
+    const level = Math.floor(i / 3);
+    const slot = i % 3;
+    const book = box(scene, `Libro ilustrado ${i + 1}`, [0.28, 0.34 + (i % 2) * 0.05, 0.17], [shelfX - 0.02, 0.53 + level * 0.52, -3.12 + slot * 0.75], ["#d78291", "#83a999", "#d4b451", "#8caac5", "#a48ab5"][i % 5]);
+    if (i === 0) {
+      book.userData.zone = "lectura";
+      book.userData.info = "Rincón de lectura: libros al alcance con imágenes claras, alto contraste, letra grande, audio o texturas favorecen la elección autónoma y el disfrute compartido.";
+      clickable.push(book);
+      clickableGroups.set("lectura", [book]);
+    }
+  }
+  const readingMat = new THREE.Mesh(new THREE.CylinderGeometry(0.74,0.74,0.06,32), mat("Cojín lectura","#e5c4d2"));
+  readingMat.name = "Cojín de lectura";
+  readingMat.position.set(3.35,0.02,-2.62);
+  readingMat.receiveShadow = true;
+  scene.add(readingMat);
+  sphere(scene, "Cojín lectura uno", 0.28, [3.05,0.2,-2.7], "#9c86bd");
+  sphere(scene, "Cojín lectura dos", 0.25, [3.56,0.19,-2.35], "#e0b65f");
+
+  // Rincón de arte: caballete inclinado, hojas y herramientas robustas.
+  const easel = group(scene, "Rincón de arte", [-4.65, 0, 0.25]);
+  clickableBox(easel, "Papel de arte", [1.08, 1.22, 0.1], [0,1.32,0], "white", "arte", "Rincón de arte: papeles firmes, herramientas de agarre fácil y alternativas sensoriales permiten expresar ideas sin exigir una técnica única. Se puede crear con pincel, rodillo, sellos o mirada.");
+  box(easel, "Pata caballete", [0.12,1.7,0.12], [-0.42,0.85,0.2], "#bd8b5a");
+  box(easel, "Pata caballete", [0.12,1.7,0.12], [0.42,0.85,0.2], "#bd8b5a");
+  box(easel, "Bandeja caballete", [1.12,0.09,0.24], [0,0.69,0.18], "#c79461");
+  for (let i = 0; i < 3; i++) cylinder(easel, "Crayón grueso", 0.09, 0.09, 0.54, [-0.26 + i*0.25, 0.39, 0.18], ["#d5798b","#79a990","#e1bd57"][i], 10);
+  box(scene, "Mesa de arte", [1.5,0.14,0.9], [-4.58,0.77,1.62], "#e0b47f");
+  for (const x of [-5.12,-4.04]) for (const z of [1.3,1.94]) box(scene, "Pata mesa arte", [0.09,0.7,0.09], [x,0.37,z], "#b88052");
+
+  // Rincón sensorial y zona tranquila con luz suave y cojines.
+  const sensoryZone = group(scene, "Rincón sensorial", [2.1,0,2.75]);
+  const sensoryRug = new THREE.Mesh(new THREE.CylinderGeometry(1.05,1.05,0.08,36), mat("Alfombra sensorial","#d5e9dd"));
+  sensoryRug.position.set(0,0.03,0); sensoryRug.receiveShadow = true; sensoryZone.add(sensoryRug);
+  clickableBox(sensoryZone, "Cesto sensorial", [0.82,0.52,0.62], [0,0.38,0], "#b8cfbd", "sensorial", "Rincón sensorial: ofrece estímulos dosificados y previsibles para explorar o encontrar calma. El niño elige qué usar; el espacio no se utiliza como castigo ni aislamiento.");
+  for (let i = 0; i < 4; i++) {
+    sphere(sensoryZone, `Pelota de textura ${i}`, 0.17, [-0.29 + (i%2)*0.58,0.79,-0.18 + Math.floor(i/2)*0.37], ["#e6b95d","#db91a1","#8caac5","#a88db9"][i], 12);
+  }
+  const calm = group(scene, "Zona de descanso", [-0.1,0,2.95]);
+  box(calm, "Colchoneta calma", [1.6,0.12,1.05], [0,0.12,0], "#c7d9e7");
+  for (let i = 0; i < 3; i++) sphere(calm, "Cojín descanso", 0.25, [-0.45 + i*0.45,0.31,0], ["#ecd9e6","#f3dfb2","#cbded1"][i]);
+  box(calm, "Biombo tranquilo", [0.1,1.7,1.7], [-0.88,0.85,-0.3], "#d9e6dc");
+  box(calm, "Panel lateral tranquilo", [1.7,1.7,0.1], [0,0.85,-1.15], "#e4e6d5");
+
+  // Música: instrumentos accesibles, con opción de observar o sentir el ritmo.
+  const music = group(scene, "Rincón de música", [4.5,0,0.6]);
+  clickableBox(music, "Tambor accesible", [0.9,0.25,0.72], [0,0.72,0], "#d78b87", "musica", "Música accesible: combina ritmos suaves, señales visuales, gestos y vibración. Permite controlar el volumen, observar desde cierta distancia o participar con cualquier movimiento.");
+  cylinder(music, "Base tambor", 0.36,0.43,0.56,[0,0.35,0],"#bf765f",20);
+  for (let i = 0; i < 3; i++) {
+    const bell = cylinder(music, "Instrumento musical", 0.12,0.15,0.45,[-0.55 + i*0.55,0.23,0.83],["#d7b454","#88af9c","#9baac5"][i],10);
+    if (i === 0) {
+      bell.userData.zone = "musica";
+      bell.userData.info = "Instrumentos de volumen moderado: acompañar el sonido con imágenes, gestos y pausas ofrece opciones a niños con distintos perfiles sensoriales y auditivos.";
+      clickable.push(bell);
+      clickableGroups.get("musica").push(bell);
+    }
+  }
+
+  // Plantas decorativas, juguetes, tarjetas de rutina y detalles de aula.
+  function addPlant(x,z,scale=1) {
+    const pot = cylinder(scene,"Maceta",0.26*scale,0.2*scale,0.35*scale,[x,0.18*scale,z],"#d99582",12);
+    const stem = cylinder(scene,"Tallo",0.035*scale,0.035*scale,0.72*scale,[x,0.68*scale,z],"#6d9d75",8);
+    for (let i=0;i<4;i++) sphere(scene,"Hoja",0.19*scale,[x+(i-1.5)*0.14*scale,0.78*scale+(i%2)*0.14*scale,z],i%2?"#82aa7b":"#9abb85",10);
+    return {pot,stem};
+  }
+  addPlant(-5.08,-2.85,0.95);
+  addPlant(5.2,2.45,0.83);
+  clickableBox(scene, "Caja de juguetes", [0.9,0.62,0.62], [4.8,0.35,2.5], "#86a99a", "materiales", "Juguetes accesibles y clasificados en recipientes abiertos invitan a elegir y devolver materiales. Alterna objetos de causa-efecto, agarres sencillos y juegos compartidos.");
+  box(scene, "Tapa juguetes", [0.94,0.1,0.65], [4.8,0.71,2.5], "#719586");
+  const ball = sphere(scene, "Pelota de juego", 0.3, [0.2,0.3,-1.55], "#e19b75");
+  ball.userData.zone = "sensorial";
+  ball.userData.info = "Los objetos de juego con distintos tamaños y texturas pueden favorecer exploración y turnos. Comprueba que sean adecuados para la edad y no presenten riesgo de atragantamiento.";
+  clickable.push(ball);
+  clickableGroups.get("sensorial").push(ball);
+  const routineCards = ["☀","🍽","📖","♡"];
+  routineCards.forEach((text,i) => {
+    const card = box(scene, `Tarjeta de rutina ${i+1}`, [0.38,0.36,0.06], [-4.55+i*0.74,2.05,-4.0], ["#f1dfaa","#d7e8d8","#e2d9ef","#f0d7dc"][i], {castShadow:false});
+    if (i === 0) {
+      card.userData.zone = "pictogramas";
+      card.userData.info = "Las señales visuales se colocan a una altura que los niños puedan ver y consultar. Usa símbolos familiares y consistentes para anticipar la jornada.";
+      clickable.push(card);
+      clickableGroups.get("pictogramas").push(card);
+    }
+  });
+
+  // Etiquetas de rincón como pequeñas señales geométricas legibles en el espacio.
+  const makeMarker = (position, color, zone, info) => {
+    const marker = new THREE.Mesh(new THREE.SphereGeometry(0.14,14,10), mat(`Señal ${zone}`,color));
+    marker.position.set(...position); marker.castShadow = true; marker.userData.zone = zone; marker.userData.info = info;
+    scene.add(marker); clickable.push(marker);
+    if (!clickableGroups.has(zone)) clickableGroups.set(zone,[]);
+    clickableGroups.get(zone).push(marker);
+  };
+  makeMarker([-4.65,2.3,0.25],"#d9909e","arte","Rincón de arte: materiales de fácil agarre, diferentes texturas y opciones de expresión. Cada creación es válida; no se exige un producto idéntico.");
+  makeMarker([2.1,1.55,2.75],"#83aa91","sensorial","Rincón sensorial: estímulos amables, materiales seguros y posibilidad de retirarse o descansar en cualquier momento.");
+  makeMarker([4.5,1.45,0.6],"#d8b75b","musica","Rincón de música: instrumentos de volumen controlado y distintas maneras de sentir y producir ritmo.");
+  makeMarker([4.6,1.9,-2.35],"#8aa9c3","lectura","Rincón de lectura: libros al alcance con imágenes claras, letra grande, audio y opciones táctiles.");
+
+  const zoneDefinitions = [
+    {id:"general",icon:"🏠",name:"Vista general",target:[0,1,-0.5],camera:[12.5,10.5,15.5],info:"Un lugar para cada aventura: explora los rincones y descubre cómo el diseño accesible favorece la autonomía, la comunicación y el juego."},
+    {id:"mesa",icon:"🪑",name:"Mesas y juego",target:[-0.7,0.9,0.3],camera:[7,6,8],info:"Mesas adaptadas: superficies estables, espacio para aproximarse y materiales al alcance ayudan a participar con mayor autonomía."},
+    {id:"sensorial",icon:"🖐️",name:"Rincón sensorial",target:[1.7,0.7,2.5],camera:[6.5,5,8],info:"Rincón sensorial: ofrece experiencias previsibles y dosificadas. Es un espacio de elección y calma, nunca una zona de castigo."},
+    {id:"pictogramas",icon:"🗣️",name:"Pictogramas",target:[-4.1,1.5,-3.7],camera:[2.8,4.2,3],info:"Apoyos visuales: los pictogramas ayudan a anticipar rutinas, elegir y compartir mensajes cuando son consistentes y significativos para cada niño."},
+    {id:"arte",icon:"🎨",name:"Rincón de arte",target:[-4.6,1,0.7],camera:[1.8,4.5,5.1],info:"Rincón de arte: ofrece herramientas de agarre fácil, alternativas a tocar pintura y una superficie estable para crear a su manera."},
+    {id:"lectura",icon:"📚",name:"Rincón de lectura",target:[4.1,1,-2.3],camera:[8.4,4.6,1.6],info:"Rincón de lectura: libros ilustrados accesibles, letra grande, audio y texturas seguras permiten elegir y disfrutar en compañía."},
+    {id:"musica",icon:"🥁",name:"Rincón de música",target:[4.3,0.8,0.9],camera:[8,4.5,5.2],info:"Rincón de música: se puede participar escuchando, observando, moviéndose, usando un instrumento o notando vibraciones suaves."}
+  ];
+  const zoneButtons = document.getElementById("zoneButtons");
+  zoneButtons.innerHTML = zoneDefinitions.map(zone => `<button class="zone-button${zone.id === "general" ? " active" : ""}" type="button" data-zone="${zone.id}"><span>${zone.icon}</span>${zone.name}</button>`).join("");
+  const infoPanel = document.getElementById("objectInfo");
+  let cameraGoal = null;
+  function setInfo(title, text) {
+    infoPanel.innerHTML = `<span class="info-symbol">✦</span><span class="section-kicker">DESCUBRE</span><h4>${title}</h4><p>${text}</p>`;
+  }
+  function focusZone(zoneId) {
+    const zone = zoneDefinitions.find(item => item.id === zoneId);
+    if (!zone) return;
+    cameraGoal = {position:new THREE.Vector3(...zone.camera), target:new THREE.Vector3(...zone.target)};
+    zoneButtons.querySelectorAll(".zone-button").forEach(button => button.classList.toggle("active", button.dataset.zone === zoneId));
+    setInfo(zone.name, zone.info);
+  }
+  zoneButtons.addEventListener("click", event => {
+    const button = event.target.closest("[data-zone]");
+    if (button) focusZone(button.dataset.zone);
+  });
+  document.getElementById("resetCamera").addEventListener("click", () => focusZone("general"));
+  document.getElementById("zoomIn").addEventListener("click", () => {
+    const direction = new THREE.Vector3().subVectors(camera.position, controls.target).normalize();
+    camera.position.addScaledVector(direction, -1.45);
+    controls.update();
+  });
+  document.getElementById("zoomOut").addEventListener("click", () => {
+    const direction = new THREE.Vector3().subVectors(camera.position, controls.target).normalize();
+    camera.position.addScaledVector(direction, 1.45);
+    controls.update();
+  });
+
+  const raycaster = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let pointerStart = null;
+  renderer.domElement.addEventListener("pointerdown", event => {
+    pointerStart = {x:event.clientX,y:event.clientY};
+  });
+  renderer.domElement.addEventListener("pointerup", event => {
+    if (!pointerStart || Math.hypot(event.clientX-pointerStart.x,event.clientY-pointerStart.y) > 7) {
+      pointerStart = null; return;
+    }
+    pointerStart = null;
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+    raycaster.setFromCamera(pointer,camera);
+    const hit = raycaster.intersectObjects(clickable,true).find(result => result.object.userData.info);
+    if (!hit) return;
+    const object = hit.object;
+    const zone = object.userData.zone;
+    zoneButtons.querySelectorAll(".zone-button").forEach(button => button.classList.toggle("active",button.dataset.zone === zone));
+    setInfo(object.name,object.userData.info);
+    if (zone) {
+      const definition = zoneDefinitions.find(item => item.id === zone);
+      if (definition) cameraGoal = {position:new THREE.Vector3(...definition.camera),target:new THREE.Vector3(...definition.target)};
+    }
+  });
+  renderer.domElement.addEventListener("pointermove", event => {
+    if (event.pointerType === "touch") return;
+    const rect = renderer.domElement.getBoundingClientRect();
+    pointer.x = ((event.clientX - rect.left) / rect.width) * 2 - 1;
+    pointer.y = -((event.clientY - rect.top) / rect.height) * 2 + 1;
+    raycaster.setFromCamera(pointer,camera);
+    renderer.domElement.style.cursor = raycaster.intersectObjects(clickable,true).some(hit => hit.object.userData.info) ? "pointer" : "grab";
+  });
+
+  const resizeObserver = new ResizeObserver(() => {
+    const width = Math.max(canvasHost.clientWidth,1);
+    const height = Math.max(canvasHost.clientHeight,1);
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+    renderer.setSize(width,height,false);
+  });
+  resizeObserver.observe(canvasHost);
+  renderer.setSize(canvasHost.clientWidth,canvasHost.clientHeight,false);
+  const clock = new THREE.Clock();
+  let firstFrame = true;
+  function animate() {
+    requestAnimationFrame(animate);
+    const elapsed = clock.getElapsedTime();
+    if (cameraGoal) {
+      camera.position.lerp(cameraGoal.position,0.045);
+      controls.target.lerp(cameraGoal.target,0.045);
+      if (camera.position.distanceTo(cameraGoal.position) < 0.04 && controls.target.distanceTo(cameraGoal.target) < 0.04) cameraGoal = null;
+    }
+    controls.update();
+    renderer.render(scene,camera);
+    if (firstFrame) {
+      firstFrame = false;
+      requestAnimationFrame(() => loading.classList.add("loaded"));
+      window.setTimeout(() => { loading.hidden = true; },500);
+    }
+    // Micro movimiento de luz ambiental; la cámara se mantiene estable para facilitar la exploración.
+    sunlight.intensity = 2.95 + Math.sin(elapsed * 0.28) * 0.035;
+  }
+  animate();
+}
+
+  </script>
+  <script type="module">
+const canvas = document.getElementById("heroGardenCanvas");
+
+try {
+  const THREE = await import("three");
+  createGardenScene(THREE, canvas);
+} catch (error) {
+  console.error("No se pudo cargar el jardín 3D de portada:", error);
+}
+
+function createGardenScene(THREE, canvas) {
+  const host = canvas.parentElement;
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.Fog("#e5f1df", 17, 34);
+
+  const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 45);
+  camera.position.set(9.8, 8.2, 11.8);
+  camera.lookAt(0, 0.8, 0);
+
+  const renderer = new THREE.WebGLRenderer({
+    canvas,
+    alpha: true,
+    antialias: true,
+    powerPreference: "low-power"
+  });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.4));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.08;
+  renderer.setClearColor(0x000000, 0);
+
+  scene.add(new THREE.HemisphereLight("#ffffff", "#74a76f", 1.8));
+  const sunLight = new THREE.DirectionalLight("#fff0bd", 2.5);
+  sunLight.position.set(-5, 11, 8);
+  sunLight.castShadow = true;
+  sunLight.shadow.mapSize.set(768, 768);
+  sunLight.shadow.camera.left = -10;
+  sunLight.shadow.camera.right = 10;
+  sunLight.shadow.camera.top = 10;
+  sunLight.shadow.camera.bottom = -10;
+  sunLight.shadow.bias = -0.0005;
+  scene.add(sunLight);
+  const fillLight = new THREE.DirectionalLight("#d8e6ff", 0.9);
+  fillLight.position.set(7, 6, -7);
+  scene.add(fillLight);
+
+  const materials = new Map();
+  function material(color, roughness = 0.8) {
+    const key = `${color}-${roughness}`;
+    if (!materials.has(key)) {
+      materials.set(key, new THREE.MeshStandardMaterial({ color, roughness }));
+    }
+    return materials.get(key);
+  }
+
+  const garden = new THREE.Group();
+  garden.scale.setScalar(1.08);
+  scene.add(garden);
+  const movers = [];
+
+  function addMesh(geometry, color, position, parent = garden, options = {}) {
+    const mesh = new THREE.Mesh(geometry, material(color, options.roughness));
+    mesh.position.set(...position);
+    mesh.castShadow = options.castShadow !== false;
+    mesh.receiveShadow = options.receiveShadow !== false;
+    if (options.scale) mesh.scale.set(...options.scale);
+    if (options.rotation) mesh.rotation.set(...options.rotation);
+    parent.add(mesh);
+    return mesh;
+  }
+
+  function addBox(name, size, position, color, parent = garden) {
+    const mesh = addMesh(new THREE.BoxGeometry(...size), color, position, parent);
+    mesh.name = name;
+    return mesh;
+  }
+
+  function addSphere(name, radius, position, color, scale = [1, 1, 1], parent = garden, segments = 14) {
+    const mesh = addMesh(new THREE.SphereGeometry(radius, segments, 10), color, position, parent, { scale });
+    mesh.name = name;
+    return mesh;
+  }
+
+  function addTree(x, z, size = 1, tint = "#82b77e") {
+    const tree = new THREE.Group();
+    tree.position.set(x, 0.38, z);
+    garden.add(tree);
+    addMesh(new THREE.CylinderGeometry(0.13 * size, 0.19 * size, 1.18 * size, 9), "#a87353",
+      [0, 0.59 * size, 0], tree);
+    [
+      [-0.28, 1.13, 0, 0.56],
+      [0.25, 1.19, 0.05, 0.62],
+      [0, 1.55, -0.02, 0.64],
+      [-0.33, 1.49, 0.05, 0.42],
+      [0.34, 1.5, -0.05, 0.43]
+    ].forEach(([lx, ly, lz, radius], index) => {
+      const shades = [tint, "#8bd379", "#5da96a", "#a2d979", tint];
+      addSphere("Copa frondosa", radius * size, [lx * size, ly * size, lz * size], shades[index],
+        [1.12, 0.95, 0.92], tree);
+    });
+    movers.push({ object: tree, amplitude: 0.016, phase: x + z });
+    return tree;
+  }
+
+  function addFlower(x, z, petalColor, size = 1) {
+    const flower = new THREE.Group();
+    flower.position.set(x, 0.39, z);
+    garden.add(flower);
+    addMesh(new THREE.CylinderGeometry(0.025 * size, 0.035 * size, 0.61 * size, 7),
+      "#62966d", [0, 0.3 * size, 0], flower, { castShadow: false });
+    addSphere("Hoja de flor", 0.17 * size, [-0.12 * size, 0.28 * size, 0], "#83b783",
+      [1.3, 0.44, 0.75], flower);
+    addSphere("Hoja de flor", 0.16 * size, [0.13 * size, 0.38 * size, 0], "#92c18b",
+      [1.2, 0.45, 0.8], flower);
+    const headY = 0.65 * size;
+    for (let petal = 0; petal < 6; petal++) {
+      const angle = (petal / 6) * Math.PI * 2;
+      addSphere("Pétalo redondo", 0.15 * size,
+        [Math.cos(angle) * 0.16 * size, headY, Math.sin(angle) * 0.16 * size],
+        petalColor, [1.05, 0.82, 0.8], flower, 10);
+    }
+    addSphere("Centro de flor", 0.105 * size, [0, headY + 0.025, 0], "#f4ce69", [1, 0.95, 0.8], flower, 12);
+    movers.push({ object: flower, amplitude: 0.055, phase: x * 2 + z });
+  }
+
+  function addButterfly(x, y, z, color, phase) {
+    const butterfly = new THREE.Group();
+    butterfly.position.set(x, y, z);
+    garden.add(butterfly);
+    const wing = (side, height) => {
+      const wingGroup = new THREE.Group();
+      wingGroup.position.x = side * 0.1;
+      butterfly.add(wingGroup);
+      addSphere("Ala de mariposa", 0.18, [side * 0.14, height, 0], color,
+        [1.2, 0.85, 0.28], wingGroup, 12);
+      movers.push({ object: wingGroup, amplitude: 0.28, phase: phase + side * 0.5, axis: "z" });
+    };
+    addSphere("Cuerpo de mariposa", 0.07, [0, 0, 0], "#6e6770", [0.45, 1.6, 0.5], butterfly, 10);
+    wing(-1, 0.09);
+    wing(1, 0.09);
+    movers.push({ object: butterfly, amplitude: 0.11, phase, axis: "float", baseY: y });
+  }
+
+  function addBench(x, z, color = "#d5a56e") {
+    const bench = new THREE.Group();
+    bench.position.set(x, 0.38, z);
+    garden.add(bench);
+    addBox("Asiento de jardín", [1.35, 0.16, 0.46], [0, 0.48, 0], color, bench);
+    addBox("Respaldo de jardín", [1.35, 0.56, 0.14], [0, 0.84, -0.19], "#e1b982", bench);
+    for (const [px, pz] of [[-0.48, -0.13], [0.48, -0.13], [-0.48, 0.13], [0.48, 0.13]]) {
+      addBox("Pata de banco", [0.09, 0.48, 0.09], [px, 0.24, pz], "#a97554", bench);
+    }
+  }
+
+  function addPathStone(x, z, angle = 0, scale = 1) {
+    const stone = addMesh(new THREE.SphereGeometry(0.5, 18, 12), "#f6e8cb", [x, 0.43, z],
+      garden, { scale: [0.72 * scale, 0.09, 0.48 * scale], rotation: [0, angle, 0] });
+    stone.name = "Piedra del camino accesible";
+  }
+
+  const gardenShape = new THREE.Shape();
+  gardenShape.moveTo(-4.15, -3.1);
+  gardenShape.quadraticCurveTo(-4.85, -3.1, -4.85, -2.42);
+  gardenShape.lineTo(-4.85, 2.42);
+  gardenShape.quadraticCurveTo(-4.85, 3.1, -4.15, 3.1);
+  gardenShape.lineTo(4.15, 3.1);
+  gardenShape.quadraticCurveTo(4.85, 3.1, 4.85, 2.42);
+  gardenShape.lineTo(4.85, -2.42);
+  gardenShape.quadraticCurveTo(4.85, -3.1, 4.15, -3.1);
+  gardenShape.closePath();
+  const island = new THREE.Mesh(
+    new THREE.ExtrudeGeometry(gardenShape, { depth: 0.42, bevelEnabled: true, bevelSegments: 2, bevelSize: 0.12, bevelThickness: 0.11, curveSegments: 8 }),
+    material("#72c879")
+  );
+  island.rotation.x = -Math.PI / 2;
+  island.position.y = 0;
+  island.castShadow = true;
+  island.receiveShadow = true;
+  island.name = "Isla jardín verde";
+  garden.add(island);
+
+  const soil = new THREE.Mesh(new THREE.BoxGeometry(8.9, 0.17, 5.85), material("#af805f"));
+  soil.position.set(0, 0.06, 0);
+  soil.receiveShadow = true;
+  garden.add(soil);
+
+  addTree(-3.45, -1.65, 1.02, "#55ae67");
+  addTree(3.43, -1.58, 0.96, "#6abc61");
+  addTree(-3.63, 1.65, 0.74, "#83ca68");
+  addTree(3.65, 1.56, 0.77, "#61b96a");
+  addBench(-2.15, 1.72);
+
+  const flowerColors = ["#ed658a", "#ffbd32", "#906bd0", "#fff0ce", "#f27555", "#39aeb6"];
+  const beds = [
+    { x: -1.5, z: -2.35 }, { x: 0.4, z: -2.55 }, { x: 2.05, z: -2.28 },
+    { x: -3.35, z: 0.15 }, { x: -2.65, z: -0.55 }, { x: 3.1, z: 0.05 },
+    { x: 3.45, z: 0.75 }, { x: -3.5, z: 2.32 }, { x: 2.88, z: 2.37 },
+    { x: -1.8, z: 2.55 }, { x: -0.8, z: 2.55 }, { x: 0.5, z: 2.5 },
+    { x: 1.5, z: 2.48 }, { x: 0.2, z: 0.8 }, { x: 2.6, z: -0.7 }
+  ];
+  beds.forEach((point, index) => addFlower(point.x, point.z, flowerColors[index % flowerColors.length], 0.7 + (index % 3) * 0.12));
+
+  // El sendero ancho de losas lisas conecta las distintas zonas sin escalones.
+  [
+    [-0.12, 2.35, 0.12], [0.06, 1.72, -0.12], [0.3, 1.08, -0.27],
+    [0.66, 0.42, -0.35], [0.86, -0.26, 0.08], [0.73, -0.92, 0.24],
+    [0.42, -1.57, 0.35], [0.14, -2.18, 0.2]
+  ].forEach(([x, z, angle], index) => addPathStone(x, z, angle, index === 3 || index === 4 ? 1.18 : 1));
+
+  const pond = addMesh(new THREE.SphereGeometry(0.78, 28, 16), "#42b9c9", [2.28, 0.43, 1.45],
+    garden, { scale: [1.2, 0.1, 0.75], roughness: 0.34 });
+  pond.name = "Estanque pequeño";
+  addMesh(new THREE.SphereGeometry(0.78, 28, 16), "#90e5d7", [2.28, 0.452, 1.45],
+    garden, { scale: [0.86, 0.08, 0.56], roughness: 0.28, castShadow: false });
+  for (let i = 0; i < 3; i++) {
+    addSphere("Piedra junto al estanque", 0.22, [1.32 + i * 0.15, 0.46, 1.85 + (i % 2) * 0.17],
+      "#d5c6a9", [1.3, 0.48, 0.85], garden, 10);
+  }
+  addSphere("Nenúfar", 0.27, [2.5, 0.48, 1.38], "#75ad82", [1.3, 0.13, 0.85], garden, 12);
+  addSphere("Flor de estanque", 0.12, [2.48, 0.53, 1.38], "#e89ab0", [1.2, 0.7, 0.85], garden, 12);
+
+  // Arcoíris en volumen al fondo del jardín.
+  const archColors = ["#f06488", "#ffc53d", "#55bd73", "#8272d9"];
+  archColors.forEach((color, index) => {
+    const arch = new THREE.Mesh(
+      new THREE.TorusGeometry(1.02 - index * 0.17, 0.075, 8, 36, Math.PI),
+      material(color)
+    );
+    arch.position.set(0.05, 2.62 - index * 0.035, -2.57);
+    arch.castShadow = true;
+    garden.add(arch);
+  });
+
+  // Cartel accesible y una pequeña zona de juego natural.
+  addBox("Poste del letrero", [0.09, 0.76, 0.09], [-2.9, 0.74, -0.55], "#a97752");
+  const sign = addBox("Letrero del jardín", [1.35, 0.58, 0.13], [-2.9, 1.26, -0.55], "#fff3d4");
+  sign.material = new THREE.MeshStandardMaterial({ color: "#fff3d4", roughness: 0.74 });
+  addBox("Borde decorativo del letrero", [1.47, 0.08, 0.16], [-2.9, 1.58, -0.55], "#d99689");
+  for (let i = 0; i < 3; i++) {
+    addSphere("Símbolo del letrero", 0.12, [-3.3 + i * 0.4, 1.27, -0.46],
+      ["#d77f91", "#83a98e", "#dfb54e"][i], [1, 1, 0.35], garden, 10);
+  }
+  addBox("Mesa de juego del jardín", [1.18, 0.13, 0.7], [1.86, 0.93, -0.44], "#dba777");
+  for (const [x, z] of [[1.42, -0.68], [2.3, -0.68], [1.42, -0.2], [2.3, -0.2]]) {
+    addBox("Pata de mesa de juego", [0.09, 0.72, 0.09], [x, 0.55, z], "#a97855");
+  }
+  addBox("Bloque de juego", [0.28, 0.3, 0.28], [1.76, 1.14, -0.44], "#de8799");
+  addSphere("Pelota de juego", 0.2, [2.12, 1.17, -0.4], "#edc85f");
+
+  // Abejas y mariposas dan movimiento al espacio sin distraer de la portada.
+  addButterfly(-2.35, 2.55, -0.25, "#f2c65f", 0.4);
+  addButterfly(2.9, 2.18, 0.38, "#e690a6", 1.9);
+  addButterfly(0.78, 2.85, 1.2, "#a18bc4", 3.1);
+
+  // Sol sonriente tridimensional y nubes suaves.
+  const sun = new THREE.Group();
+  sun.position.set(3.15, 3.15, -2.85);
+  garden.add(sun);
+  addSphere("Sol", 0.48, [0, 0, 0], "#f5cf68", [1, 1, 0.28], sun, 18);
+  addSphere("Ojo del sol", 0.035, [-0.14, 0.07, 0.14], "#785b4d", [1, 1, 0.4], sun, 8);
+  addSphere("Ojo del sol", 0.035, [0.14, 0.07, 0.14], "#785b4d", [1, 1, 0.4], sun, 8);
+  const smileCurve = new THREE.QuadraticBezierCurve3(
+    new THREE.Vector3(-0.15, -0.11, 0.14),
+    new THREE.Vector3(0, -0.23, 0.17),
+    new THREE.Vector3(0.15, -0.11, 0.14)
+  );
+  sun.add(new THREE.Mesh(new THREE.TubeGeometry(smileCurve, 10, 0.018, 6, false), material("#a66f53")));
+  function cloud(x, y, z, scale = 1) {
+    const cloudGroup = new THREE.Group();
+    cloudGroup.position.set(x, y, z);
+    garden.add(cloudGroup);
+    addSphere("Nube", 0.36, [-0.28 * scale, 0, 0], "#fffaf0", [1.15 * scale, 0.72 * scale, 0.42], cloudGroup, 12);
+    addSphere("Nube", 0.48, [0.05 * scale, 0.11 * scale, 0], "#fffaf0", [1.05 * scale, 0.85 * scale, 0.42], cloudGroup, 12);
+    addSphere("Nube", 0.33, [0.38 * scale, 0, 0], "#fffaf0", [1.2 * scale, 0.75 * scale, 0.42], cloudGroup, 12);
+  }
+  cloud(-3.25, 3.16, -2.75, 0.8);
+  cloud(0.4, 3.46, -3, 0.66);
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const resizeObserver = new ResizeObserver(() => {
+    const width = Math.max(host.clientWidth, 1);
+    const height = Math.max(host.clientHeight, 1);
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+    renderer.setSize(width, height, false);
+  });
+  resizeObserver.observe(host);
+  renderer.setSize(Math.max(host.clientWidth, 1), Math.max(host.clientHeight, 1), false);
+
+  const clock = new THREE.Clock();
+  let firstFrame = true;
+  let visible = false;
+  let frame = 0;
+  function draw() {
+    if (!visible || document.hidden) {
+      frame = 0;
+      return;
+    }
+    const time = clock.getElapsedTime();
+    if (!reduceMotion) {
+      movers.forEach(({ object, amplitude, phase, axis = "y", baseY }) => {
+        const sway = Math.sin(time * 1.2 + phase) * amplitude;
+        if (axis === "float") object.position.y = baseY + Math.sin(time * 1.6 + phase) * amplitude;
+        else object.rotation[axis] = sway;
+      });
+    }
+    renderer.render(scene, camera);
+    if (firstFrame) {
+      firstFrame = false;
+      host.classList.add("garden-3d-ready");
+    }
+    frame = requestAnimationFrame(draw);
+  }
+  function setVisible(nextVisible) {
+    visible = nextVisible;
+    if (visible && !document.hidden && frame === 0) frame = requestAnimationFrame(draw);
+  }
+  const visibilityObserver = new IntersectionObserver(entries => setVisible(entries[0].isIntersecting), { rootMargin: "100px" });
+  visibilityObserver.observe(host);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+    } else if (visible && frame === 0) {
+      frame = requestAnimationFrame(draw);
+    }
+  });
+}
+
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Pequeños Gigantes, inicio">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span><strong>PEQUEÑOS GIGANTES</strong><small>Todos aprendemos diferente</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <a href="#inclusion">Inclusión</a><a href="#discapacidades">Discapacidades</a>
+      <a href="#actividades">Actividades</a><a href="#aula3d">Aula 3D</a>
+      <a href="#recursos">Recursos</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Cambiar a modo oscuro" title="Cambiar tema">☾</button>
+      <a class="header-cta" href="#actividades">Explorar <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Educación inicial · 0 a 5 años</div>
+        <h1>La inclusión<br>comienza <em>desde</em><br><span class="title-highlight">pequeños.</span></h1>
+        <p class="hero-lead">Un espacio para aprender a mirar las capacidades, derribar barreras y crear experiencias donde cada niña y niño pueda participar a su manera.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#inclusion">Descubrir más <span>↓</span></a>
+          <a class="button button-soft" href="#discapacidades">Conocer las discapacidades</a>
+        </div>
+        <a class="text-link" href="#actividades">Ir a actividades inclusivas <span>→</span></a>
+        <div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span>👧🏽</span><span>👦🏻</span><span>👧🏿</span><span>🧒🏻</span></div><p><strong>Un aula, muchas formas de aprender</strong><br><small>Ideas prácticas para familias y educadores</small></p></div>
+      </div>
+      <div class="hero-art" aria-label="Jardín infantil tridimensional para jugar, explorar la naturaleza y aprender juntos">
+        <div class="hero-sun"></div><div class="hero-cloud cloud-one"></div><div class="hero-cloud cloud-two"></div>
+        <div class="hero-plant plant-left">🌿</div><div class="hero-plant plant-right">🌱</div>
+        <div class="hero-rainbow"></div><div class="hero-floor"></div>
+        <img class="hero-people-image garden-fallback-image" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgNTQwIj4NCiAgPGRlZnM+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y4ZTRmMSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2RmZjFlMyIvPjwvbGluZWFyR3JhZGllbnQ+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJoaWxsIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNhOGQwOWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3N2I0ODciLz48L2xpbmVhckdyYWRpZW50Pg0KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLS4zIiB5PSItLjMiIHdpZHRoPSIxLjYiIGhlaWdodD0iMS43Ij48ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iMTAiIHN0ZERldmlhdGlvbj0iOSIgZmxvb2QtY29sb3I9IiMzZDY1NTAiIGZsb29kLW9wYWNpdHk9Ii4yIi8+PC9maWx0ZXI+DQogIDwvZGVmcz4NCiAgPHJlY3QgeD0iMjgiIHk9IjE4IiB3aWR0aD0iNzA0IiBoZWlnaHQ9IjUwMCIgcng9IjIzMCIgZmlsbD0idXJsKCNza3kpIi8+DQogIDxjaXJjbGUgY3g9IjYwMiIgY3k9IjEwNiIgcj0iNDQiIGZpbGw9IiNmN2Q1NmYiLz4NCiAgPHBhdGggZD0iTTU2IDI3MnE2NC04MyAxMjggMCA1OC05MiAxMzMgMCA3MC0xMTAgMTU2LTIgODYtMTAzIDE5MSA2djE0N0g1NnoiIGZpbGw9IiNjNmU1ZDEiLz4NCiAgPGVsbGlwc2UgY3g9IjM4OCIgY3k9IjQxMSIgcng9IjI5MSIgcnk9IjcyIiBmaWxsPSIjNTQ4ODY2IiBvcGFjaXR5PSIuMjMiLz4NCiAgPHBhdGggZD0iTTgxIDM2N3EzMC0xMTIgMTUxLTk1IDc5LTExNSAxODQtNTggMTE4LTc0IDIxNiA0IDg5IDkgODcgMTIxLTQgMTA4LTExMSAxMTlIMTc3UTU5IDQ1NiA4MSAzNjciIGZpbGw9InVybCgjaGlsbCkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+DQogIDxwYXRoIGQ9Ik0zNjYgNDM3cS03OS0zNy0yMi04NiA1My00NyA4LTk0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmNmUxYmIiIHN0cm9rZS13aWR0aD0iNDIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMzY3IDQzOXEtNzgtMzktMjItODggNTMtNDcgOC05NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmNGQ3IiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPGcgZmlsdGVyPSJ1cmwoI3NoYWRvdykiPg0KICAgIDxwYXRoIGQ9Ik0xNzYgMjk4djg4IiBzdHJva2U9IiNhNTZjNGMiIHN0cm9rZS13aWR0aD0iMTciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICAgIDxjaXJjbGUgY3g9IjE3NiIgY3k9IjI3MCIgcj0iNTgiIGZpbGw9IiM3MmFkN2MiLz48Y2lyY2xlIGN4PSIxMzciIGN5PSIyODMiIHI9IjM5IiBmaWxsPSIjOGZjNThjIi8+PGNpcmNsZSBjeD0iMjExIiBjeT0iMjg5IiByPSI0MiIgZmlsbD0iIzkxYzU4YSIvPg0KICAgIDxwYXRoIGQ9Ik01NzAgMjk5djg4IiBzdHJva2U9IiNhNTZjNGMiIHN0cm9rZS13aWR0aD0iMTciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICAgIDxjaXJjbGUgY3g9IjU3MSIgY3k9IjI2NiIgcj0iNjIiIGZpbGw9IiM2ZmFhNzkiLz48Y2lyY2xlIGN4PSI1MzEiIGN5PSIyODMiIHI9IjQwIiBmaWxsPSIjOTFjNjhjIi8+PGNpcmNsZSBjeD0iNjEzIiBjeT0iMjg2IiByPSI0MSIgZmlsbD0iIzg1YmM4MyIvPg0KICAgIDxwYXRoIGQ9Ik0xMjggMzkxaDEwMm0tODggMHYzOG03NS0zOHYzOCIgc3Ryb2tlPSIjYTk3MTU0IiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgICA8cmVjdCB4PSIxMDUiIHk9IjM3NCIgd2lkdGg9IjE0OCIgaGVpZ2h0PSIxOSIgcng9IjgiIGZpbGw9IiNkZmIxN2EiLz4NCiAgPC9nPg0KICA8ZyBzdHJva2U9IiM2MThlNjUiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4NCiAgICA8cGF0aCBkPSJNMjc1IDQwMXYtNTVtMCAzMi0xOS0xN20yMCA1IDE4LTIxTTQ5MyA0MTZ2LTYxbTAgMzgtMjAtMjBtMjAgNiAxOS0yMyIvPg0KICAgIDxwYXRoIGQ9Ik0xMDAgNDQzdi00Mm0wIDIyLTEzLTEzbTE0IDcgMTUtMTdNNjQ2IDQ0MnYtNDhtMCAyNS0xNi0xNm0xNiA3IDE1LTE4Ii8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI2U5ODc5ZCI+PGNpcmNsZSBjeD0iMjc1IiBjeT0iMzQyIiByPSIxMSIvPjxjaXJjbGUgY3g9IjQ5MyIgY3k9IjM1MCIgcj0iMTEiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIzOTciIHI9IjEwIi8+PGNpcmNsZSBjeD0iNjQ2IiBjeT0iMzk0IiByPSIxMCIvPjwvZz4NCiAgPGcgZmlsbD0iI2Y0Y2I2NCI+PGNpcmNsZSBjeD0iMjU4IiBjeT0iMzYxIiByPSI4Ii8+PGNpcmNsZSBjeD0iMjkzIiBjeT0iMzU1IiByPSI4Ii8+PGNpcmNsZSBjeD0iNDc2IiBjeT0iMzcwIiByPSI4Ii8+PGNpcmNsZSBjeD0iNTEwIiBjeT0iMzYzIiByPSI4Ii8+PC9nPg0KICA8ZyBmaWxsPSIjZmZmNWRjIj48Y2lyY2xlIGN4PSIyNzUiIGN5PSIzNTgiIHI9IjciLz48Y2lyY2xlIGN4PSI0OTMiIGN5PSIzNjYiIHI9IjciLz48L2c+DQogIDxlbGxpcHNlIGN4PSI0NDIiIGN5PSIzODkiIHJ4PSIzNiIgcnk9IjE5IiBmaWxsPSIjODJjNWQyIi8+PGVsbGlwc2UgY3g9IjQzOCIgY3k9IjM4NSIgcng9IjIzIiByeT0iMTAiIGZpbGw9IiNiOWU4ZTciLz4NCiAgPHBhdGggZD0iTTM1MCAyMjBxODQtMTAxIDE2OCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNlNzhmYTQiIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMzY3IDIyMHE2Ny03OSAxMzQgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjFjYTY4IiBzdHJva2Utd2lkdGg9IjEzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTM4NSAyMjBxNDktNTcgOTggMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTNiZjk4IiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPGcgZmlsbD0iI2ZmZmFmMCI+PHBhdGggZD0iTTg0IDE5MHEyLTE3IDIwLTE3IDktMTcgMjUgMCAxOSAxIDE3IDE4eiIvPjxwYXRoIGQ9Ik01ODQgMTk1cTItMTcgMjAtMTcgOS0xNyAyNSAwIDE5IDEgMTcgMTh6Ii8+PC9nPg0KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMzcgMjg5KSIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiPg0KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSIxNiIgZmlsbD0iI2UyOTNhMSIvPjxjaXJjbGUgY3g9IjAiIGN5PSItMTkiIHI9IjE0IiBmaWxsPSIjZjRjZDY4Ii8+PGNpcmNsZSBjeD0iMTkiIGN5PSItNSIgcj0iMTQiIGZpbGw9IiNlOWExYWUiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjE3IiByPSIxNCIgZmlsbD0iI2E1Yzk5ZCIvPjxjaXJjbGUgY3g9Ii0xMyIgY3k9IjE2IiByPSIxNCIgZmlsbD0iI2YzYzk2YSIvPjxjaXJjbGUgY3g9Ii0xOSIgY3k9Ii03IiByPSIxNCIgZmlsbD0iI2FkOWFjYiIvPg0KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSI4IiBmaWxsPSIjZmZmMWJjIi8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI2ZmZmFmMCIgc3Ryb2tlPSIjZDc4Y2ExIiBzdHJva2Utd2lkdGg9IjMiPg0KICAgIDxwYXRoIGQ9Ik0zMDEgMTkwcS0zMi0zNy0zNS00IDggMTkgMzUgMTUgMjcgNCAzNS0xNS0zLTMzLTM1IDQiLz48Y2lyY2xlIGN4PSIzMDEiIGN5PSIxOTkiIHI9IjUiIGZpbGw9IiNlN2I5NTgiLz4NCiAgICA8cGF0aCBkPSJNNjU3IDI0NHEtMjgtMzQtMzEtMyA3IDE3IDMxIDEzIDI0IDQgMzEtMTMtMy0zMS0zMSAzIi8+PGNpcmNsZSBjeD0iNjU3IiBjeT0iMjUyIiByPSI1IiBmaWxsPSIjZTdiOTU4Ii8+DQogIDwvZz4NCiAgPHBhdGggZD0iTTI0NCA0NTZoMjgxIiBzdHJva2U9IiNlOWQ4YmQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIzIDE4Ii8+DQo8L3N2Zz4NCg==" alt="Jardín colorido con camino accesible, flores, árboles, mariposas y una pequeña zona de juego">
+        <canvas id="heroGardenCanvas" class="hero-garden-canvas" aria-label="Escena de jardín infantil en 3D con sendero accesible, flores, árboles, estanque y zona de juego"></canvas>
+        <div class="garden-label"><span>✿</span> Un jardín para crecer juntos</div>
+        <div class="toy-block block-a">A</div><div class="toy-block block-b">★</div><div class="toy-ball">●</div>
+        <div class="art-caption"><span class="caption-icon">✦</span><span><b>Un mundo para todos</b><small>La diversidad nos enriquece</small></span></div>
+        <span class="floating-spark spark-a">✳</span><span class="floating-spark spark-b">✦</span><span class="floating-spark spark-c">✿</span>
+      </div>
+      <div class="hero-bottom-note"><span>↓</span> Desliza para descubrir</div>
+    </section>
+
+    <section class="impact-strip" aria-label="Principios de inclusión">
+      <div><span>♡</span> Cada voz importa</div><div><span>✿</span> Aprendemos jugando</div><div><span>↗</span> Las barreras se transforman</div><div><span>☼</span> La diversidad nos une</div>
+    </section>
+
+    <section class="section section-intro" id="inclusion">
+      <div class="section-heading centered">
+        <span class="section-kicker">01 · PUNTO DE PARTIDA</span>
+        <h2>¿Qué significa <em>incluir?</em></h2>
+        <p>La inclusión no es que todos hagan lo mismo. Es ofrecer a cada niño apoyos y oportunidades para estar, participar, aprender y sentirse parte.</p>
+      </div>
+      <div class="principle-grid">
+        <article class="principle-card pink"><span class="principle-icon">⚖</span><h3>Igualdad con equidad</h3><p>Los mismos derechos, con los apoyos que cada persona necesita para ejercerlos.</p><span class="card-number">01</span></article>
+        <article class="principle-card blue"><span class="principle-icon">✧</span><h3>Diversidad respetada</h3><p>Cada forma de comunicar, moverse, sentir y aprender tiene valor.</p><span class="card-number">02</span></article>
+        <article class="principle-card yellow"><span class="principle-icon">☻</span><h3>Participación real</h3><p>Diseñamos experiencias para que nadie quede fuera del juego o la conversación.</p><span class="card-number">03</span></article>
+        <article class="principle-card green"><span class="principle-icon">⌁</span><h3>Menos barreras</h3><p>Ajustamos el entorno y las propuestas, no pedimos al niño que encaje a la fuerza.</p><span class="card-number">04</span></article>
+      </div>
+      <div class="note-banner"><span class="note-illustration">🌈</span><p><strong>En los primeros años, cada experiencia cuenta.</strong> Un entorno seguro, afectuoso y accesible favorece el desarrollo, la confianza y el sentido de pertenencia.</p><a href="#estrategias">Ver principios en acción <span>→</span></a></div>
+    </section>
+
+    <section class="section section-tinted" id="discapacidades">
+      <div class="section-heading section-heading-row">
+        <div><span class="section-kicker">02 · CONOCER PARA ACOMPAÑAR</span><h2>Hay muchas formas<br>de <em>experimentar el mundo.</em></h2></div>
+        <p>La discapacidad surge de la interacción entre las características de una persona y las barreras del entorno. Cada niño es único: estas descripciones orientan, no sustituyen una valoración individual.</p>
+      </div>
+      <div class="disability-grid" id="disabilityGrid"></div>
+      <p class="professional-note"><span>ⓘ</span> Las señales de alerta no son diagnósticos. Ante una preocupación persistente, conversar con la familia y recomendar una valoración por profesionales de salud y desarrollo infantil.</p>
+    </section>
+
+    <section class="section" id="estrategias">
+      <div class="section-heading centered">
+        <span class="section-kicker">03 · ENSEÑAR CON INTENCIÓN</span>
+        <h2>Estrategias que abren <em>caminos</em></h2>
+        <p>Un mismo objetivo puede alcanzarse de muchas maneras. Ofrece opciones para explorar, comprender, comunicar y demostrar lo aprendido.</p>
+      </div>
+      <div class="strategy-layout">
+        <div class="strategy-feature"><div class="strategy-art" aria-hidden="true"><span class="strategy-sun">☼</span><span class="strategy-figure">🧒🏽</span><span class="strategy-toy">🧩</span><span class="strategy-star">✦</span></div><div><span class="section-kicker">APRENDER HACIENDO</span><h3>El juego es el lenguaje de la infancia</h3><p>Presenta materiales abiertos, tiempos flexibles y roles diversos. Acompaña sin dirigir cada movimiento: observa, espera y celebra los intentos.</p><a href="#importancia-juego" class="text-link">Por qué importa el juego <span>→</span></a></div></div>
+        <div class="strategy-list" id="strategyList"></div>
+      </div>
+    </section>
+
+    <section class="section section-peach" id="actividades">
+      <div class="section-heading section-heading-row">
+        <div><span class="section-kicker">04 · IDEAS PARA PONER EN PRÁCTICA</span><h2>Pequeñas actividades,<br><em>grandes aprendizajes.</em></h2></div>
+        <p>Propuestas breves y flexibles para explorar en el aula o en casa. Adapta materiales, tiempo y participación a cada niño.</p>
+      </div>
+      <div class="activity-toolbar">
+        <div class="filter-label">Filtrar por edad</div>
+        <div class="filter-buttons" role="group" aria-label="Filtrar actividades por edad">
+          <button class="filter-button active" data-age="todas">Todas</button><button class="filter-button" data-age="0-2">0–2 años</button><button class="filter-button" data-age="3-5">3–5 años</button>
+        </div><span class="activity-count" id="activityCount">12 ideas</span>
+      </div>
+      <div class="activity-grid" id="activityGrid"></div>
+    </section>
+
+    <section class="section" id="docentes">
+      <div class="section-heading centered"><span class="section-kicker">05 · ACOMPAÑAR EN EL AULA</span><h2>Para docentes: <em>incluir cada día</em></h2><p>Acciones sencillas, sostenidas y coordinadas transforman la experiencia educativa.</p></div>
+      <div class="checklist-grid" id="teacherTips"></div>
+      <div class="family-callout"><div class="family-emoji">🤝</div><div><span class="section-kicker">ESCUELA + FAMILIA</span><h3>La alianza que acompaña el desarrollo</h3><p>Comparte observaciones con respeto, acuerda objetivos posibles y reconoce lo que la familia ya sabe de su hijo. Cuando corresponda, coordina con profesionales externos, con autorización familiar.</p></div><a class="button button-dark" href="#familias">Ideas para casa <span>→</span></a></div>
+    </section>
+
+    <section class="section section-lilac" id="familias">
+      <div class="family-section-art" aria-hidden="true"><div class="family-blob">♡</div><span class="family-person p1">👩🏽‍🦱</span><span class="family-person p2">🧒🏻</span><span class="family-person p3">👨🏻</span><span class="family-flower">✿</span></div>
+      <div class="family-section-copy"><span class="section-kicker">06 · CRECER EN FAMILIA</span><h2>En casa, cada momento<br>puede ser una <em>oportunidad.</em></h2><p>El cariño, las rutinas compartidas y el juego cotidiano construyen confianza. No hace falta tener materiales especiales: lo más importante es conectar y seguir el interés del niño.</p><div class="family-steps" id="familyTips"></div></div>
+    </section>
+
+    <section class="section classroom-section" id="aula">
+      <div class="section-heading centered"><span class="section-kicker">07 · DISEÑAR PARA TODAS LAS PERSONAS</span><h2>Un aula que invita a <em>participar</em></h2><p>La accesibilidad comienza al organizar el espacio para que cada niño pueda orientarse, desplazarse, elegir y descansar.</p></div>
+      <div class="classroom-layout">
+        <div class="classroom-illustration" aria-label="Ilustración de un aula infantil accesible"><div class="wall-poster">A B C<br>● ▲ ♥</div><div class="window-scene"><span>☼</span><i>☁</i><b>🌳</b></div><div class="bookshelf"><i>▰</i><i>▱</i><i>▰</i><i>▱</i></div><div class="mini-table"><span>🧩</span></div><div class="mini-chair"></div><div class="floor-mat">◉　✿　◉</div><div class="accessible-sign">↔</div><span class="room-plant">🪴</span></div>
+        <div class="classroom-tips" id="classroomTips"></div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="recursos">
+      <div class="section-heading section-heading-row"><div><span class="section-kicker">08 · CAJA DE HERRAMIENTAS</span><h2>Recursos para explorar<br><em>y comunicar.</em></h2></div><p>Los materiales más útiles son seguros, accesibles y elegidos con un propósito. Reutiliza objetos cotidianos y observa qué despierta curiosidad.</p></div>
+      <div class="resource-grid" id="resourceGrid"></div>
+      <div class="download-panel"><div class="download-icon">▤</div><div><strong>Prepara una guía rápida para tu espacio</strong><p>Descarga una lista de verificación para conversar en equipo sobre accesibilidad.</p></div><button class="button button-primary" id="printGuide">Descargar guía <span>↗</span></button></div>
+    </section>
+
+    <section class="section game-section" id="importancia-juego">
+      <div class="game-copy"><span class="section-kicker">09 · APRENDER JUGANDO</span><h2>El juego no es una pausa.<br>Es <em>aprendizaje en acción.</em></h2><p>En el juego, los niños prueban ideas, expresan emociones, negocian reglas y construyen relaciones. Cuando adaptamos el entorno y ofrecemos distintas maneras de participar, todos pueden ser protagonistas.</p><div class="development-pills"><span>🧠 Cognitivo</span><span>💬 Comunicativo</span><span>💛 Emocional</span><span>🧍 Motor</span><span>🤝 Social</span></div><a class="button button-primary" href="#actividades">Explorar actividades <span>→</span></a></div>
+      <div class="game-art" aria-hidden="true"><div class="game-cloud">☁</div><div class="game-rainbow">🌈</div><div class="game-children">👧🏾　🧒🏻　👦🏽</div><div class="game-blocks">🟦 🟨 🟪<br>🟥 🟩 🟧</div><span class="game-heart">♡</span></div>
+    </section>
+
+    <section class="section section-tinted" id="derechos">
+      <div class="section-heading centered"><span class="section-kicker">10 · DERECHOS QUE SE EJERCEN</span><h2>La inclusión es un <em>derecho</em></h2><p>Niñas y niños con discapacidad tienen los mismos derechos y deben poder ejercerlos con los apoyos y ajustes que necesiten.</p></div>
+      <div class="rights-layout"><div class="rights-list" id="rightsList"></div><aside class="law-card"><div class="law-symbol">⚖</div><span class="section-kicker">MARCO DE REFERENCIA</span><h3>Derechos y educación en Ecuador</h3><p>La Convención sobre los Derechos de las Personas con Discapacidad reconoce el derecho a una educación inclusiva, sin discriminación y en igualdad de oportunidades (art. 24).</p><p>En Ecuador, la Constitución, la Ley Orgánica de Discapacidades y la Ley Orgánica de Educación Intercultural contienen garantías y disposiciones relacionadas. Consulta sus versiones oficiales vigentes y la normativa local aplicable.</p><a href="https://www.un.org/development/desa/disabilities-es/convencion-sobre-los-derechos-de-las-personas-con-discapacidad-2.html" target="_blank" rel="noopener noreferrer">Consultar la Convención ↗</a></aside></div>
+    </section>
+
+    <section class="section myths-section" id="mitos">
+      <div class="section-heading centered"><span class="section-kicker">11 · CAMBIEMOS LA MIRADA</span><h2>Mitos que podemos <em>transformar</em></h2><p>Toca cada tarjeta para descubrir una realidad basada en el respeto y la participación.</p></div>
+      <div class="myth-grid" id="mythGrid"></div>
+    </section>
+
+    <section class="section section-peach" id="glosario">
+      <div class="section-heading section-heading-row"><div><span class="section-kicker">12 · PALABRAS PARA COMPARTIR</span><h2>Glosario <em>amigable</em></h2></div><p>Un lenguaje claro y respetuoso nos ayuda a conversar, planificar y construir acuerdos.</p></div>
+      <div class="glossary-grid" id="glossaryGrid"></div>
+    </section>
+
+    <section class="section evaluation-section" id="evaluacion">
+      <div class="evaluation-art" aria-hidden="true"><div class="eval-clipboard"><div class="clip-top"></div><span>✓</span><i>━━━━</i><span>✓</span><i>━━━━</i><span>○</span><i>━━━━</i></div><span class="eval-star">✦</span><span class="eval-plant">🌱</span></div>
+      <div class="evaluation-copy"><span class="section-kicker">13 · MIRAR EL PROCESO</span><h2>Evaluar para acompañar,<br>no para <em>comparar.</em></h2><p>La evaluación en Educación Inicial es continua, cualitativa y centrada en el progreso de cada niño. Observa en contextos cotidianos y considera cómo influyen los apoyos y el entorno.</p><ol><li><b>Observa</b><span>Registra acciones, intereses e intentos concretos durante el juego y las rutinas.</span></li><li><b>Documenta</b><span>Usa notas breves, muestras de trabajo, fotografías autorizadas o listas de cotejo.</span></li><li><b>Interpreta</b><span>Valora avances respecto a su propio punto de partida y a objetivos funcionales.</span></li><li><b>Ajusta</b><span>Conversa con la familia y modifica apoyos, materiales o tiempos cuando sea necesario.</span></li></ol></div>
+    </section>
+
+    <section class="section gallery-section" id="galeria">
+      <div class="section-heading section-heading-row"><div><span class="section-kicker">14 · MOMENTOS QUE NOS INSPIRAN</span><h2>Un mundo de formas<br>de <em>aprender juntos.</em></h2></div><p>La inclusión se construye en los pequeños momentos: compartir, explorar, escuchar y crear en compañía.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-card gallery-one"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgNDkwIiByb2xlPSJpbWciPg0KICA8ZGVmcz4NCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imdyb3VuZCIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZjhlNmJmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZWFkM2E5Ii8+PC9saW5lYXJHcmFkaWVudD4NCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IndoZWVsIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM3N2E2YzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0Zjc4OWIiLz48L2xpbmVhckdyYWRpZW50Pg0KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLS4yIiB5PSItLjIiIHdpZHRoPSIxLjQiIGhlaWdodD0iMS41Ij48ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iOCIgc3RkRGV2aWF0aW9uPSI3IiBmbG9vZC1jb2xvcj0iIzY4NTQ2MSIgZmxvb2Qtb3BhY2l0eT0iLjE1Ii8+PC9maWx0ZXI+DQogIDwvZGVmcz4NCiAgPGVsbGlwc2UgY3g9IjM4NSIgY3k9IjQyOCIgcng9IjMxMCIgcnk9IjM4IiBmaWxsPSJ1cmwoI2dyb3VuZCkiLz4NCiAgPHBhdGggZD0iTTc1IDM4N2MzNi0xMDUgMTQzLTExMiAyMTYtMjkgNTQtMTE2IDE3Mi0xMDMgMjEzLTIgNTctOTUgMTM5LTcyIDE3OCAzMXoiIGZpbGw9IiNkOWU5ZDgiLz4NCiAgPGcgZmlsdGVyPSJ1cmwoI3NoYWRvdykiPg0KICAgIDwhLS0gQ2hpbGQgd2l0aCBhIHdoZWVsY2hhaXIgLS0+DQogICAgPGNpcmNsZSBjeD0iMjM4IiBjeT0iMTkwIiByPSI1MiIgZmlsbD0iIzliNjI0NiIvPg0KICAgIDxwYXRoIGQ9Ik0xOTQgMTc3cTUtNDcgNTAtNDcgMzQgMyA0OCAzMmwtMjIgOC0yMC0xNi0zNyAyOXoiIGZpbGw9IiMzNTJiMmIiLz4NCiAgICA8Y2lyY2xlIGN4PSIyMjEiIGN5PSIxOTQiIHI9IjQiIGZpbGw9IiMzNTJiMmIiLz48Y2lyY2xlIGN4PSIyNTIiIGN5PSIxOTQiIHI9IjQiIGZpbGw9IiMzNTJiMmIiLz4NCiAgICA8cGF0aCBkPSJNMjI2IDIxNnExNCAxMiAyOC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM3NDNlMzkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTE5MiAyNDhxNDUtMzEgODkgMGwxNyA4OWgtMTEzeiIgZmlsbD0iIzZiYTZjOCIvPg0KICAgIDxwYXRoIGQ9Ik0yMDEgMjcwbC00NiA0OG0xMDItNDUgMzggMzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzliNjI0NiIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPGNpcmNsZSBjeD0iMjI1IiBjeT0iMzc1IiByPSI0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3doZWVsKSIgc3Ryb2tlLXdpZHRoPSIxMSIvPg0KICAgIDxjaXJjbGUgY3g9IjIyNSIgY3k9IjM3NSIgcj0iOCIgZmlsbD0iIzU1N2Q5ZCIvPg0KICAgIDxwYXRoIGQ9Ik0yMjUgMzI4aDU0bDE4IDM3aC01NWwtMzAtMzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU3N2U5ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQogICAgPGNpcmNsZSBjeD0iMzA1IiBjeT0iMzY2IiByPSIxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTc3ZTlkIiBzdHJva2Utd2lkdGg9IjYiLz4NCiAgICA8IS0tIENoaWxkIHVzaW5nIGhlYXJpbmcgYWlkcyBhbmQgc2lnbmluZyBoZWxsbyAtLT4NCiAgICA8Y2lyY2xlIGN4PSIzOTMiIGN5PSIxNzgiIHI9IjUxIiBmaWxsPSIjZTBhODc5Ii8+DQogICAgPHBhdGggZD0iTTM0NSAxNzFxMS00OCA1My01MCA0NyAxIDU0IDQ2bC0xNy0xMi05LTI1LTM3IDE4LTMxIDMxeiIgZmlsbD0iIzQ5MzUzMiIvPg0KICAgIDxjaXJjbGUgY3g9IjM3NSIgY3k9IjE4MyIgcj0iNCIgZmlsbD0iIzMwMmEyOSIvPjxjaXJjbGUgY3g9IjQwOCIgY3k9IjE4MyIgcj0iNCIgZmlsbD0iIzMwMmEyOSIvPg0KICAgIDxwYXRoIGQ9Ik0zNzkgMjA1cTE0IDEzIDI4LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5NGU0YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgICA8cGF0aCBkPSJNMzUwIDIzMnE0My0yOCA4NiAwbDE5IDEwNWgtMTI2eiIgZmlsbD0iI2I2OGJjNyIvPg0KICAgIDxwYXRoIGQ9Ik0zNTkgMjY2bC0yOS0zNG0xMDEgMzIgMzAtNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UwYTg3OSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTQ1NyAyMjBxMTgtMjAgMjMtMzhtLTE3IDQyIDE3LTI4bS0yOCAyMCA3LTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNlMGE4NzkiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTQzOCAxNjRxMTIgMiAxMSAxNS0xIDEwLTEwIDExIiBmaWxsPSJub25lIiBzdHJva2U9IiNlOWM4NWQiIHN0cm9rZS13aWR0aD0iNiIvPg0KICAgIDxjaXJjbGUgY3g9IjQ0OCIgY3k9IjE5MSIgcj0iNSIgZmlsbD0iIzdjYTc4YSIvPg0KICAgIDwhLS0gQ2hpbGQgb2ZmZXJpbmcgYSBwaWN0dXJlIGNhcmQgLS0+DQogICAgPGNpcmNsZSBjeD0iNTQ4IiBjeT0iMTkxIiByPSI1MCIgZmlsbD0iIzcwNDgzNiIvPg0KICAgIDxwYXRoIGQ9Ik01MDAgMTgwcTQtNDkgNTEtNTEgNDkgMSA1MSA1MWwtMTktOS0xOC0yOC0zNCAyNS0yNiAyN3oiIGZpbGw9IiMzMDI4MjYiLz4NCiAgICA8Y2lyY2xlIGN4PSI1MzMiIGN5PSIxOTYiIHI9IjQiIGZpbGw9IiMyNDI0MjUiLz48Y2lyY2xlIGN4PSI1NjUiIGN5PSIxOTYiIHI9IjQiIGZpbGw9IiMyNDI0MjUiLz4NCiAgICA8cGF0aCBkPSJNNTM3IDIxOHExMyAxMiAyNy0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM3NDNlMzkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTUwNyAyNDdxNDItMjcgODMgMGwyMSA5MWgtMTI0eiIgZmlsbD0iI2VmYjg0ZiIvPg0KICAgIDxwYXRoIGQ9Ik01MTIgMjczbC0zNCAyN20xMDYtMjkgMjIgMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcwNDgzNiIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHJlY3QgeD0iNDYzIiB5PSIyODIiIHdpZHRoPSIzNyIgaGVpZ2h0PSI0MyIgcng9IjYiIGZpbGw9IiNmZmY1ZGMiIHN0cm9rZT0iI2Q4OGI5NSIgc3Ryb2tlLXdpZHRoPSI0Ii8+DQogICAgPGNpcmNsZSBjeD0iNDgxIiBjeT0iMjk5IiByPSI4IiBmaWxsPSIjZjJjYTZmIi8+PHBhdGggZD0iTTQ3MiAzMTRoMTkiIHN0cm9rZT0iIzg4YWQ5OCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPC9nPg0KICA8ZyBmaWx0ZXI9InVybCgjc2hhZG93KSI+DQogICAgPHJlY3QgeD0iMjg2IiB5PSIzNjYiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0NSIgcng9IjkiIGZpbGw9IiNlMzhkOGQiIHRyYW5zZm9ybT0icm90YXRlKC04IDI4NiAzNjYpIi8+DQogICAgPHBhdGggZD0iTTI5OSAzODlsMTEtMTIgMTEgMTItMTEgMTF6IiBmaWxsPSIjZmZmNGRkIi8+DQogICAgPHJlY3QgeD0iNDI5IiB5PSIzNjkiIHdpZHRoPSI0NyIgaGVpZ2h0PSI0NCIgcng9IjkiIGZpbGw9IiM4M2FkOTUiIHRyYW5zZm9ybT0icm90YXRlKDcgNDI5IDM2OSkiLz4NCiAgICA8cGF0aCBkPSJNNDUyIDM3Nmw0IDEwIDExIDEtOCA3IDMgMTEtMTAtNi05IDYgMy0xMS04LTcgMTEtMXoiIGZpbGw9IiNmZmYyYzYiLz4NCiAgPC9nPg0KICA8cGF0aCBkPSJNMTA5IDEyMnEyMi0zNSA0NSAwLTIyIDI2LTQ1IDBtNDk0IDlxMjAtMzUgNDIgMC0yMSAyNS00MiAwIiBmaWxsPSIjZmZmOWVlIiBvcGFjaXR5PSIuOCIvPg0KICA8cGF0aCBkPSJNMTQxIDI3NWw4IDEzIDE1IDItMTEgMTAgMyAxNS0xNC03LTEzIDcgMi0xNS0xMS0xMCAxNS0yeiIgZmlsbD0iI2YxYzk1ZiIvPg0KICA8cGF0aCBkPSJNNjI2IDI1Nmw2IDEwIDEyIDItOSA4IDIgMTItMTEtNi0xMCA2IDItMTItOS04IDEyLTJ6IiBmaWxsPSIjZDc4ZGEyIi8+DQo8L3N2Zz4NCg==" alt="Niños comparten juegos y pictogramas en un aula accesible"><b>Explorar juntos</b><small>La curiosidad no tiene límites</small></div>
+        <div class="gallery-card gallery-two"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2ZhZTZkOSIvPg0KICA8Y2lyY2xlIGN4PSI1MjEiIGN5PSI3NSIgcj0iMzkiIGZpbGw9IiNmNGNlNzAiLz4NCiAgPHBhdGggZD0iTTAgMzI1cTEzMC02OCAyNjAtM3QzODAtNnYxMDRIMHoiIGZpbGw9IiNlYmQ1YjgiLz4NCiAgPHJlY3QgeD0iMTU0IiB5PSIyNzUiIHdpZHRoPSIzMzciIGhlaWdodD0iMjIiIHJ4PSIxMSIgZmlsbD0iI2JkODk1ZCIvPg0KICA8cGF0aCBkPSJNMTc3IDI5NnY3NG0yOTItNzR2NzQiIHN0cm9rZT0iI2E5Nzg1MCIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxyZWN0IHg9IjIyNiIgeT0iOTUiIHdpZHRoPSIyMDUiIGhlaWdodD0iMTY1IiByeD0iMTYiIGZpbGw9IiNmZmZhZjAiIHN0cm9rZT0iI2RjYjQ4NyIgc3Ryb2tlLXdpZHRoPSIxMiIvPg0KICA8cGF0aCBkPSJNMjYwIDIxOXEzNC03MCA2NiAwIDMxLTU3IDY3IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg2YjY5YiIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjI5MCIgY3k9IjE1NiIgcj0iMjIiIGZpbGw9IiNmMWM3NjUiLz48cGF0aCBkPSJNMzM4IDEzOGwyOCAzMC0yOCAzMC0yOC0zMHoiIGZpbGw9IiNkOTg5OWEiLz4NCiAgPGNpcmNsZSBjeD0iMTE1IiBjeT0iMTc1IiByPSI0MSIgZmlsbD0iIzg2NTk0MSIvPg0KICA8cGF0aCBkPSJNNzQgMTcxcTQtNDQgNDUtNDUgMzcgMiA0MSA0NGwtMTktOS0xMy0xOS0zNSAxOS0xNyAxN3oiIGZpbGw9IiMzNjJiMmIiLz4NCiAgPGNpcmNsZSBjeD0iMTAxIiBjeT0iMTc3IiByPSI0IiBmaWxsPSIjMjgyNTI3Ii8+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMTc3IiByPSI0IiBmaWxsPSIjMjgyNTI3Ii8+DQogIDxwYXRoIGQ9Ik0xMDIgMTk0cTEyIDExIDI0LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc0M2UzOSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTc3IDIxOXEzNy0yMyA3NiAxbDE3IDg0SDU4eiIgZmlsbD0iIzc1YTljNSIvPg0KICA8cGF0aCBkPSJNOTAgMjQ0bDk0IDI1bS05MSA4IDc5LTE5IiBzdHJva2U9IiM4NjU5NDEiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMTUwIDI2N2wyNC0xMiAxMSAyNC0yNCAxM3oiIGZpbGw9IiNmNWQyNzQiLz4NCiAgPGNpcmNsZSBjeD0iNTI2IiBjeT0iMTgzIiByPSI0MCIgZmlsbD0iI2U2YWY4MyIvPg0KICA8cGF0aCBkPSJNNDg2IDE3OXEwLTQxIDQxLTQ1IDM3IDEgNDIgNDNsLTE5LTktMTUtMTctMzIgMTl6IiBmaWxsPSIjNGEzNzMyIi8+DQogIDxjaXJjbGUgY3g9IjUxMiIgY3k9IjE4NSIgcj0iNCIgZmlsbD0iIzI4MjUyNyIvPjxjaXJjbGUgY3g9IjUzOCIgY3k9IjE4NSIgcj0iNCIgZmlsbD0iIzI4MjUyNyIvPg0KICA8cGF0aCBkPSJNNTEzIDIwMnExMSAxMCAyMi0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM5YzYwNTUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik00ODkgMjI0cTM3LTIzIDc2IDFsMTggODFoLTExMHoiIGZpbGw9IiNhMThiYzMiLz4NCiAgPHBhdGggZD0iTTUwMSAyNDlsLTM4IDE5bTg5IDAtMzUgMTMiIHN0cm9rZT0iI2U2YWY4MyIgc3Ryb2tlLXdpZHRoPSIxMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0xNzQgMTA5bDkgMTYgMTggMi0xNCAxMiA0IDE4LTE3LTgtMTYgOCAzLTE4LTE0LTEyIDE4LTJ6IiBmaWxsPSIjZTI4YzhlIi8+DQogIDxwYXRoIGQ9Ik00NjcgMTAycTE5LTI2IDM4IDAtMTkgMjItMzggMCIgZmlsbD0iIzhkYmJhMCIvPg0KPC9zdmc+DQo=" alt="Dos niños crean una pintura con herramientas adaptadas"><b>Crear a mi manera</b><small>Cada expresión cuenta</small></div>
+        <div class="gallery-card gallery-three"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2U3ZTFmMyIvPg0KICA8Y2lyY2xlIGN4PSI1MjAiIGN5PSI5MCIgcj0iNDUiIGZpbGw9IiNmNmQ5ODUiLz4NCiAgPHBhdGggZD0iTTAgMzE1cTEzMC02NSAyNjAgMHQzODAgMHYxMDVIMHoiIGZpbGw9IiNjN2RkYzkiLz4NCiAgPGVsbGlwc2UgY3g9IjMyMCIgY3k9IjM1NSIgcng9IjIzMCIgcnk9IjMxIiBmaWxsPSIjYjNjZmFlIiBvcGFjaXR5PSIuNjUiLz4NCiAgPHBhdGggZD0iTTEwNSAyOTVxLTIwLTYzIDctMTAzIDIwLTMxIDUzLTI1IDQzIDcgNDUgNjRsLTEyIDczeiIgZmlsbD0iIzZiYTZjOCIvPg0KICA8Y2lyY2xlIGN4PSIxNTMiIGN5PSIxNzIiIHI9IjQwIiBmaWxsPSIjYWQ3NTU1Ii8+DQogIDxwYXRoIGQ9Ik0xMTIgMTY5cTAtNDQgNDItNDYgMzQgMCA0NCAzMWwtMjEgMS0xNS0xNy0yOSAyNnoiIGZpbGw9IiMzYzMwMmQiLz4NCiAgPGNpcmNsZSBjeD0iMTQxIiBjeT0iMTc0IiByPSIzLjUiIGZpbGw9IiMzMzJjMjkiLz48Y2lyY2xlIGN4PSIxNjQiIGN5PSIxNzQiIHI9IjMuNSIgZmlsbD0iIzMzMmMyOSIvPg0KICA8cGF0aCBkPSJNMTQzIDE5MXExMCA5IDIwLTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc0NDUzZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTE4MCAyNDhsNDcgMzciIHN0cm9rZT0iI2FkNzU1NSIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0xOTQgMTc4cTE2LTEwIDI0IDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxZDZhNSIgc3Ryb2tlLXdpZHRoPSI1Ii8+DQogIDxwYXRoIGQ9Ik0yNTIgMjg3cS0xMS03NSAyMi0xMDkgMjgtMzAgNzAtMTIgMzYgMTYgMzIgNzBsLTggNjh6IiBmaWxsPSIjZDg4ZDk1Ii8+DQogIDxjaXJjbGUgY3g9IjMxMCIgY3k9IjE2NSIgcj0iNDQiIGZpbGw9IiNlZGMyOTciLz4NCiAgPHBhdGggZD0iTTI2NyAxNTdxNi00MiA0OC00MyAzNSAwIDQ4IDQwbC0xOC04LTE3LTE4LTM4IDE5LTE3IDIxeiIgZmlsbD0iIzUyNDAzYSIvPg0KICA8Y2lyY2xlIGN4PSIyOTUiIGN5PSIxNjgiIHI9IjQiIGZpbGw9IiMzMjJjMjkiLz48Y2lyY2xlIGN4PSIzMjUiIGN5PSIxNjgiIHI9IjQiIGZpbGw9IiMzMjJjMjkiLz4NCiAgPHBhdGggZD0iTTI5NyAxODhxMTIgMTAgMjQgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWU2MTUzIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMjc2IDI0OWwtNDUgMzZtMTIzLTM4IDQ0IDI5IiBzdHJva2U9IiNlZGMyOTciIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMTk5IDI4MnE1NS0yNSAxMDkgMXY0MkgxOTF6IiBmaWxsPSIjZmZmYWYwIiBzdHJva2U9IiNjYjk2YWUiIHN0cm9rZS13aWR0aD0iNSIvPg0KICA8cGF0aCBkPSJNMzA5IDI4M3E1NC0yNSAxMDggMXY0MUgzMDl6IiBmaWxsPSIjZmZmYWYwIiBzdHJva2U9IiNjYjk2YWUiIHN0cm9rZS13aWR0aD0iNSIvPg0KICA8cGF0aCBkPSJNMzA4IDI4NHY0MyIgc3Ryb2tlPSIjYzA3ZTliIiBzdHJva2Utd2lkdGg9IjUiLz4NCiAgPGNpcmNsZSBjeD0iMjI4IiBjeT0iMzAxIiByPSIxMSIgZmlsbD0iI2U3YmQ2MCIvPjxwYXRoIGQ9Ik0yMjEgMzExaDIwbS0xMC0yNHYyOCIgc3Ryb2tlPSIjOGJiNDliIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMzY4IDI5N3ExOS0yMiAzNCAwLTE1IDI0LTM0IDAiIGZpbGw9IiM5OGI5Y2QiLz4NCiAgPHBhdGggZD0iTTQ2MyAyMDlxMzAtMjUgNjIgMGw4IDYxcS0zNyAxOS03NSAweiIgZmlsbD0iI2U5YmY2YSIvPg0KICA8cGF0aCBkPSJNNDg1IDIxMXY2MCIgc3Ryb2tlPSIjZmZmNGQ4IiBzdHJva2Utd2lkdGg9IjgiLz4NCiAgPHBhdGggZD0iTTg4IDEwNGw5IDE3IDE5IDMtMTQgMTMgMyAxOS0xNy05LTE2IDkgMy0xOS0xNC0xMyAxOS0zeiIgZmlsbD0iI2Q1OGJhMCIvPg0KPC9zdmc+DQo=" alt="Niños exploran un libro ilustrado en compañía"><b>Historias para todos</b><small>Leer, tocar, imaginar</small></div>
+        <div class="gallery-card gallery-four"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2RlZWRmNSIvPg0KICA8cGF0aCBkPSJNMCAzMjFxMTU1LTcyIDMyMC0ydDMyMC00djEwNUgweiIgZmlsbD0iI2Q2ZTVjYSIvPg0KICA8cGF0aCBkPSJNMTIzIDEwNHE0My02MiA4NyAwbTIxOSAzcTQyLTYwIDg0IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VmYzc1ZSIgc3Ryb2tlLXdpZHRoPSIxMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjE3MyIgcj0iNDMiIGZpbGw9IiNlN2I5OGQiLz4NCiAgPHBhdGggZD0iTTEwNyAxNjhxNC00NyA0OS00NyAzOSAxIDQ0IDQ4bC0yMi0xMi0xNy0xOS0zNiAyMnoiIGZpbGw9IiM0MDMyMmYiLz4NCiAgPGNpcmNsZSBjeD0iMTM3IiBjeT0iMTc3IiByPSI0IiBmaWxsPSIjMmYyYTI4Ii8+PGNpcmNsZSBjeD0iMTY2IiBjeT0iMTc3IiByPSI0IiBmaWxsPSIjMmYyYTI4Ii8+DQogIDxwYXRoIGQ9Ik0xMzggMTk1cTEyIDEwIDI0LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzliNWI1MSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTExMSAyMjBxMzktMjcgODAgMGwxNiA4Nkg5NHoiIGZpbGw9IiNkNzg5OTQiLz4NCiAgPHBhdGggZD0iTTEyMiAyNDlsLTI1IDM3bTg3LTM2IDI0IDM4IiBzdHJva2U9IiNlN2I5OGQiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8Y2lyY2xlIGN4PSI0NzYiIGN5PSIxNzQiIHI9IjQyIiBmaWxsPSIjOGQ2MTQ2Ii8+DQogIDxwYXRoIGQ9Ik00MzQgMTY3cTUtNDMgNDgtNDUgNDEgMyA0MiA0NGwtMTktMTAtMTYtMTgtMzQgMTl6IiBmaWxsPSIjMzUyYjI5Ii8+DQogIDxjaXJjbGUgY3g9IjQ2MyIgY3k9IjE3OSIgcj0iNCIgZmlsbD0iIzI5MjUyNiIvPjxjaXJjbGUgY3g9IjQ5MSIgY3k9IjE3OSIgcj0iNCIgZmlsbD0iIzI5MjUyNiIvPg0KICA8cGF0aCBkPSJNNDY0IDE5N3ExMiAxMCAyNC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MDQzMzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik00MzcgMjIycTM5LTI3IDgwIDBsMTcgODVINDIxeiIgZmlsbD0iIzc2YTU4ZiIvPg0KICA8cGF0aCBkPSJNNDUxIDI1MmwtMzcgMjJtODgtMjQgMzIgMjAiIHN0cm9rZT0iIzhkNjE0NiIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxlbGxpcHNlIGN4PSIzMjIiIGN5PSIyODgiIHJ4PSIxMDUiIHJ5PSIyNCIgZmlsbD0iI2JkOGE2MSIvPg0KICA8cGF0aCBkPSJNMjUzIDI4NnY2NG0xMzktNjR2NjQiIHN0cm9rZT0iI2E2Nzk1NiIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxlbGxpcHNlIGN4PSIzMjIiIGN5PSIyNzYiIHJ4PSI5OCIgcnk9IjIxIiBmaWxsPSIjZTBiMDdkIi8+DQogIDxwYXRoIGQ9Ik0zMDAgMjA3djY4bTAtNjBxMC0xNyAxOC0xN3QxOCAxN3Y2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYWQ2NzVkIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTI5NCAyMDRxMjQtMTggNDggMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmNGQ4IiBzdHJva2Utd2lkdGg9IjgiLz4NCiAgPHBhdGggZD0iTTMxOSAyMDdsMjUtMjVtLTMyIDI0LTE2LTIyIiBzdHJva2U9IiNhZDY3NWQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjI5OCIgY3k9IjIwNSIgcj0iMTEiIGZpbGw9IiNmMGM3NjciLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSIxODQiIHI9IjExIiBmaWxsPSIjOGRhZWM2Ii8+DQogIDxwYXRoIGQ9Ik0yMDUgMTM3cS0zMC0zMiAwLTYzbTIyNSA2OHEyOS0zMiAwLTYzbS0yMDYgODNxLTI0LTI0IDAtNDhtMTg3IDQ1cTI0LTI0IDAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhiYjQ5YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCjwvc3ZnPg0K" alt="Niños comparten instrumentos y sienten el ritmo"><b>Sentir el ritmo</b><small>Hay muchas formas de escuchar</small></div>
+        <div class="gallery-card gallery-five"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2YyZTdmNiIvPg0KICA8cGF0aCBkPSJNMCAzMjBxMTYwLTY1IDMyMCAwdDMyMC0ydjEwMkgweiIgZmlsbD0iI2Q3ZTlkOCIvPg0KICA8Y2lyY2xlIGN4PSIyMzEiIGN5PSIxNjkiIHI9IjUwIiBmaWxsPSIjZjBjNDlkIi8+DQogIDxwYXRoIGQ9Ik0xODEgMTY0cTUtNDkgNTMtNDkgNDIgMCA0OCA0OGwtMTktOS0xOC0yMS0zOCAyMi0yMiAyMXoiIGZpbGw9IiM0OTM2MzIiLz4NCiAgPGNpcmNsZSBjeD0iMjE0IiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMmEyODI4Ii8+PGNpcmNsZSBjeD0iMjQ3IiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMmEyODI4Ii8+DQogIDxwYXRoIGQ9Ik0yMTUgMTk2cTEzIDExIDI2LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EyNWU1MiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTE4MiAyMjZxNDgtMjkgOTcgMGwxOCAxMDFIMTY0eiIgZmlsbD0iI2U5YTk1MyIvPg0KICA8cGF0aCBkPSJNMTkzIDI1M2wtMzkgMjhtMTEyLTI3IDQyIDI3IiBzdHJva2U9IiNmMGM0OWQiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8Y2lyY2xlIGN4PSI0NDUiIGN5PSIxODMiIHI9IjUwIiBmaWxsPSIjOTU2MjQ3Ii8+DQogIDxwYXRoIGQ9Ik0zOTUgMTc2cTUtNDggNTMtNDkgNDQgMCA0OCA0OGwtMTktOS0xOC0yMS0zOSAyMi0yMiAyMXoiIGZpbGw9IiMzMDI4MjciLz4NCiAgPGNpcmNsZSBjeD0iNDI4IiBjeT0iMTg5IiByPSI0IiBmaWxsPSIjMjgyNTI2Ii8+PGNpcmNsZSBjeD0iNDYwIiBjeT0iMTg5IiByPSI0IiBmaWxsPSIjMjgyNTI2Ii8+DQogIDxwYXRoIGQ9Ik00MjkgMjEwcTEzIDExIDI2LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzczNDUzZCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTM5NiAyMzlxNDgtMjkgOTcgMGwxOCA5MUgzNzh6IiBmaWxsPSIjNzhhOTkyIi8+DQogIDxwYXRoIGQ9Ik00MDggMjY0bC00NyAyN20xMTktMjcgMzkgMjMiIHN0cm9rZT0iIzk1NjI0NyIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0zMTUgMTAwaDE0NXExOCAwIDE4IDE4djUzcTAgMTgtMTggMThoLTQ2bC0yNCAyNS00LTI1aC03MXEtMTggMC0xOC0xOHYtNTNxMC0xOCAxOC0xOCIgZmlsbD0iI2ZmZmFmMCIgc3Ryb2tlPSIjZDJiZGRmIiBzdHJva2Utd2lkdGg9IjYiLz4NCiAgPHJlY3QgeD0iMzMyIiB5PSIxMTkiIHdpZHRoPSIzNSIgaGVpZ2h0PSIzOCIgcng9IjciIGZpbGw9IiNmM2Q5ODIiLz48Y2lyY2xlIGN4PSIzNDkiIGN5PSIxMzIiIHI9IjciIGZpbGw9IiNkODg3OTEiLz48cGF0aCBkPSJNMzM5IDE0OGgyMCIgc3Ryb2tlPSIjODRhZTk1IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cmVjdCB4PSIzNzciIHk9IjExOSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2RjZWNmMiIvPjxwYXRoIGQ9Ik0zODYgMTM3cTktMTcgMTggMG0tMTggN2gxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmI5ZGI2IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cmVjdCB4PSI0MjIiIHk9IjExOSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y1ZGNlMiIvPjxwYXRoIGQ9Ik00MjkgMTMxaDExbS0xMSA5aDExbS0xMSA5aDExIiBzdHJva2U9IiNjODc2OGIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0xMTAgMTA5cTI3LTMwIDU0IDAtMjcgMjgtNTQgMG0zOTkgNDlxMjItMjggNDQgMC0yMiAyNi00NCAwIiBmaWxsPSIjZmZmOWU5Ii8+DQogIDxwYXRoIGQ9Ik0zMTIgMjkzbDgtMTUgMTctMi0xMi0xMSAzLTE3LTE2IDgtMTUtOCAzIDE3LTEzIDExIDE3IDJ6IiBmaWxsPSIjZDU4YmEwIi8+DQo8L3N2Zz4NCg==" alt="Niños usan tarjetas visuales para comunicarse y elegir"><b>Resolver en equipo</b><small>Juntos encontramos caminos</small></div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="quiz-heading"><span class="section-kicker">15 · ¿CUÁNTO DESCUBRISTE?</span><h2>Un pequeño reto<br><em>inclusivo</em></h2><p>Responde diez preguntas para repasar ideas clave. Puedes intentarlo de nuevo cuando quieras.</p><div class="quiz-doodle">✿　✦　☼</div></div>
+      <div class="quiz-card" id="quizCard"><div class="quiz-top"><span id="quizStep">Pregunta 1 de 10</span><span id="quizScore">0 correctas</span></div><div class="progress-track"><div class="progress-bar" id="quizProgress"></div></div><div id="quizContent"></div></div>
+    </section>
+
+    <section class="section aula3d-section" id="aula3d">
+      <div class="section-heading section-heading-row">
+        <div><span class="section-kicker">16 · EXPERIENCIA INTERACTIVA</span><h2>Explora nuestra<br><em>aula inclusiva 3D.</em></h2></div>
+        <p>Recorre un salón diseñado para jugar y aprender con autonomía. Arrastra para girar, desplaza con dos dedos y usa la rueda o los botones para acercarte.</p>
+      </div>
+      <div class="three-stage">
+        <div class="three-canvas-wrap" id="threeCanvasWrap">
+          <div class="three-loading" id="threeLoading"><span class="loading-spinner"></span><b>Preparando el aula...</b><small>Un espacio pensado para todas las formas de aprender</small></div>
+          <div class="three-badge"><span class="live-dot"></span> EXPLORACIÓN 3D</div>
+          <div class="three-controls" aria-label="Controles de cámara">
+            <button id="zoomIn" aria-label="Acercar">＋</button><button id="zoomOut" aria-label="Alejar">−</button><button id="resetCamera" aria-label="Volver a la vista general" title="Vista general">⌂</button>
+          </div>
+          <div class="three-hint">↔ Arrastra para explorar · toca un objeto para saber más</div>
+        </div>
+        <aside class="three-sidebar"><span class="section-kicker">RECORRE EL AULA</span><h3>¿Qué exploramos?</h3><p>Selecciona un rincón o toca los objetos resaltados dentro del salón.</p><div class="zone-buttons" id="zoneButtons"></div><div class="object-info" id="objectInfo"><span class="info-symbol">✦</span><span class="section-kicker">DESCUBRE</span><h4>Un lugar para cada aventura</h4><p>Haz clic en los objetos del aula para descubrir cómo apoyan la participación y el aprendizaje.</p></div><div class="three-access-note">♿ <span>Espacios amplios, apoyos visuales y materiales al alcance de todos.</span></div></aside>
+      </div>
+      <p class="three-fallback" id="threeFallback" hidden>El aula 3D no pudo cargar. Comprueba tu conexión a internet o abre el proyecto con Live Server para cargar Three.js.</p>
+    </section>
+
+    <section class="closing-banner" id="conclusion"><div class="closing-flower">✿</div><div><span class="section-kicker">UNA INVITACIÓN PARA CADA DÍA</span><h2>Cuando hacemos espacio para todos,<br><em>todos podemos crecer.</em></h2><p>Construyamos una educación donde cada niño tenga la oportunidad de aprender, jugar, expresarse y desarrollarse con dignidad.</p></div><a href="#inicio" class="button button-dark">Volver al inicio ↑</a><span class="closing-spark">✦</span></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">✿</span><span><strong>PEQUEÑOS GIGANTES</strong><small>Todos aprendemos diferente</small></span></a><p>Una guía para acompañar la infancia con respeto, juego y oportunidades.</p><div class="footer-links"><a href="#derechos">Derechos</a><a href="#recursos">Recursos</a><a href="#quiz">Cuestionario</a></div><small class="copyright">Contenido educativo general · Consulta a profesionales para orientaciones individuales.</small></footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Regresar al inicio" title="Regresar al inicio">↑</button>
+  <div class="search-launcher">
+    <button id="searchToggle" aria-label="Buscar contenido" title="Buscar (/)">⌕</button>
+    <div class="search-popover" id="searchPopover" hidden><label for="siteSearch">¿Qué quieres encontrar?</label><input id="siteSearch" type="search" placeholder="Ej. comunicación, juego..."><div class="search-results" id="searchResults"></div></div>
+  </div>
+  <script>
+const disabilities = [
+  {
+    title: "Discapacidad física o motora", icon: "♿", color: "#e5f1f8", intro: "Puede implicar diferencias en movilidad, postura o coordinación. No determina lo que el niño puede comprender ni sus intereses.",
+    definition: "Condición que, en interacción con barreras físicas o sociales, puede dificultar el movimiento y la participación.",
+    signs: "Dificultades persistentes para realizar movimientos esperados para su etapa, mantener postura o manipular objetos. El desarrollo varía; una señal aislada no confirma una discapacidad.",
+    support: "Tiempo suficiente, apoyo para posicionarse y desplazarse, superficies estables y materiales fáciles de alcanzar.",
+    teaching: "Ubica al niño a la altura de sus pares, ofrece varias formas de responder y permite explorar con la parte del cuerpo que le resulte cómoda.",
+    adaptation: "Mantén rutas amplias y sin obstáculos; coloca materiales al alcance; ofrece mesas con espacio para silla de ruedas y mobiliario estable.",
+    activity: "Pintura con rodillos gruesos o esponjas fijadas a una superficie; circuito con rutas alternativas y opciones sentado/de pie."
+  },
+  {
+    title: "Discapacidad visual", icon: "🦯", color: "#f9efd1", intro: "Incluye baja visión o ceguera. La información táctil, auditiva y verbal puede facilitar la orientación y la exploración.",
+    definition: "Una condición visual que, junto con barreras del entorno, puede limitar el acceso a información y experiencias.",
+    signs: "Acerca mucho los objetos, tropieza con frecuencia, no localiza elementos visuales o presenta cambios oculares persistentes. Se requiere evaluación especializada.",
+    support: "Descripción verbal clara, objetos de referencia, contraste, iluminación adecuada y materiales táctiles o sonoros.",
+    teaching: "Nombra quién habla y qué ocurre, describe cambios en el espacio, permite tocar materiales seguros y avisa antes de ayudar.",
+    adaptation: "Mantén la distribución estable, elimina obstáculos, marca bordes con contraste y ofrece libros con relieve, letra grande o audio.",
+    activity: "Cuento sensorial con texturas y objetos reales descritos; búsqueda de objetos sonoros en un área segura y ordenada."
+  },
+  {
+    title: "Discapacidad auditiva", icon: "🦻", color: "#f7e2e8", intro: "Puede haber distintos grados de audición. La comunicación visual, los apoyos signados y la colaboración familiar son fundamentales.",
+    definition: "Diferencias en la audición que pueden afectar el acceso al lenguaje oral cuando no hay apoyos accesibles.",
+    signs: "No responde de manera consistente a sonidos o a su nombre, necesita mirar el rostro para comprender o presenta retrasos de comunicación. Solicita valoración auditiva y del desarrollo.",
+    support: "Ubicación con buena visibilidad del rostro, apoyos visuales, reducción de ruido y acceso a la lengua o sistema de comunicación familiar.",
+    teaching: "Habla de frente, sin exagerar la articulación; acompaña instrucciones con gestos, imágenes o señas y comprueba la comprensión sin presionar.",
+    adaptation: "Evita hablar mientras das la espalda, mejora la iluminación, reduce ruido ambiental y usa señales visuales para rutinas y turnos.",
+    activity: "Juego de turnos con tarjetas de acciones, gestos y vibración rítmica; canciones acompañadas de imágenes o movimientos."
+  },
+  {
+    title: "Discapacidad intelectual", icon: "🧩", color: "#e9e2f4", intro: "El aprendizaje puede requerir más tiempo, práctica y apoyos concretos. Los intereses, fortalezas y ritmos son individuales.",
+    definition: "Implica diferencias significativas en aprendizaje y habilidades adaptativas, que deben comprenderse mediante evaluación integral.",
+    signs: "Necesita apoyo sostenido en varias áreas del desarrollo, como comunicación, resolución de problemas o autonomía. Solo profesionales pueden valorar estas necesidades.",
+    support: "Rutinas predecibles, pasos breves, modelado, práctica en contextos cotidianos y refuerzo específico y amable.",
+    teaching: "Presenta una idea a la vez, usa objetos concretos y repite en experiencias variadas; espera la respuesta y celebra el proceso.",
+    adaptation: "Organiza materiales por categorías, reduce instrucciones simultáneas, ofrece claves visuales y tiempos flexibles.",
+    activity: "Construcción cooperativa por pasos, clasificación de objetos familiares y secuencias visuales para una rutina cotidiana."
+  },
+  {
+    title: "Lenguaje y comunicación", icon: "💬", color: "#e1f0e5", intro: "Algunos niños usan gestos, imágenes, señas, dispositivos o palabras. Toda forma de comunicación merece respuesta.",
+    definition: "Las diferencias de habla, lenguaje o comunicación pueden requerir apoyos para comprender y expresar necesidades, ideas y emociones.",
+    signs: "Dificultad persistente para comprender mensajes cotidianos, expresar necesidades o usar recursos comunicativos para su edad. Consulta con profesionales sin esperar a que el niño 'lo supere'.",
+    support: "Tiempo de espera, lenguaje claro, elecciones concretas, tableros de comunicación y coordinación con familia y especialistas.",
+    teaching: "Habla y muestra a la vez, comenta lo que hacen, acepta gestos y miradas como intentos comunicativos y modela sin exigir repetición.",
+    adaptation: "Coloca pictogramas a la vista y al alcance; evita retirar sistemas de comunicación; usa símbolos consistentes en casa y aula.",
+    activity: "Bingo de pictogramas, elección entre objetos reales y tarjetas para pedir, rechazar o compartir una observación."
+  },
+  {
+    title: "Discapacidad múltiple", icon: "🌈", color: "#fbe8d9", intro: "Puede combinar necesidades de apoyo en distintas áreas. La planificación debe ser individual, coordinada y centrada en participación.",
+    definition: "Coexistencia de dos o más condiciones que generan necesidades de apoyo complejas y particulares.",
+    signs: "Se observan necesidades persistentes en más de un área del desarrollo. La valoración interdisciplinaria ayuda a identificar apoyos, no a limitar posibilidades.",
+    support: "Equipo coordinado, comunicación accesible, rutinas previsibles, posicionamiento cómodo y pausas para responder.",
+    teaching: "Identifica cómo expresa elección, disfrute, rechazo o cansancio; ofrece experiencias significativas con tiempo para anticipar y participar.",
+    adaptation: "Planifica rutas accesibles, materiales multisensoriales, apoyos posturales recomendados y un lugar tranquilo cercano.",
+    activity: "Exploración compartida de objetos que combinan textura, sonido o luz suave, con elección del niño y pausas observadas."
+  }
+];
+
+const strategies = [
+  ["🎲", "Aprender mediante el juego", "Propón juego libre y guiado; ofrece roles y materiales variados para que cada niño elija cómo participar."],
+  ["👐", "Exploración multisensorial", "Combina tacto, movimiento, imagen y sonido de forma segura, sin saturar ni forzar la participación."],
+  ["📖", "Cuentos accesibles", "Usa relatos breves, objetos, imágenes claras, repetición y pausas para anticipar o responder."],
+  ["🎵", "Canciones y ritmo", "Suma gestos, vibraciones, instrumentos suaves o apoyos visuales; no dependas solo de oír la melodía."],
+  ["🎨", "Expresión artística", "Ofrece herramientas de distintos tamaños y alternativas a pintar con las manos; valora el proceso."],
+  ["🤝", "Aprendizaje cooperativo", "Organiza parejas o pequeños grupos con metas compartidas y aportes distintos; evita asignar siempre el mismo rol."],
+  ["🗣️", "Comunicación alternativa", "Integra gestos, señas, objetos, pictogramas o tableros; responde a cada intento de comunicación."],
+  ["🧘", "Regulación y pausas", "Anticipa transiciones, ofrece un espacio tranquilo y permite descansar o volver cuando el niño esté preparado."]
+];
+
+const activities = [
+  {name:"Caja de los sentidos",icon:"🎁",age:["0-2","3-5"],ages:"0–5 años",goal:"Explorar propiedades de objetos cotidianos y expresar preferencias.",materials:"Bolsa o caja abierta, objetos grandes y seguros con distintas texturas.",steps:["Presenta dos objetos a la vez y nómbralos.","Invita a mirar, tocar o escuchar sin obligar.","Permite elegir un objeto favorito y repetir la exploración."],adapt:"Evita piezas pequeñas o materiales que puedan causar alergia. Describe cada objeto; añade contraste, sonido suave o agarres fáciles. Permite señalar o usar un comunicador.",learn:"Exploración sensorial, elección, atención compartida y comunicación."},
+  {name:"Cuentos con texturas",icon:"📚",age:["0-2","3-5"],ages:"0–5 años",goal:"Disfrutar una historia y anticipar lo que ocurre.",materials:"Libro resistente, telas grandes, texturas seguras y objetos relacionados.",steps:["Elige un cuento corto con imágenes claras.","Lee despacio y ofrece una textura por página.","Haz pausas para que el niño explore, mire, señale o responda."],adapt:"Describe ilustraciones, ofrece letra grande o audio; usa símbolos, señas o comunicación alternativa. Asegura que las texturas estén limpias y fijas.",learn:"Atención conjunta, vocabulario, imaginación y anticipación."},
+  {name:"Pintamos con nuestras manos",icon:"🎨",age:["0-2","3-5"],ages:"0–5 años",goal:"Expresar ideas y explorar color, huella y movimiento.",materials:"Pintura lavable no tóxica, papel grande y herramientas alternativas.",steps:["Asegura el papel en una mesa accesible.","Muestra cómo hacer marcas con manos, esponjas o rodillos.","Invita a elegir color y herramienta; comparte lo que observas."],adapt:"No es necesario tocar pintura: ofrece pinceles con agarre, sellos, rodillos, guantes o selección por mirada. Usa contraste y describe el proceso.",learn:"Expresión, coordinación, elección y exploración visual o táctil."},
+  {name:"El tren de los sonidos",icon:"🚂",age:["0-2","3-5"],ages:"1–5 años",goal:"Atender a señales y disfrutar de una secuencia grupal.",materials:"Instrumentos suaves, tarjetas visuales de parada y movimiento.",steps:["Acuerden una señal visual para empezar y detenerse.","Cada participante elige un instrumento, gesto o tarjeta.","Avancen en una fila abierta y hagan pausas para escuchar, mirar o sentir."],adapt:"Incluye vibración segura, gestos e imágenes; reduce volumen y ofrece protección auditiva o rol de observador. Nunca sorprendas con sonidos fuertes.",learn:"Turnos, atención, anticipación y coordinación grupal."},
+  {name:"Circuito de movimiento",icon:"🛝",age:["0-2","3-5"],ages:"1–5 años",goal:"Explorar movimientos y resolver un recorrido a elección.",materials:"Cojines firmes, cinta de piso, túnel amplio y señales visuales.",steps:["Define una ruta amplia y segura con opciones sencillas.","Modela diferentes maneras de recorrerla.","Permite elegir, repetir o mirar antes de participar."],adapt:"Incluye ruta sin obstáculos para silla de ruedas, estaciones de alcance y alternativas sentadas. Supervisa de cerca y respeta indicaciones de movilidad.",learn:"Planificación motora, orientación, autonomía y confianza."},
+  {name:"Reconozco las emociones",icon:"😊",age:["0-2","3-5"],ages:"1–5 años",goal:"Notar y comunicar estados emocionales propios y ajenos.",materials:"Espejo seguro, tarjetas de caras y muñeco.",steps:["Muestra una tarjeta y nombra la emoción sin juzgar.","Imita una expresión frente al espejo si el niño quiere.","Relaciona cada emoción con una situación y una forma de pedir apoyo."],adapt:"Usa pictogramas, objetos de referencia, señas o palabras simples. No asumas una emoción solo por la expresión facial; pregunta y observa.",learn:"Vocabulario emocional, autoconocimiento y empatía."},
+  {name:"Bingo de pictogramas",icon:"🗂️",age:["3-5"],ages:"3–5 años",goal:"Relacionar símbolos con objetos y acciones familiares.",materials:"Tableros con pocos pictogramas grandes y fichas grandes.",steps:["Presenta los símbolos y relaciónalos con objetos reales.","Nombra una acción o muestra el objeto correspondiente.","Invita a señalar, mirar, colocar una ficha o decir el símbolo."],adapt:"Asegura que los pictogramas sean conocidos por el niño y estén disponibles en su sistema habitual. Simplifica el tablero y evita competir.",learn:"Atención, asociación, vocabulario y comunicación funcional."},
+  {name:"La música y las vibraciones",icon:"🥁",age:["0-2","3-5"],ages:"0–5 años",goal:"Explorar ritmo mediante sonido, movimiento y vibración.",materials:"Tambor suave, caja de resonancia o globo supervisado para notar vibración.",steps:["Presenta un pulso suave y constante.","Invita a responder con movimiento, instrumento o señal.","Alternen turnos y pausas, observando preferencias."],adapt:"Mantén volumen bajo y permite observar desde lejos. Ofrece señales visuales y vibración suave; nunca acerques el globo a la cara ni fuerces contacto.",learn:"Ritmo, espera, expresión corporal y exploración multisensorial."},
+  {name:"Exploradores de colores y formas",icon:"🔶",age:["0-2","3-5"],ages:"1–5 años",goal:"Explorar características y agrupar objetos de forma flexible.",materials:"Figuras grandes de alto contraste, formas con relieve y recipientes.",steps:["Presenta pocas figuras y nombra sus atributos.","Invita a agrupar por una característica que el niño elija.","Compara los grupos con preguntas sencillas o gestos."],adapt:"Incluye formas táctiles, contraste alto y objetos de tamaño manejable. Permite responder con mirada, señalamiento o selección asistida.",learn:"Observación, clasificación, vocabulario y elección."},
+  {name:"Juego de turnos",icon:"🔄",age:["0-2","3-5"],ages:"0–5 años",goal:"Compartir una acción sencilla y anticipar el turno.",materials:"Pelota liviana, objeto de causa-efecto o tarjetas de 'mi turno/tu turno'.",steps:["Elijan juntos un objeto atractivo.","Modela una acción y espera con calma.","Usa una señal clara para ofrecer el turno; acepta cualquier respuesta."],adapt:"Ajusta distancia, peso, postura y tiempo. Las tarjetas pueden sustituirse por objetos, gestos o comunicador.",learn:"Interacción, atención conjunta, espera y participación."},
+  {name:"Construimos juntos",icon:"🧱",age:["2-5"],ages:"2–5 años",goal:"Crear una estructura común aportando ideas y acciones distintas.",materials:"Bloques grandes y estables o piezas magnéticas seguras.",steps:["Propongan una meta abierta, como hacer una casa.","Repartan materiales al alcance y ofrezcan roles opcionales.","Construyan en equipo y comenten cambios o decisiones."],adapt:"Usa piezas grandes, base antideslizante y apoyo para alcanzar. Acepta que el niño elija, indique, entregue piezas o observe antes de intervenir.",learn:"Cooperación, causa-efecto, creatividad y resolución de problemas."},
+  {name:"Mi cuerpo se expresa",icon:"🕺",age:["0-2","3-5"],ages:"0–5 años",goal:"Expresar una elección o emoción mediante movimiento o gesto.",materials:"Música opcional, tarjetas de movimientos y espacio libre.",steps:["Ofrece dos opciones de gesto, movimiento o pausa.","Modela sin exigir que el niño te imite.","Acompaña su iniciativa y refleja lo que comunica."],adapt:"Incluye movimiento de manos, mirada, cabeza, silla o instrumento; la quietud también puede ser una elección. Ajusta música y estímulos.",learn:"Expresión, conciencia corporal, agencia y comunicación."}
+];
+
+const teacherTips = [
+  ["Conocer al niño, no solo el diagnóstico","Pregunta por intereses, fortalezas, apoyos útiles y formas de comunicar; cada perfil es distinto."],
+  ["Evitar etiquetas y discriminación","Habla de la persona con respeto y atiende cualquier burla o exclusión de inmediato."],
+  ["Usar lenguaje respetuoso","Prefiere términos acordados con la persona y la familia; evita expresiones que reduzcan al niño a una condición."],
+  ["Adaptar materiales y propuestas","Ofrece opciones de acceso y respuesta manteniendo una meta significativa y compartida."],
+  ["Promover autonomía","Da tiempo para intentar, ofrece apoyos graduados y pregunta antes de ayudar."],
+  ["Respetar ritmos y pausas","Anticipa cambios, evita apresurar y observa señales de cansancio o sobrecarga."],
+  ["Crear un ambiente seguro","Mantén rutas despejadas, rutinas comprensibles y acuerdos de convivencia claros."],
+  ["Coordinar con familia y profesionales","Comparte observaciones objetivas y acuerda apoyos coherentes, protegiendo la privacidad."],
+  ["Valorar el progreso individual","Registra avances frente al punto de partida del niño, no comparándolo con sus compañeros."],
+  ["Revisar las propias barreras","Pregúntate quién no logra acceder, participar o elegir y qué cambio concreto puedes hacer."]
+];
+
+const familyTips = [
+  ["💬","Comunicación","Habla, escucha, espera y acepta gestos, miradas, señas o imágenes como formas de expresarse."],
+  ["🧸","Juego compartido","Sigue su interés, toma turnos y convierte rutinas sencillas en momentos de exploración."],
+  ["🌱","Autonomía","Ofrece elecciones cotidianas y tiempo para intentar tareas con el apoyo necesario."],
+  ["💛","Afecto y respeto","Reconoce emociones y preferencias; evita comparar y celebra logros propios."],
+  ["🕰️","Rutinas predecibles","Anticipa cambios con palabras, objetos o imágenes y mantén espacios de descanso."],
+  ["🤝","Acompañamiento","Comparte dudas y observaciones con docentes y profesionales; pide orientación cuando la necesites."]
+];
+
+const classroomTips = [
+  ["↔","Circulación amplia","Deja rutas despejadas y materiales de uso frecuente al alcance de todos."],
+  ["🪑","Mobiliario accesible","Ofrece mesas estables, espacio para aproximarse y asientos con alternativas de postura."],
+  ["🖼️","Señales comprensibles","Usa imágenes consistentes para anticipar rutinas, zonas y normas."],
+  ["🖐️","Materiales táctiles","Incluye objetos seguros con distintas texturas, formas y agarres."],
+  ["☀️","Luz y contraste","Evita reflejos intensos y mejora la visibilidad de materiales y recorridos."],
+  ["🔈","Ruido cuidado","Reduce sonidos de fondo, avisa antes de ruidos y ofrece protección o pausa si se requiere."],
+  ["📚","Rincones flexibles","Organiza lectura, arte, música y exploración con accesos y opciones de participación."],
+  ["🌿","Espacio de regulación","Crea una zona tranquila, disponible y no punitiva para descansar o regularse."]
+];
+
+const resources = [
+  ["🗣️","Pictogramas y tableros","Símbolos cotidianos disponibles para pedir, elegir, comentar o rechazar."],
+  ["📖","Cuentos accesibles","Libros con imágenes claras, texto breve, letra grande, audio o texturas seguras."],
+  ["🧩","Bloques grandes","Piezas fáciles de agarrar para construir, clasificar y jugar en cooperación."],
+  ["🥁","Instrumentos suaves","Objetos sonoros de volumen regulable y alternativas de vibración o gesto."],
+  ["🧵","Materiales táctiles","Telas y superficies variadas, limpias, resistentes y sin piezas sueltas."],
+  ["🪧","Tarjetas visuales","Secuencias de rutinas, elecciones, emociones y turnos con símbolos consistentes."],
+  ["🧸","Juguetes adaptados","Juguetes de causa-efecto, agarres grandes o interruptores de fácil acceso."],
+  ["🔎","Objetos cotidianos","Envases seguros, cucharas grandes, recipientes y elementos para explorar con guía adulta."]
+];
+
+const rights = [
+  ["📚","Educación","Acceder, permanecer, participar y aprender en un entorno inclusivo y con apoyos."],
+  ["⚖️","Igualdad","Recibir igual protección y oportunidades, sin discriminación por discapacidad."],
+  ["🧒","Participación","Ser escuchado y tomar parte en decisiones según edad y formas de comunicación."],
+  ["🛡️","Protección","Crecer libre de violencia, abuso, negligencia y prácticas degradantes."],
+  ["♿","Accesibilidad","Usar entornos, información, comunicación y servicios en condiciones adecuadas."],
+  ["🤝","Vida en comunidad","Jugar, convivir y participar con otros niños en igualdad de condiciones."]
+];
+
+const myths = [
+  ["MITO","Si necesita apoyos, no puede aprender.","REALIDAD","Todos los niños pueden aprender. Los apoyos adecuados facilitan el acceso y la participación."],
+  ["MITO","Incluir significa hacer exactamente lo mismo para todos.","REALIDAD","La equidad reconoce necesidades distintas y ofrece formas diversas de alcanzar una meta compartida."],
+  ["MITO","Un niño que no habla no puede comunicarse.","REALIDAD","La comunicación también ocurre con gestos, miradas, señas, objetos, pictogramas o dispositivos."],
+  ["MITO","La discapacidad define todo lo que un niño puede hacer.","REALIDAD","Cada niño tiene intereses, habilidades y necesidades particulares; el entorno también influye."],
+  ["MITO","Adaptar una actividad es darle ventaja.","REALIDAD","Los ajustes eliminan barreras para que cada persona participe con igualdad de oportunidades."],
+  ["MITO","Los otros niños se perjudican en un aula inclusiva.","REALIDAD","Convivir con diversidad favorece empatía, colaboración y respeto para todo el grupo."]
+];
+
+const glossary = [
+  ["Inclusión","Proceso para identificar y eliminar barreras y asegurar presencia, participación y aprendizaje de todos."],
+  ["Discapacidad","Resultado de la interacción entre una persona y barreras del entorno que pueden limitar su participación."],
+  ["Accesibilidad","Diseño de espacios, materiales e información que puedan ser utilizados por la mayor cantidad de personas."],
+  ["Adaptación curricular","Ajuste planificado de acceso, metodología, tiempos o expectativas según necesidades y contexto del estudiante."],
+  ["Autonomía","Posibilidad de expresar preferencias, tomar decisiones y actuar con los apoyos necesarios."],
+  ["Diversidad","Variedad de características, experiencias, culturas, habilidades y formas de aprender."],
+  ["Estimulación temprana","Experiencias afectuosas y adecuadas que acompañan el desarrollo durante los primeros años; no es forzar ni acelerar."],
+  ["Comunicación alternativa","Recursos que complementan o sustituyen el habla, como gestos, señas, pictogramas o dispositivos."],
+  ["Barreras de aprendizaje","Obstáculos del entorno, las prácticas o las actitudes que dificultan aprender y participar."]
+];
+
+const questions = [
+  {q:"¿Qué busca principalmente la educación inclusiva?",a:["Que todos realicen la misma tarea de la misma manera","Que cada niño pueda participar y aprender con apoyos adecuados","Separar a los niños según sus necesidades"],correct:1},
+  {q:"Si un niño no usa palabras habladas, ¿qué es importante recordar?",a:["Que no tiene nada que comunicar","Que debe esperar a poder hablar para participar","Que puede comunicarse mediante gestos, imágenes, señas u otros recursos"],correct:2},
+  {q:"¿Cómo conviene interpretar una señal de posible dificultad del desarrollo?",a:["Como un diagnóstico definitivo","Como una razón para observar y buscar orientación profesional, sin etiquetar","Como algo que siempre desaparecerá solo"],correct:1},
+  {q:"¿Cuál es una práctica respetuosa antes de ayudar físicamente?",a:["Preguntar o esperar una señal, si es posible","Mover al niño rápidamente","Pedir a otro niño que lo haga"],correct:0},
+  {q:"¿Qué facilita la orientación en el aula?",a:["Cambiar todos los muebles cada día","Rutas despejadas y señales visuales consistentes","Guardar los materiales fuera de alcance"],correct:1},
+  {q:"¿Qué significa adaptar una actividad?",a:["Eliminar al niño de la actividad","Cambiar el objetivo para que no aprenda","Ofrecer otras formas de acceder, participar o responder"],correct:2},
+  {q:"¿Cómo es recomendable evaluar en Educación Inicial?",a:["Comparando a todos con el mismo ritmo","Observando avances individuales en contextos cotidianos","Basándose en una sola prueba"],correct:1},
+  {q:"¿Para qué sirven los pictogramas o tableros de comunicación?",a:["Para reemplazar toda interacción con adultos","Para apoyar elecciones, mensajes y participación","Solo para decorar el aula"],correct:1},
+  {q:"¿Qué debe hacerse si una actividad sensorial incomoda al niño?",a:["Insistir para que se acostumbre","Permitir otra forma de participar o tomar una pausa","Retirar todos los apoyos"],correct:1},
+  {q:"¿Qué establece la Convención sobre los Derechos de las Personas con Discapacidad?",a:["El derecho a una educación inclusiva y sin discriminación","Que solo algunos niños pueden ir a la escuela","Que la familia decide si existe el derecho a participar"],correct:0}
+];
+
+function renderDisabilities() {
+  const grid = document.getElementById("disabilityGrid");
+  const illustrations = [
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgNDkwIiByb2xlPSJpbWciPg0KICA8ZGVmcz4NCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Imdyb3VuZCIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZjhlNmJmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZWFkM2E5Ii8+PC9saW5lYXJHcmFkaWVudD4NCiAgICA8bGluZWFyR3JhZGllbnQgaWQ9IndoZWVsIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM3N2E2YzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0Zjc4OWIiLz48L2xpbmVhckdyYWRpZW50Pg0KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLS4yIiB5PSItLjIiIHdpZHRoPSIxLjQiIGhlaWdodD0iMS41Ij48ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iOCIgc3RkRGV2aWF0aW9uPSI3IiBmbG9vZC1jb2xvcj0iIzY4NTQ2MSIgZmxvb2Qtb3BhY2l0eT0iLjE1Ii8+PC9maWx0ZXI+DQogIDwvZGVmcz4NCiAgPGVsbGlwc2UgY3g9IjM4NSIgY3k9IjQyOCIgcng9IjMxMCIgcnk9IjM4IiBmaWxsPSJ1cmwoI2dyb3VuZCkiLz4NCiAgPHBhdGggZD0iTTc1IDM4N2MzNi0xMDUgMTQzLTExMiAyMTYtMjkgNTQtMTE2IDE3Mi0xMDMgMjEzLTIgNTctOTUgMTM5LTcyIDE3OCAzMXoiIGZpbGw9IiNkOWU5ZDgiLz4NCiAgPGcgZmlsdGVyPSJ1cmwoI3NoYWRvdykiPg0KICAgIDwhLS0gQ2hpbGQgd2l0aCBhIHdoZWVsY2hhaXIgLS0+DQogICAgPGNpcmNsZSBjeD0iMjM4IiBjeT0iMTkwIiByPSI1MiIgZmlsbD0iIzliNjI0NiIvPg0KICAgIDxwYXRoIGQ9Ik0xOTQgMTc3cTUtNDcgNTAtNDcgMzQgMyA0OCAzMmwtMjIgOC0yMC0xNi0zNyAyOXoiIGZpbGw9IiMzNTJiMmIiLz4NCiAgICA8Y2lyY2xlIGN4PSIyMjEiIGN5PSIxOTQiIHI9IjQiIGZpbGw9IiMzNTJiMmIiLz48Y2lyY2xlIGN4PSIyNTIiIGN5PSIxOTQiIHI9IjQiIGZpbGw9IiMzNTJiMmIiLz4NCiAgICA8cGF0aCBkPSJNMjI2IDIxNnExNCAxMiAyOC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM3NDNlMzkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTE5MiAyNDhxNDUtMzEgODkgMGwxNyA4OWgtMTEzeiIgZmlsbD0iIzZiYTZjOCIvPg0KICAgIDxwYXRoIGQ9Ik0yMDEgMjcwbC00NiA0OG0xMDItNDUgMzggMzgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzliNjI0NiIgc3Ryb2tlLXdpZHRoPSIxNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPGNpcmNsZSBjeD0iMjI1IiBjeT0iMzc1IiByPSI0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3doZWVsKSIgc3Ryb2tlLXdpZHRoPSIxMSIvPg0KICAgIDxjaXJjbGUgY3g9IjIyNSIgY3k9IjM3NSIgcj0iOCIgZmlsbD0iIzU1N2Q5ZCIvPg0KICAgIDxwYXRoIGQ9Ik0yMjUgMzI4aDU0bDE4IDM3aC01NWwtMzAtMzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU3N2U5ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQogICAgPGNpcmNsZSBjeD0iMzA1IiBjeT0iMzY2IiByPSIxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTc3ZTlkIiBzdHJva2Utd2lkdGg9IjYiLz4NCiAgICA8IS0tIENoaWxkIHVzaW5nIGhlYXJpbmcgYWlkcyBhbmQgc2lnbmluZyBoZWxsbyAtLT4NCiAgICA8Y2lyY2xlIGN4PSIzOTMiIGN5PSIxNzgiIHI9IjUxIiBmaWxsPSIjZTBhODc5Ii8+DQogICAgPHBhdGggZD0iTTM0NSAxNzFxMS00OCA1My01MCA0NyAxIDU0IDQ2bC0xNy0xMi05LTI1LTM3IDE4LTMxIDMxeiIgZmlsbD0iIzQ5MzUzMiIvPg0KICAgIDxjaXJjbGUgY3g9IjM3NSIgY3k9IjE4MyIgcj0iNCIgZmlsbD0iIzMwMmEyOSIvPjxjaXJjbGUgY3g9IjQwOCIgY3k9IjE4MyIgcj0iNCIgZmlsbD0iIzMwMmEyOSIvPg0KICAgIDxwYXRoIGQ9Ik0zNzkgMjA1cTE0IDEzIDI4LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk5NGU0YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgICA8cGF0aCBkPSJNMzUwIDIzMnE0My0yOCA4NiAwbDE5IDEwNWgtMTI2eiIgZmlsbD0iI2I2OGJjNyIvPg0KICAgIDxwYXRoIGQ9Ik0zNTkgMjY2bC0yOS0zNG0xMDEgMzIgMzAtNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UwYTg3OSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTQ1NyAyMjBxMTgtMjAgMjMtMzhtLTE3IDQyIDE3LTI4bS0yOCAyMCA3LTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNlMGE4NzkiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTQzOCAxNjRxMTIgMiAxMSAxNS0xIDEwLTEwIDExIiBmaWxsPSJub25lIiBzdHJva2U9IiNlOWM4NWQiIHN0cm9rZS13aWR0aD0iNiIvPg0KICAgIDxjaXJjbGUgY3g9IjQ0OCIgY3k9IjE5MSIgcj0iNSIgZmlsbD0iIzdjYTc4YSIvPg0KICAgIDwhLS0gQ2hpbGQgb2ZmZXJpbmcgYSBwaWN0dXJlIGNhcmQgLS0+DQogICAgPGNpcmNsZSBjeD0iNTQ4IiBjeT0iMTkxIiByPSI1MCIgZmlsbD0iIzcwNDgzNiIvPg0KICAgIDxwYXRoIGQ9Ik01MDAgMTgwcTQtNDkgNTEtNTEgNDkgMSA1MSA1MWwtMTktOS0xOC0yOC0zNCAyNS0yNiAyN3oiIGZpbGw9IiMzMDI4MjYiLz4NCiAgICA8Y2lyY2xlIGN4PSI1MzMiIGN5PSIxOTYiIHI9IjQiIGZpbGw9IiMyNDI0MjUiLz48Y2lyY2xlIGN4PSI1NjUiIGN5PSIxOTYiIHI9IjQiIGZpbGw9IiMyNDI0MjUiLz4NCiAgICA8cGF0aCBkPSJNNTM3IDIxOHExMyAxMiAyNy0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM3NDNlMzkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHBhdGggZD0iTTUwNyAyNDdxNDItMjcgODMgMGwyMSA5MWgtMTI0eiIgZmlsbD0iI2VmYjg0ZiIvPg0KICAgIDxwYXRoIGQ9Ik01MTIgMjczbC0zNCAyN20xMDYtMjkgMjIgMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzcwNDgzNiIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogICAgPHJlY3QgeD0iNDYzIiB5PSIyODIiIHdpZHRoPSIzNyIgaGVpZ2h0PSI0MyIgcng9IjYiIGZpbGw9IiNmZmY1ZGMiIHN0cm9rZT0iI2Q4OGI5NSIgc3Ryb2tlLXdpZHRoPSI0Ii8+DQogICAgPGNpcmNsZSBjeD0iNDgxIiBjeT0iMjk5IiByPSI4IiBmaWxsPSIjZjJjYTZmIi8+PHBhdGggZD0iTTQ3MiAzMTRoMTkiIHN0cm9rZT0iIzg4YWQ5OCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPC9nPg0KICA8ZyBmaWx0ZXI9InVybCgjc2hhZG93KSI+DQogICAgPHJlY3QgeD0iMjg2IiB5PSIzNjYiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0NSIgcng9IjkiIGZpbGw9IiNlMzhkOGQiIHRyYW5zZm9ybT0icm90YXRlKC04IDI4NiAzNjYpIi8+DQogICAgPHBhdGggZD0iTTI5OSAzODlsMTEtMTIgMTEgMTItMTEgMTF6IiBmaWxsPSIjZmZmNGRkIi8+DQogICAgPHJlY3QgeD0iNDI5IiB5PSIzNjkiIHdpZHRoPSI0NyIgaGVpZ2h0PSI0NCIgcng9IjkiIGZpbGw9IiM4M2FkOTUiIHRyYW5zZm9ybT0icm90YXRlKDcgNDI5IDM2OSkiLz4NCiAgICA8cGF0aCBkPSJNNDUyIDM3Nmw0IDEwIDExIDEtOCA3IDMgMTEtMTAtNi05IDYgMy0xMS04LTcgMTEtMXoiIGZpbGw9IiNmZmYyYzYiLz4NCiAgPC9nPg0KICA8cGF0aCBkPSJNMTA5IDEyMnEyMi0zNSA0NSAwLTIyIDI2LTQ1IDBtNDk0IDlxMjAtMzUgNDIgMC0yMSAyNS00MiAwIiBmaWxsPSIjZmZmOWVlIiBvcGFjaXR5PSIuOCIvPg0KICA8cGF0aCBkPSJNMTQxIDI3NWw4IDEzIDE1IDItMTEgMTAgMyAxNS0xNC03LTEzIDcgMi0xNS0xMS0xMCAxNS0yeiIgZmlsbD0iI2YxYzk1ZiIvPg0KICA8cGF0aCBkPSJNNjI2IDI1Nmw2IDEwIDEyIDItOSA4IDIgMTItMTEtNi0xMCA2IDItMTItOS04IDEyLTJ6IiBmaWxsPSIjZDc4ZGEyIi8+DQo8L3N2Zz4NCg==",
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2U1ZjBlMiIvPg0KICA8Y2lyY2xlIGN4PSI1MDAiIGN5PSI5NSIgcj0iNTEiIGZpbGw9IiNmNWRmOWEiLz4NCiAgPHBhdGggZD0iTTAgMzIzcTE1My03MCAzMTktMnQzMjEtM3YxMDJIMHoiIGZpbGw9IiNkOGM4ZGYiLz4NCiAgPGVsbGlwc2UgY3g9IjMyMSIgY3k9IjM0NSIgcng9IjIzMCIgcnk9IjM0IiBmaWxsPSIjYzliOGQ1Ii8+DQogIDxjaXJjbGUgY3g9IjI2MyIgY3k9IjE3OCIgcj0iNTIiIGZpbGw9IiNiNjdjNWMiLz4NCiAgPHBhdGggZD0iTTIxMSAxNzBxNS01MiA1Ny01MyA0NSAxIDUwIDU0bC0yMC0xMi0xOC0yMi0zOSAyNC0yNSAyMnoiIGZpbGw9IiMzYTJmMmQiLz4NCiAgPGNpcmNsZSBjeD0iMjQ1IiBjeT0iMTgzIiByPSI0IiBmaWxsPSIjMjgyNTI3Ii8+PGNpcmNsZSBjeD0iMjc4IiBjeT0iMTgzIiByPSI0IiBmaWxsPSIjMjgyNTI3Ii8+DQogIDxwYXRoIGQ9Ik0yNDYgMjA0cTE0IDEyIDI4LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc1NDQzZSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTIxNyAyMzVxNDUtMjggOTIgMGwyMCAxMDZIMTk0eiIgZmlsbD0iIzkyYWJjOSIvPg0KICA8cGF0aCBkPSJNMjIyIDI3MWwtNDQgMzdtMTE5LTM3IDQ5IDMyIiBzdHJva2U9IiNiNjdjNWMiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMjA0IDMzOHE1MyAyNiAxMTEgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzY1YzU0IiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTM0NSAyNjdxMjAtNDggNjMtNDh0NjEgNDh2NzFIMzQ1eiIgZmlsbD0iI2Y1ZTJjNyIgc3Ryb2tlPSIjZDhjMDlmIiBzdHJva2Utd2lkdGg9IjciLz4NCiAgPGNpcmNsZSBjeD0iMzc0IiBjeT0iMjc0IiByPSIyMCIgZmlsbD0iI2UyODc5MSIvPjxjaXJjbGUgY3g9IjQxOCIgY3k9IjI2OCIgcj0iMTgiIGZpbGw9IiM4YmI1OWIiLz48Y2lyY2xlIGN4PSI0NTQiIGN5PSIyODUiIHI9IjIwIiBmaWxsPSIjZWRjODVmIi8+DQogIDxwYXRoIGQ9Ik0zNjYgMzA2aDEwMCIgc3Ryb2tlPSIjY2JhYjg0IiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8Y2lyY2xlIGN4PSIxMjciIGN5PSIxNTIiIHI9IjI5IiBmaWxsPSIjZWRjODZhIi8+PGNpcmNsZSBjeD0iNTMwIiBjeT0iMjE4IiByPSIzMSIgZmlsbD0iIzhhYjVjOSIvPg0KICA8cGF0aCBkPSJNMTI0IDk5di0yN20tMzQgMzktMjAtMTltODkgMTkgMjAtMTltLTU1IDg2djI3bS0zOS0zNi0xOSAxMm05Ny0xMiAxOSAxMiIgc3Ryb2tlPSIjZTJiYjU3IiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNNTIzIDE1OXYtMjNtLTI4IDMxLTE2LTE1bTc0IDE1IDE3LTE1bS00NyA4MHYyM20tMzMtMzAtMTcgMTFtODMtMTEgMTcgMTEiIHN0cm9rZT0iIzc4YTdiZCIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHJlY3QgeD0iODIiIHk9IjI4NSIgd2lkdGg9IjYyIiBoZWlnaHQ9IjUwIiByeD0iMTIiIGZpbGw9IiNmNGM3N2MiIHRyYW5zZm9ybT0icm90YXRlKC04IDgyIDI4NSkiLz4NCiAgPHBhdGggZD0iTTEwMSAzMDhsMTItMTIgMTIgMTItMTIgMTJ6IiBmaWxsPSIjZmZmOGU5Ii8+DQogIDxwYXRoIGQ9Ik01MjEgMzIycTI4LTM0IDUzIDAtMjYgMzQtNTMgMCIgZmlsbD0iI2Q3OGVhMCIvPg0KPC9zdmc+DQo=",
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2RlZWRmNSIvPg0KICA8cGF0aCBkPSJNMCAzMjFxMTU1LTcyIDMyMC0ydDMyMC00djEwNUgweiIgZmlsbD0iI2Q2ZTVjYSIvPg0KICA8cGF0aCBkPSJNMTIzIDEwNHE0My02MiA4NyAwbTIxOSAzcTQyLTYwIDg0IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VmYzc1ZSIgc3Ryb2tlLXdpZHRoPSIxMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjE3MyIgcj0iNDMiIGZpbGw9IiNlN2I5OGQiLz4NCiAgPHBhdGggZD0iTTEwNyAxNjhxNC00NyA0OS00NyAzOSAxIDQ0IDQ4bC0yMi0xMi0xNy0xOS0zNiAyMnoiIGZpbGw9IiM0MDMyMmYiLz4NCiAgPGNpcmNsZSBjeD0iMTM3IiBjeT0iMTc3IiByPSI0IiBmaWxsPSIjMmYyYTI4Ii8+PGNpcmNsZSBjeD0iMTY2IiBjeT0iMTc3IiByPSI0IiBmaWxsPSIjMmYyYTI4Ii8+DQogIDxwYXRoIGQ9Ik0xMzggMTk1cTEyIDEwIDI0LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzliNWI1MSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTExMSAyMjBxMzktMjcgODAgMGwxNiA4Nkg5NHoiIGZpbGw9IiNkNzg5OTQiLz4NCiAgPHBhdGggZD0iTTEyMiAyNDlsLTI1IDM3bTg3LTM2IDI0IDM4IiBzdHJva2U9IiNlN2I5OGQiIHN0cm9rZS13aWR0aD0iMTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8Y2lyY2xlIGN4PSI0NzYiIGN5PSIxNzQiIHI9IjQyIiBmaWxsPSIjOGQ2MTQ2Ii8+DQogIDxwYXRoIGQ9Ik00MzQgMTY3cTUtNDMgNDgtNDUgNDEgMyA0MiA0NGwtMTktMTAtMTYtMTgtMzQgMTl6IiBmaWxsPSIjMzUyYjI5Ii8+DQogIDxjaXJjbGUgY3g9IjQ2MyIgY3k9IjE3OSIgcj0iNCIgZmlsbD0iIzI5MjUyNiIvPjxjaXJjbGUgY3g9IjQ5MSIgY3k9IjE3OSIgcj0iNCIgZmlsbD0iIzI5MjUyNiIvPg0KICA8cGF0aCBkPSJNNDY0IDE5N3ExMiAxMCAyNC0xIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MDQzMzgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik00MzcgMjIycTM5LTI3IDgwIDBsMTcgODVINDIxeiIgZmlsbD0iIzc2YTU4ZiIvPg0KICA8cGF0aCBkPSJNNDUxIDI1MmwtMzcgMjJtODgtMjQgMzIgMjAiIHN0cm9rZT0iIzhkNjE0NiIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxlbGxpcHNlIGN4PSIzMjIiIGN5PSIyODgiIHJ4PSIxMDUiIHJ5PSIyNCIgZmlsbD0iI2JkOGE2MSIvPg0KICA8cGF0aCBkPSJNMjUzIDI4NnY2NG0xMzktNjR2NjQiIHN0cm9rZT0iI2E2Nzk1NiIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxlbGxpcHNlIGN4PSIzMjIiIGN5PSIyNzYiIHJ4PSI5OCIgcnk9IjIxIiBmaWxsPSIjZTBiMDdkIi8+DQogIDxwYXRoIGQ9Ik0zMDAgMjA3djY4bTAtNjBxMC0xNyAxOC0xN3QxOCAxN3Y2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYWQ2NzVkIiBzdHJva2Utd2lkdGg9IjE1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTI5NCAyMDRxMjQtMTggNDggMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmNGQ4IiBzdHJva2Utd2lkdGg9IjgiLz4NCiAgPHBhdGggZD0iTTMxOSAyMDdsMjUtMjVtLTMyIDI0LTE2LTIyIiBzdHJva2U9IiNhZDY3NWQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjI5OCIgY3k9IjIwNSIgcj0iMTEiIGZpbGw9IiNmMGM3NjciLz48Y2lyY2xlIGN4PSIzNDUiIGN5PSIxODQiIHI9IjExIiBmaWxsPSIjOGRhZWM2Ii8+DQogIDxwYXRoIGQ9Ik0yMDUgMTM3cS0zMC0zMiAwLTYzbTIyNSA2OHEyOS0zMiAwLTYzbS0yMDYgODNxLTI0LTI0IDAtNDhtMTg3IDQ1cTI0LTI0IDAtNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhiYjQ5YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCjwvc3ZnPg0K",
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2YyZTdmNiIvPg0KICA8cGF0aCBkPSJNMCAzMjBxMTYwLTY1IDMyMCAwdDMyMC0ydjEwMkgweiIgZmlsbD0iI2Q3ZTlkOCIvPg0KICA8Y2lyY2xlIGN4PSIyMzEiIGN5PSIxNjkiIHI9IjUwIiBmaWxsPSIjZjBjNDlkIi8+DQogIDxwYXRoIGQ9Ik0xODEgMTY0cTUtNDkgNTMtNDkgNDIgMCA0OCA0OGwtMTktOS0xOC0yMS0zOCAyMi0yMiAyMXoiIGZpbGw9IiM0OTM2MzIiLz4NCiAgPGNpcmNsZSBjeD0iMjE0IiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMmEyODI4Ii8+PGNpcmNsZSBjeD0iMjQ3IiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMmEyODI4Ii8+DQogIDxwYXRoIGQ9Ik0yMTUgMTk2cTEzIDExIDI2LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EyNWU1MiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTE4MiAyMjZxNDgtMjkgOTcgMGwxOCAxMDFIMTY0eiIgZmlsbD0iI2U5YTk1MyIvPg0KICA8cGF0aCBkPSJNMTkzIDI1M2wtMzkgMjhtMTEyLTI3IDQyIDI3IiBzdHJva2U9IiNmMGM0OWQiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8Y2lyY2xlIGN4PSI0NDUiIGN5PSIxODMiIHI9IjUwIiBmaWxsPSIjOTU2MjQ3Ii8+DQogIDxwYXRoIGQ9Ik0zOTUgMTc2cTUtNDggNTMtNDkgNDQgMCA0OCA0OGwtMTktOS0xOC0yMS0zOSAyMi0yMiAyMXoiIGZpbGw9IiMzMDI4MjciLz4NCiAgPGNpcmNsZSBjeD0iNDI4IiBjeT0iMTg5IiByPSI0IiBmaWxsPSIjMjgyNTI2Ii8+PGNpcmNsZSBjeD0iNDYwIiBjeT0iMTg5IiByPSI0IiBmaWxsPSIjMjgyNTI2Ii8+DQogIDxwYXRoIGQ9Ik00MjkgMjEwcTEzIDExIDI2LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzczNDUzZCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTM5NiAyMzlxNDgtMjkgOTcgMGwxOCA5MUgzNzh6IiBmaWxsPSIjNzhhOTkyIi8+DQogIDxwYXRoIGQ9Ik00MDggMjY0bC00NyAyN20xMTktMjcgMzkgMjMiIHN0cm9rZT0iIzk1NjI0NyIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0zMTUgMTAwaDE0NXExOCAwIDE4IDE4djUzcTAgMTgtMTggMThoLTQ2bC0yNCAyNS00LTI1aC03MXEtMTggMC0xOC0xOHYtNTNxMC0xOCAxOC0xOCIgZmlsbD0iI2ZmZmFmMCIgc3Ryb2tlPSIjZDJiZGRmIiBzdHJva2Utd2lkdGg9IjYiLz4NCiAgPHJlY3QgeD0iMzMyIiB5PSIxMTkiIHdpZHRoPSIzNSIgaGVpZ2h0PSIzOCIgcng9IjciIGZpbGw9IiNmM2Q5ODIiLz48Y2lyY2xlIGN4PSIzNDkiIGN5PSIxMzIiIHI9IjciIGZpbGw9IiNkODg3OTEiLz48cGF0aCBkPSJNMzM5IDE0OGgyMCIgc3Ryb2tlPSIjODRhZTk1IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cmVjdCB4PSIzNzciIHk9IjExOSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2RjZWNmMiIvPjxwYXRoIGQ9Ik0zODYgMTM3cTktMTcgMTggMG0tMTggN2gxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmI5ZGI2IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cmVjdCB4PSI0MjIiIHk9IjExOSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y1ZGNlMiIvPjxwYXRoIGQ9Ik00MjkgMTMxaDExbS0xMSA5aDExbS0xMSA5aDExIiBzdHJva2U9IiNjODc2OGIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0xMTAgMTA5cTI3LTMwIDU0IDAtMjcgMjgtNTQgMG0zOTkgNDlxMjItMjggNDQgMC0yMiAyNi00NCAwIiBmaWxsPSIjZmZmOWU5Ii8+DQogIDxwYXRoIGQ9Ik0zMTIgMjkzbDgtMTUgMTctMi0xMi0xMSAzLTE3LTE2IDgtMTUtOCAzIDE3LTEzIDExIDE3IDJ6IiBmaWxsPSIjZDU4YmEwIi8+DQo8L3N2Zz4NCg==",
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2YyZTdmNiIvPg0KICA8cGF0aCBkPSJNMCAzMjBxMTYwLTY1IDMyMCAwdDMyMC0ydjEwMkgweiIgZmlsbD0iI2Q3ZTlkOCIvPg0KICA8Y2lyY2xlIGN4PSIyMzEiIGN5PSIxNjkiIHI9IjUwIiBmaWxsPSIjZjBjNDlkIi8+DQogIDxwYXRoIGQ9Ik0xODEgMTY0cTUtNDkgNTMtNDkgNDIgMCA0OCA0OGwtMTktOS0xOC0yMS0zOCAyMi0yMiAyMXoiIGZpbGw9IiM0OTM2MzIiLz4NCiAgPGNpcmNsZSBjeD0iMjE0IiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMmEyODI4Ii8+PGNpcmNsZSBjeD0iMjQ3IiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMmEyODI4Ii8+DQogIDxwYXRoIGQ9Ik0yMTUgMTk2cTEzIDExIDI2LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2EyNWU1MiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTE4MiAyMjZxNDgtMjkgOTcgMGwxOCAxMDFIMTY0eiIgZmlsbD0iI2U5YTk1MyIvPg0KICA8cGF0aCBkPSJNMTkzIDI1M2wtMzkgMjhtMTEyLTI3IDQyIDI3IiBzdHJva2U9IiNmMGM0OWQiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8Y2lyY2xlIGN4PSI0NDUiIGN5PSIxODMiIHI9IjUwIiBmaWxsPSIjOTU2MjQ3Ii8+DQogIDxwYXRoIGQ9Ik0zOTUgMTc2cTUtNDggNTMtNDkgNDQgMCA0OCA0OGwtMTktOS0xOC0yMS0zOSAyMi0yMiAyMXoiIGZpbGw9IiMzMDI4MjciLz4NCiAgPGNpcmNsZSBjeD0iNDI4IiBjeT0iMTg5IiByPSI0IiBmaWxsPSIjMjgyNTI2Ii8+PGNpcmNsZSBjeD0iNDYwIiBjeT0iMTg5IiByPSI0IiBmaWxsPSIjMjgyNTI2Ii8+DQogIDxwYXRoIGQ9Ik00MjkgMjEwcTEzIDExIDI2LTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzczNDUzZCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTM5NiAyMzlxNDgtMjkgOTcgMGwxOCA5MUgzNzh6IiBmaWxsPSIjNzhhOTkyIi8+DQogIDxwYXRoIGQ9Ik00MDggMjY0bC00NyAyN20xMTktMjcgMzkgMjMiIHN0cm9rZT0iIzk1NjI0NyIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0zMTUgMTAwaDE0NXExOCAwIDE4IDE4djUzcTAgMTgtMTggMThoLTQ2bC0yNCAyNS00LTI1aC03MXEtMTggMC0xOC0xOHYtNTNxMC0xOCAxOC0xOCIgZmlsbD0iI2ZmZmFmMCIgc3Ryb2tlPSIjZDJiZGRmIiBzdHJva2Utd2lkdGg9IjYiLz4NCiAgPHJlY3QgeD0iMzMyIiB5PSIxMTkiIHdpZHRoPSIzNSIgaGVpZ2h0PSIzOCIgcng9IjciIGZpbGw9IiNmM2Q5ODIiLz48Y2lyY2xlIGN4PSIzNDkiIGN5PSIxMzIiIHI9IjciIGZpbGw9IiNkODg3OTEiLz48cGF0aCBkPSJNMzM5IDE0OGgyMCIgc3Ryb2tlPSIjODRhZTk1IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cmVjdCB4PSIzNzciIHk9IjExOSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2RjZWNmMiIvPjxwYXRoIGQ9Ik0zODYgMTM3cTktMTcgMTggMG0tMTggN2gxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmI5ZGI2IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cmVjdCB4PSI0MjIiIHk9IjExOSIgd2lkdGg9IjI0IiBoZWlnaHQ9IjM4IiByeD0iNyIgZmlsbD0iI2Y1ZGNlMiIvPjxwYXRoIGQ9Ik00MjkgMTMxaDExbS0xMSA5aDExbS0xMSA5aDExIiBzdHJva2U9IiNjODc2OGIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0xMTAgMTA5cTI3LTMwIDU0IDAtMjcgMjgtNTQgMG0zOTkgNDlxMjItMjggNDQgMC0yMiAyNi00NCAwIiBmaWxsPSIjZmZmOWU5Ii8+DQogIDxwYXRoIGQ9Ik0zMTIgMjkzbDgtMTUgMTctMi0xMi0xMSAzLTE3LTE2IDgtMTUtOCAzIDE3LTEzIDExIDE3IDJ6IiBmaWxsPSIjZDU4YmEwIi8+DQo8L3N2Zz4NCg==",
+    "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDIwIj4NCiAgPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIzMCIgZmlsbD0iI2U3ZTFmMyIvPg0KICA8Y2lyY2xlIGN4PSI1MjAiIGN5PSI5MCIgcj0iNDUiIGZpbGw9IiNmNmQ5ODUiLz4NCiAgPHBhdGggZD0iTTAgMzE1cTEzMC02NSAyNjAgMHQzODAgMHYxMDVIMHoiIGZpbGw9IiNjN2RkYzkiLz4NCiAgPGVsbGlwc2UgY3g9IjMyMCIgY3k9IjM1NSIgcng9IjIzMCIgcnk9IjMxIiBmaWxsPSIjYjNjZmFlIiBvcGFjaXR5PSIuNjUiLz4NCiAgPHBhdGggZD0iTTEwNSAyOTVxLTIwLTYzIDctMTAzIDIwLTMxIDUzLTI1IDQzIDcgNDUgNjRsLTEyIDczeiIgZmlsbD0iIzZiYTZjOCIvPg0KICA8Y2lyY2xlIGN4PSIxNTMiIGN5PSIxNzIiIHI9IjQwIiBmaWxsPSIjYWQ3NTU1Ii8+DQogIDxwYXRoIGQ9Ik0xMTIgMTY5cTAtNDQgNDItNDYgMzQgMCA0NCAzMWwtMjEgMS0xNS0xNy0yOSAyNnoiIGZpbGw9IiMzYzMwMmQiLz4NCiAgPGNpcmNsZSBjeD0iMTQxIiBjeT0iMTc0IiByPSIzLjUiIGZpbGw9IiMzMzJjMjkiLz48Y2lyY2xlIGN4PSIxNjQiIGN5PSIxNzQiIHI9IjMuNSIgZmlsbD0iIzMzMmMyOSIvPg0KICA8cGF0aCBkPSJNMTQzIDE5MXExMCA5IDIwLTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc0NDUzZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHBhdGggZD0iTTE4MCAyNDhsNDcgMzciIHN0cm9rZT0iI2FkNzU1NSIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+DQogIDxwYXRoIGQ9Ik0xOTQgMTc4cTE2LTEwIDI0IDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YxZDZhNSIgc3Ryb2tlLXdpZHRoPSI1Ii8+DQogIDxwYXRoIGQ9Ik0yNTIgMjg3cS0xMS03NSAyMi0xMDkgMjgtMzAgNzAtMTIgMzYgMTYgMzIgNzBsLTggNjh6IiBmaWxsPSIjZDg4ZDk1Ii8+DQogIDxjaXJjbGUgY3g9IjMxMCIgY3k9IjE2NSIgcj0iNDQiIGZpbGw9IiNlZGMyOTciLz4NCiAgPHBhdGggZD0iTTI2NyAxNTdxNi00MiA0OC00MyAzNSAwIDQ4IDQwbC0xOC04LTE3LTE4LTM4IDE5LTE3IDIxeiIgZmlsbD0iIzUyNDAzYSIvPg0KICA8Y2lyY2xlIGN4PSIyOTUiIGN5PSIxNjgiIHI9IjQiIGZpbGw9IiMzMjJjMjkiLz48Y2lyY2xlIGN4PSIzMjUiIGN5PSIxNjgiIHI9IjQiIGZpbGw9IiMzMjJjMjkiLz4NCiAgPHBhdGggZD0iTTI5NyAxODhxMTIgMTAgMjQgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWU2MTUzIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMjc2IDI0OWwtNDUgMzZtMTIzLTM4IDQ0IDI5IiBzdHJva2U9IiNlZGMyOTciIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMTk5IDI4MnE1NS0yNSAxMDkgMXY0MkgxOTF6IiBmaWxsPSIjZmZmYWYwIiBzdHJva2U9IiNjYjk2YWUiIHN0cm9rZS13aWR0aD0iNSIvPg0KICA8cGF0aCBkPSJNMzA5IDI4M3E1NC0yNSAxMDggMXY0MUgzMDl6IiBmaWxsPSIjZmZmYWYwIiBzdHJva2U9IiNjYjk2YWUiIHN0cm9rZS13aWR0aD0iNSIvPg0KICA8cGF0aCBkPSJNMzA4IDI4NHY0MyIgc3Ryb2tlPSIjYzA3ZTliIiBzdHJva2Utd2lkdGg9IjUiLz4NCiAgPGNpcmNsZSBjeD0iMjI4IiBjeT0iMzAxIiByPSIxMSIgZmlsbD0iI2U3YmQ2MCIvPjxwYXRoIGQ9Ik0yMjEgMzExaDIwbS0xMC0yNHYyOCIgc3Ryb2tlPSIjOGJiNDliIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPg0KICA8cGF0aCBkPSJNMzY4IDI5N3ExOS0yMiAzNCAwLTE1IDI0LTM0IDAiIGZpbGw9IiM5OGI5Y2QiLz4NCiAgPHBhdGggZD0iTTQ2MyAyMDlxMzAtMjUgNjIgMGw4IDYxcS0zNyAxOS03NSAweiIgZmlsbD0iI2U5YmY2YSIvPg0KICA8cGF0aCBkPSJNNDg1IDIxMXY2MCIgc3Ryb2tlPSIjZmZmNGQ4IiBzdHJva2Utd2lkdGg9IjgiLz4NCiAgPHBhdGggZD0iTTg4IDEwNGw5IDE3IDE5IDMtMTQgMTMgMyAxOS0xNy05LTE2IDkgMy0xOS0xNC0xMyAxOS0zeiIgZmlsbD0iI2Q1OGJhMCIvPg0KPC9zdmc+DQo="
+  ];
+  grid.innerHTML = disabilities.map((item, index) => `
+    <details class="disability-card" id="disability-${index}">
+      <summary><div class="disability-top"><span class="disability-icon" style="background:${item.color}"><img src="${illustrations[index]}" alt="" loading="lazy"><span aria-hidden="true">${item.icon}</span></span><span class="details-indicator">＋</span></div><h3>${item.title}</h3><p>${item.intro}</p></summary>
+      <div class="disability-details">
+        <h4>¿Qué puede significar?</h4><p>${item.definition}</p>
+        <h4>Señales para consultar</h4><p>${item.signs}</p>
+        <h4>Apoyos y estrategias docentes</h4><p>${item.support} ${item.teaching}</p>
+        <h4>Adaptaciones del aula</h4><p>${item.adaptation}</p>
+        <h4>Actividad sugerida</h4><p>${item.activity}</p>
+      </div>
+    </details>`).join("");
+}
+
+function renderStrategies() {
+  document.getElementById("strategyList").innerHTML = strategies.map(([icon,title,text]) => `<article class="strategy-item"><span>${icon}</span><div><h3>${title}</h3><p>${text}</p></div></article>`).join("");
+}
+
+function renderActivities(age = "todas") {
+  const grid = document.getElementById("activityGrid");
+  grid.innerHTML = activities.map((item, i) => {
+    const shown = age === "todas" || item.age.includes(age);
+    return `<details class="activity-card" data-age="${item.age.join(" ")}" ${shown ? "" : "hidden"}>
+      <summary><span class="activity-emoji" style="--activity-bg:${["#f9e5e9","#e9e3f5","#f9f0d1","#e4f1e7"][i%4]}">${item.icon}</span><span class="activity-title"><h3>${item.name}</h3><small>${item.ages} · ${item.goal}</small></span><span class="activity-arrow">＋</span></summary>
+      <div class="activity-body"><h4>Materiales</h4><p>${item.materials}</p><h4>Paso a paso</h4><ol>${item.steps.map(step=>`<li>${step}</li>`).join("")}</ol><h4>Adaptaciones</h4><p>${item.adapt}</p><h4>Aprendizaje esperado</h4><p>${item.learn}</p></div>
+      <div class="activity-tags"><span>⏱ Flexible</span><span>✿ Participación a elección</span></div>
+    </details>`;
+  }).join("");
+  const count = [...grid.querySelectorAll(".activity-card")].filter(card => !card.hidden).length;
+  document.getElementById("activityCount").textContent = `${count} ${count === 1 ? "idea" : "ideas"}`;
+}
+
+function renderChecklist(targetId, items, className, icon) {
+  document.getElementById(targetId).innerHTML = items.map((item, i) => className === "check-item"
+    ? `<article class="${className}"><span>${icon || "✓"}</span><div><h3>${item[0]}</h3><p>${item[1]}</p></div></article>`
+    : `<article class="${className}"><span>${item[0]}</span><div><b>${item[1]}</b><small>${item[2]}</small></div></article>`).join("");
+}
+
+function renderResources() {
+  document.getElementById("resourceGrid").innerHTML = resources.map(([icon,title,text]) => `<article class="resource-card"><span>${icon}</span><h3>${title}</h3><p>${text}</p></article>`).join("");
+}
+
+function renderRights() {
+  document.getElementById("rightsList").innerHTML = rights.map(([icon,title,text]) => `<article class="right-item"><span>${icon}</span><div><h3>${title}</h3><p>${text}</p></div></article>`).join("");
+}
+
+function renderMyths() {
+  document.getElementById("mythGrid").innerHTML = myths.map(([label,myth,realLabel,reality], i) => `<button class="myth-card" type="button" aria-expanded="false" aria-label="Descubrir la realidad del mito ${i+1}"><span class="myth-label"><span>${label}</span><span>TOCA PARA DESCUBRIR ↗</span></span><h3>“${myth}”</h3><p><strong>${realLabel}:</strong> ${reality}</p></button>`).join("");
+}
+
+function renderGlossary() {
+  document.getElementById("glossaryGrid").innerHTML = glossary.map(([term,definition]) => `<article class="glossary-item"><h3>${term}</h3><p>${definition}</p></article>`).join("");
+}
+
+function initializeQuiz() {
+  const host = document.getElementById("quizContent");
+  const progress = document.getElementById("quizProgress");
+  const step = document.getElementById("quizStep");
+  const scoreLabel = document.getElementById("quizScore");
+  let index = 0;
+  let score = 0;
+  let answered = false;
+  function draw() {
+    if (index >= questions.length) {
+      step.textContent = "¡Reto completado!";
+      progress.style.width = "100%";
+      host.innerHTML = `<div class="quiz-result"><div class="result-emoji">${score >= 7 ? "🎉" : "🌱"}</div><h3>${score >= 7 ? "¡Excelente mirada inclusiva!" : "Cada aprendizaje suma"}</h3><p>Tu resultado: <strong>${score} de ${questions.length}</strong>. ${score >= 7 ? "Sigue compartiendo estas ideas." : "Repasa la guía y vuelve a intentarlo cuando quieras."}</p><button class="quiz-next" type="button" id="quizRestart">Intentarlo de nuevo ↻</button></div>`;
+      document.getElementById("quizRestart").addEventListener("click", () => { index = 0; score = 0; answered = false; draw(); });
+      return;
+    }
+    const item = questions[index];
+    answered = false;
+    step.textContent = `Pregunta ${index + 1} de ${questions.length}`;
+    scoreLabel.textContent = `${score} ${score === 1 ? "correcta" : "correctas"}`;
+    progress.style.width = `${(index / questions.length) * 100}%`;
+    host.innerHTML = `<h3 class="quiz-question">${item.q}</h3><div class="quiz-options">${item.a.map((option,i)=>`<button class="quiz-option" type="button" data-choice="${i}">${String.fromCharCode(65+i)}. ${option}</button>`).join("")}</div><div class="quiz-feedback" aria-live="polite"></div><div id="quizNextSlot"></div>`;
+    host.querySelectorAll(".quiz-option").forEach(button => button.addEventListener("click", () => {
+      if (answered) return;
+      answered = true;
+      const selected = Number(button.dataset.choice);
+      const correct = selected === item.correct;
+      if (correct) score += 1;
+      host.querySelectorAll(".quiz-option").forEach((option, i) => {
+        option.disabled = true;
+        if (i === item.correct) option.classList.add("correct");
+        else if (i === selected) option.classList.add("incorrect");
+      });
+      host.querySelector(".quiz-feedback").textContent = correct ? "¡Muy bien! Cada niño merece participar y aprender." : "Gracias por intentarlo. La opción destacada es la más inclusiva.";
+      scoreLabel.textContent = `${score} ${score === 1 ? "correcta" : "correctas"}`;
+      const next = document.createElement("button");
+      next.type = "button";
+      next.className = "quiz-next";
+      next.textContent = index === questions.length - 1 ? "Ver resultado →" : "Siguiente pregunta →";
+      next.addEventListener("click", () => { index += 1; draw(); });
+      document.getElementById("quizNextSlot").appendChild(next);
+    }));
+  }
+  draw();
+}
+
+function initializeSearch() {
+  const searchable = [
+    ["¿Qué es educación inclusiva?", "#inclusion"],
+    ...disabilities.map(item => [item.title, "#discapacidades"]),
+    ...activities.map(item => [item.name, "#actividades"]),
+    ["Estrategias pedagógicas", "#estrategias"], ["Recomendaciones para docentes", "#docentes"],
+    ["Recomendaciones para familias", "#familias"], ["Adaptaciones del aula", "#aula"],
+    ["Recursos didácticos", "#recursos"], ["Importancia del juego", "#importancia-juego"],
+    ["Derechos de los niños", "#derechos"], ["Mitos y realidades", "#mitos"],
+    ["Glosario educativo", "#glosario"], ["Evaluación del aprendizaje", "#evaluacion"],
+    ["Galería de inclusión", "#galeria"], ["Cuestionario inclusivo", "#quiz"],
+    ["Aula inclusiva 3D", "#aula3d"]
+  ];
+  const popover = document.getElementById("searchPopover");
+  const input = document.getElementById("siteSearch");
+  const results = document.getElementById("searchResults");
+  document.getElementById("searchToggle").addEventListener("click", () => {
+    popover.hidden = !popover.hidden;
+    if (!popover.hidden) input.focus();
+  });
+  input.addEventListener("input", () => {
+    const term = input.value.trim().toLocaleLowerCase("es");
+    if (!term) { results.innerHTML = `<div class="search-empty">Escribe una palabra para buscar en la guía.</div>`; return; }
+    const matches = searchable.filter(([title]) => title.toLocaleLowerCase("es").includes(term)).slice(0, 7);
+    results.innerHTML = matches.length ? matches.map(([title,href]) => `<a class="search-result" href="${href}">${title} <span>→</span></a>`).join("") : `<div class="search-empty">No encontramos coincidencias. Prueba con “juego” o “aula”.</div>`;
+  });
+  results.addEventListener("click", event => {
+    if (event.target.closest("a")) popover.hidden = true;
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "/" && !["INPUT","TEXTAREA"].includes(document.activeElement.tagName)) {
+      event.preventDefault(); popover.hidden = false; input.focus();
+    }
+    if (event.key === "Escape") popover.hidden = true;
+  });
+}
+
+function initializePageControls() {
+  const menu = document.getElementById("mainNav");
+  const menuToggle = document.getElementById("menuToggle");
+  menuToggle.addEventListener("click", () => {
+    const opened = menu.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(opened));
+    menuToggle.textContent = opened ? "×" : "☰";
+  });
+  menu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    menu.classList.remove("open"); menuToggle.setAttribute("aria-expanded", "false"); menuToggle.textContent = "☰";
+  }));
+  const themeToggle = document.getElementById("themeToggle");
+  const savedTheme = localStorage.getItem("pg-theme");
+  if (savedTheme === "dark") document.body.classList.add("dark-mode");
+  function updateThemeButton() {
+    const dark = document.body.classList.contains("dark-mode");
+    themeToggle.textContent = dark ? "☀" : "☾";
+    themeToggle.setAttribute("aria-label", dark ? "Cambiar a modo claro" : "Cambiar a modo oscuro");
+  }
+  updateThemeButton();
+  themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    localStorage.setItem("pg-theme", document.body.classList.contains("dark-mode") ? "dark" : "light");
+    updateThemeButton();
+  });
+  document.querySelectorAll(".filter-button").forEach(button => button.addEventListener("click", () => {
+    document.querySelectorAll(".filter-button").forEach(item => item.classList.toggle("active", item === button));
+    renderActivities(button.dataset.age);
+  }));
+  document.getElementById("mythGrid").addEventListener("click", event => {
+    const card = event.target.closest(".myth-card");
+    if (!card) return;
+    card.classList.toggle("revealed");
+    card.setAttribute("aria-expanded", String(card.classList.contains("revealed")));
+    card.querySelector(".myth-label span:last-child").textContent = card.classList.contains("revealed") ? "REALIDAD DESCUBIERTA ✓" : "TOCA PARA DESCUBRIR ↗";
+  });
+  const backToTop = document.getElementById("backToTop");
+  window.addEventListener("scroll", () => backToTop.classList.toggle("visible", window.scrollY > 500), {passive:true});
+  backToTop.addEventListener("click", () => window.scrollTo({top:0,behavior:"smooth"}));
+  document.getElementById("printGuide").addEventListener("click", () => {
+    const content = [
+      "PEQUEÑOS GIGANTES — LISTA RÁPIDA PARA UN AULA INCLUSIVA",
+      "",
+      ...classroomTips.map(([title,text]) => `□ ${title}: ${text}`),
+      "",
+      ...teacherTips.map(([title,text]) => `□ ${title}: ${text}`),
+      "",
+      "Conversar con la familia y revisar los apoyos de forma periódica."
+    ].join("\n");
+    const file = new Blob([content], {type:"text/plain;charset=utf-8"});
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url; link.download = "pequenos-gigantes-guia-aula-inclusiva.txt";
+    document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+  });
+}
+
+renderDisabilities();
+renderStrategies();
+renderActivities();
+renderChecklist("teacherTips", teacherTips, "check-item", "✓");
+renderChecklist("familyTips", familyTips, "family-step");
+renderChecklist("classroomTips", classroomTips, "classroom-tip");
+renderResources();
+renderRights();
+renderMyths();
+renderGlossary();
+initializeQuiz();
+initializeSearch();
+initializePageControls();
+
+  </script>
+</body>
+</html>
